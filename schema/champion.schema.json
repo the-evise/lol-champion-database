@@ -184,6 +184,9 @@
         },
         "abilities": {
           "type": "array"
+        },
+        "game_phases": {
+          "$ref": "#/$defs/gamePhases"
         }
       }
     },
@@ -231,6 +234,94 @@
       "type": "object",
       "additionalProperties": {
         "type": "boolean"
+      }
+    }
+  },
+  "$defs": {
+    "gamePhases": {
+      "type": "object",
+      "required": [
+        "role",
+        "phases",
+        "source_url",
+        "reviewed_at",
+        "rating_method",
+        "verified_patch"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "top",
+            "jungle",
+            "mid",
+            "bottom",
+            "support"
+          ]
+        },
+        "source_url": {
+          "type": "string",
+          "pattern": "^https://mobalytics\\.gg/lol/champions/"
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "rating_method": {
+          "const": "guide_label_mapping"
+        },
+        "verified_patch": {
+          "type": "null"
+        },
+        "phases": {
+          "type": "object",
+          "required": [
+            "early",
+            "mid",
+            "late"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "early": {
+              "$ref": "#/$defs/gamePhase"
+            },
+            "mid": {
+              "$ref": "#/$defs/gamePhase"
+            },
+            "late": {
+              "$ref": "#/$defs/gamePhase"
+            }
+          }
+        }
+      }
+    },
+    "gamePhase": {
+      "type": "object",
+      "required": [
+        "potential",
+        "source_rating",
+        "summary"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "potential": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "source_rating": {
+          "enum": [
+            "Weak",
+            "Average",
+            "Strong"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 20,
+          "maxLength": 400
+        }
       }
     }
   }

@@ -209,7 +209,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Zeri"
+    "source_id": "ddragon:Zeri",
+    "game_phases": {
+      "role": "bottom",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Coordinate harassment with your support and use brush angles to create safer skillshot opportunities."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Rotate for income while preserving your terrain escape and avoiding unsafe landing positions."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Join objective fights with your team and use terrain-aware skillshots while staying mobile."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/zeri/guide",
+      "source_id": "mobalytics:phases:Zeri",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

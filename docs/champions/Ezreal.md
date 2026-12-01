@@ -29,6 +29,18 @@ Ezreal explores dangerous ruins with a magical gauntlet and a strong preference 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Farm toward early purchases while using repeated skillshots to gradually weaken lane opponents. |
+| Mid | High | Shift pressure toward mid and keep building item progress through safe farming and poke. |
+| Late | Medium | Damage enemies before fights and preserve your escape while staying within allied protection. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ezreal/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Curator's Gambit](https://universe.leagueoflegends.com/en_us/story/the-curators-gambit) (story; catalogued, not read)

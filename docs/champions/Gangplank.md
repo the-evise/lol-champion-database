@@ -29,6 +29,18 @@ After losing control of Bilgewater, Gangplank continues to pursue his former pow
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Prioritize income and use your ultimate to influence distant fights after level six. |
+| Mid | Medium | Continue farming side lanes while watching for opportunities to support allies with your ultimate. |
+| Late | High | Wear opponents down with barrels and prepare your ultimate before a coordinated engagement. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/gangplank/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Blood in the Water](https://universe.leagueoflegends.com/en_us/story/gangplank-color-story) (story; catalogued, not read)

@@ -29,6 +29,18 @@ Quinn undertakes distant reconnaissance missions for Demacia with her eagle Valo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use lane pressure to build an advantage and convert mobility into opportunities elsewhere. |
+| Mid | High | Pressure side lanes and punish opponents who attempt to contest favorable duels. |
+| Late | Low | Stay within reach of allies and help protect your carries when a grouped fight is required. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/quinn/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Rules of Survival](https://universe.leagueoflegends.com/en_us/story/quinn-color-story) (story; catalogued, not read)

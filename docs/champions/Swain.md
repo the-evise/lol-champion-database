@@ -29,6 +29,18 @@ Swain took control of Noxus after military defeat and injury, drawing new power 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Secure your initial levels safely and rotate your lane's progress toward mid when appropriate. |
+| Mid | High | Stay with your carry and use scouting to help establish safer objective vision. |
+| Late | Medium | Remain grouped around objectives and avoid isolated movement that could cost your team its formation. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/swain/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Swain: the Noxian Grand General](https://www.youtube.com/watch?v=f-Uqzp1AVDM) (video; catalogued, not read)

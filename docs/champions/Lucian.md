@@ -29,6 +29,18 @@ Lucian hunts the undead as a Sentinel of Light. Thresh's killing of Senna intens
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Exploit early level advantages and enemy cooldowns to build favorable trades without sacrificing farm. |
+| Mid | High | Stay close to your support and coordinate group pressure instead of becoming isolated. |
+| Late | Medium | Remain grouped, preserve your repositioning tools and focus enemies you can reach safely. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/lucian/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Climb](https://youtu.be/3Eu7NzzHC84) (video; catalogued, not read)

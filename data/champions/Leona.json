@@ -251,7 +251,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Leona"
+    "source_id": "ddragon:Leona",
+    "game_phases": {
+      "role": "support",
+      "phases": {
+        "early": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Protect your health and exploit early level advantages to initiate favorable lane fights."
+        },
+        "mid": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Move with allies and use ultimate catches to create objective or teamfight opportunities."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Stay near your carry and return to protecting them after your opening crowd-control sequence."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/leona/guide",
+      "source_id": "mobalytics:phases:Leona",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

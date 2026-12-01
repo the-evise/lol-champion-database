@@ -271,7 +271,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Swain"
+    "source_id": "ddragon:Swain",
+    "game_phases": {
+      "role": "support",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Secure your initial levels safely and rotate your lane's progress toward mid when appropriate."
+        },
+        "mid": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Stay with your carry and use scouting to help establish safer objective vision."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Remain grouped around objectives and avoid isolated movement that could cost your team its formation."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/swain/guide",
+      "source_id": "mobalytics:phases:Swain",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

@@ -29,6 +29,18 @@ Katarina is a Noxian assassin who pursues demanding targets with aggressive conf
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Preserve lane income and look for safe roams that capitalize on allied pressure. |
+| Mid | High | Catch isolated enemies and collect side waves between opportunities to extend your lead. |
+| Late | Medium | Wait for disruptive enemy abilities to be spent before committing alongside your team. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/katarina/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Name of the Blade](https://universe.leagueoflegends.com/en_us/story/name-of-the-blade) (story; catalogued, not read)

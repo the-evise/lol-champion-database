@@ -251,7 +251,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Renekton"
+    "source_id": "ddragon:Renekton",
+    "game_phases": {
+      "role": "top",
+      "phases": {
+        "early": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Pressure lane opponents and convert favorable trades or ultimate windows into an early lead."
+        },
+        "mid": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Draw attention through side-lane pressure and punish opponents contesting your strong dueling window."
+        },
+        "late": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Coordinate an angled entry, then help protect allies once your initial pressure has been applied."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/renekton/guide",
+      "source_id": "mobalytics:phases:Renekton",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

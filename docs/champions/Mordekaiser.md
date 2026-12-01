@@ -29,6 +29,18 @@ Mordekaiser has repeatedly returned from death and built power through necromanc
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build your first levels before committing to sustained fights on favorable terms. |
+| Mid | High | Pressure side lanes and punish opponents who try to contest your dueling strength. |
+| Late | Medium | Keep your ultimate ready and coordinate with allies before isolating an important enemy. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/mordekaiser/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Final Reign](https://universe.leagueoflegends.com/en_us/story/mordekaiser-color-story) (story; catalogued, not read)

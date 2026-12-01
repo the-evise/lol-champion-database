@@ -29,6 +29,18 @@ Draven found the recognition he wanted in Noxian arenas rather than conventional
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Punish enemy cooldowns and coordinate aggressive trades that let you cash in a lead. |
+| Mid | High | Move your tower advantage toward mid and attack behind allied initiation while managing axes. |
+| Late | Medium | Stay near your support, kite immediate threats and avoid exposing yourself to reach a distant target. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/draven/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A New Dawn](https://www.youtube.com/watch?v=vzHrjOMfHPY) (video; catalogued, not read)

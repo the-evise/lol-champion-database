@@ -214,7 +214,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Vayne"
+    "source_id": "ddragon:Vayne",
+    "game_phases": {
+      "role": "bottom",
+      "phases": {
+        "early": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Protect early farm and health, committing only when your lane has a clear advantage."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Keep allied protection nearby while maintaining income through safe waves."
+        },
+        "late": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Stay near your support and deliver sustained attacks without exposing yourself to reach distant enemies."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/vayne/guide",
+      "source_id": "mobalytics:phases:Vayne",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

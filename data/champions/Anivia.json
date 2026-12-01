@@ -240,7 +240,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Anivia"
+    "source_id": "ddragon:Anivia",
+    "game_phases": {
+      "role": "mid",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Farm cautiously before six, then use wave control without exhausting your mana."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Maintain safe wave pressure and rotate to support nearby objective contests."
+        },
+        "late": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Defend with wave clear, preserve your passive and use your wall to interrupt enemy advances."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/anivia/guide",
+      "source_id": "mobalytics:phases:Anivia",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

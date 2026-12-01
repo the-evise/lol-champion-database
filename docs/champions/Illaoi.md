@@ -29,6 +29,18 @@ Illaoi serves Nagakabouros as a prophet whose physical and spiritual tests chall
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Build a farm advantage and prepare favorable all-ins once your ultimate is unlocked. |
+| Mid | High | Pressure side lanes while recognizing grouped fights where your ultimate can threaten several enemies. |
+| Late | Low | Stay with allies and look for spirit catches that your team can convert into pressure. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/illaoi/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Climb](https://youtu.be/3Eu7NzzHC84) (video; catalogued, not read)

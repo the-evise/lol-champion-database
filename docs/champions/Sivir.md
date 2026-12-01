@@ -29,6 +29,18 @@ Sivir makes her living as a Shuriman mercenary and treasure hunter, valuing paym
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Preserve early health while using wave pressure and poke to create better trades. |
+| Mid | Medium | Continue farming under allied protection and collect side waves only when team actions allow it. |
+| Late | High | Stay near your support, keep moving and attack safe targets through the team fight. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/sivir/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Water](https://universe.leagueoflegends.com/en_us/story/sivir-color-story) (story; catalogued, not read)

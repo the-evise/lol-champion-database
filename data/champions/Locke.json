@@ -213,7 +213,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Locke"
+    "source_id": "ddragon:Locke",
+    "game_phases": {
+      "role": "mid",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Protect early income and use safe roaming opportunities to build a lead with allies."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Collect side waves and threaten isolated enemies when your ultimate creates a favorable opportunity."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Time commitments around key cooldowns and stay near allies when enemy positions are unclear."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/locke/guide",
+      "source_id": "mobalytics:phases:Locke",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

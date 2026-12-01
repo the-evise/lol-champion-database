@@ -29,6 +29,18 @@ Karthus embraces undeath as a beautiful resolution rather than a horror. His tra
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Prioritize camp income and level six, then monitor distant enemies for ultimate opportunities. |
+| Mid | High | Continue farming while using your damage to contest objectives and finish vulnerable enemies. |
+| Late | High | Keep your ultimate available for key fights and remain alive to help secure major objectives. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/karthus/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Burial At Sea](https://universe.leagueoflegends.com/en_us/story/karthus-color-story) (story; catalogued, not read)

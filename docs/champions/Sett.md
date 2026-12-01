@@ -29,6 +29,18 @@ Sett rose from participant to controller of Ionia's fighting pits. His capacity 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use lane aggression to establish a lead and capitalize on favorable ultimate windows. |
+| Mid | Medium | Draw side-lane pressure and contest opponents when your dueling position is favorable. |
+| Late | Medium | Approach alongside your team, then protect allies after applying your initial engage pressure. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/sett/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Big Head, Bad News](https://universe.leagueoflegends.com/en_us/story/sett-color-story) (story; catalogued, not read)

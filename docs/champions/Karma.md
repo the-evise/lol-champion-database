@@ -29,6 +29,18 @@ Karma embodies a recurring Ionian soul and inherits memories from previous lives
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build a health advantage through poke without exposing your fragile position. |
+| Mid | Medium | Rotate with a carry and prioritize empowered shielding when your team needs protection. |
+| Late | Medium | Remain grouped and concentrate on keeping allies alive through coordinated fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/karma/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Remember Me](https://universe.leagueoflegends.com/en_us/story/karma-color-story) (story; catalogued, not read)

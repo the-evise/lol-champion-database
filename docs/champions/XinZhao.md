@@ -29,6 +29,18 @@ Xin Zhao survived Noxian arenas before choosing service to Demacia after an enco
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Look for ganks that help your lanes while keeping objective opportunities in view. |
+| Mid | Medium | Continue collecting camps and coordinate dragon control rather than neglecting jungle progress. |
+| Late | Low | Engage with allied support and return to protecting your carries after the initial entry. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/xinzhao/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [What Once Sailed Free](https://universe.leagueoflegends.com/en_us/story/whatoncesailedfree) (story; catalogued, not read)

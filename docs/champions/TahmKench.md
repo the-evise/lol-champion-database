@@ -29,6 +29,18 @@ Tahm Kench moves through Runeterra as a charming demon whose hospitality conceal
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Protect your lane partner and avoid taking unnecessary poke while developing your early kit. |
+| Mid | Medium | Move with allies and establish vision without exposing yourself to isolated catches. |
+| Late | Medium | Stay grouped near objectives and preserve your protective presence for your teammates. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/tahmkench/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Legends of Bilgewater: Tahm Kench & The Gambler’s Woe](https://youtu.be/u00fZC1Z5Rc) (video; catalogued, not read)

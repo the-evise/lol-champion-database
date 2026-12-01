@@ -243,7 +243,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Sivir"
+    "source_id": "ddragon:Sivir",
+    "game_phases": {
+      "role": "bottom",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Preserve early health while using wave pressure and poke to create better trades."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Continue farming under allied protection and collect side waves only when team actions allow it."
+        },
+        "late": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Stay near your support, keep moving and attack safe targets through the team fight."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/sivir/guide",
+      "source_id": "mobalytics:phases:Sivir",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

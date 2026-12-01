@@ -29,6 +29,18 @@ Vladimir has used blood magic to sustain his life and influence Noxus over many 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Prioritize safe income and levels before seeking fights that depend on stronger scaling. |
+| Mid | Medium | Keep collecting waves and use your clear to support map pressure between team actions. |
+| Late | High | Stay near allies and punish vulnerable enemy positioning before important grouped fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/vladimir/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Alone](https://universe.leagueoflegends.com/en_us/story/vladimir-color-story) (story; catalogued, not read)

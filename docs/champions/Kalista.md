@@ -29,6 +29,18 @@ Kalista answers calls for vengeance from people betrayed by others. Her supernat
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use early lane opportunities with your support while avoiding unsupported commitments. |
+| Mid | Medium | Remain close to allies and turn coordinated picks into progress on objectives. |
+| Late | Medium | Keep allied protection nearby and maintain movement while attacking the nearest safe target. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/kalista/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Pledge](https://www.youtube.com/watch?v=GnT8jVCyh_E) (video; catalogued, not read)

@@ -29,6 +29,18 @@ Lulu travels with Pix and changes reality through imaginative magic. She treats 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Trade safely while shielding your lane partner and preparing favorable coordinated attacks. |
+| Mid | Medium | Move with your team and protect allies instead of taking isolated paths to establish vision. |
+| Late | High | Maintain objective vision with teammates and preserve your protective tools for important carries. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/lulu/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Lulu Art Spotlight](https://www.youtube.com/watch?v=H3F5zlJL5GA) (video; catalogued, not read)

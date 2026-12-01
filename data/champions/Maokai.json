@@ -226,7 +226,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Maokai"
+    "source_id": "ddragon:Maokai",
+    "game_phases": {
+      "role": "support",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Use saplings to control bushes and coordinate early crowd-control opportunities with allies."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Work with your jungler to establish vision, catch enemies and protect your carries."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Use concealed positions and frequent ultimate opportunities to disrupt enemies before coordinated fights."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/maokai/guide",
+      "source_id": "mobalytics:phases:Maokai",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

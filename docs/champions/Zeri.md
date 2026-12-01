@@ -29,6 +29,18 @@ Zeri uses emotional, electrically charged magic and a custom weapon to defend Za
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Coordinate harassment with your support and use brush angles to create safer skillshot opportunities. |
+| Mid | Medium | Rotate for income while preserving your terrain escape and avoiding unsafe landing positions. |
+| Late | Medium | Join objective fights with your team and use terrain-aware skillshots while staying mobile. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/zeri/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Unexpected Spark](https://universe.leagueoflegends.com/en_us/story/zeri-color-story) (story; catalogued, not read)

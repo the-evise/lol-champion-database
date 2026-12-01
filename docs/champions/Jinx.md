@@ -29,6 +29,18 @@ Jinx uses weapons she builds herself to spread destruction through Piltover and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build early farm and levels, choosing aggression when your support creates a clear advantage. |
+| Mid | Medium | Maintain allied protection while continuing to collect income and contest team objectives. |
+| Late | High | Stay behind your frontline and prioritize safe, sustained attacks over chasing inaccessible targets. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/jinx/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [League of Legends Music: Get Jinxed](https://www.youtube.com/watch?v=0nlJuwO0GDs) (video; catalogued, not read)

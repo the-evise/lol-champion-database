@@ -29,6 +29,18 @@ Inspired by stories of warriors, Tristana left Bandle City to create a heroic st
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Secure early levels and turn favorable lane progress into pressure on the next tower. |
+| Mid | Low | Keep your support nearby and maintain farm without exposing yourself away from team action. |
+| Late | High | Stay protected, kite immediate threats and preserve your repositioning options during fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/tristana/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Quiet Night](https://universe.leagueoflegends.com/en_us/story/tristana-color-story) (story; catalogued, not read)

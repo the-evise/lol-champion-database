@@ -29,6 +29,18 @@ Ivern travels as a being part human and part tree, nurturing forests and befrien
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Balance farming with supportive ganks and opportunistic camp steals when enemy movement is known. |
+| Mid | Medium | Accompany allies and use Daisy to create catches or protect your damage dealers. |
+| Late | Medium | Remain near your carry and combine crowd control with protection to convert a pick into an advantage. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ivern/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Ivern: Friend of the Forest](https://www.youtube.com/watch?v=D6PHb5xTO64) (video; catalogued, not read)

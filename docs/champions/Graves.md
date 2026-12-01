@@ -29,6 +29,18 @@ Graves is an outlaw with a quick temper and a personal code of criminal honor. A
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Balance jungle income with favorable duels and ganks to establish an early advantage. |
+| Mid | High | Contest objectives and look for advantageous skirmishes without abandoning camp income. |
+| Late | High | Stay grouped, attack reachable threats and help keep your team's carries alive. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/graves/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Destiny and Fate](https://universe.leagueoflegends.com/en_us/story/destiny-and-fate) (story; catalogued, not read)

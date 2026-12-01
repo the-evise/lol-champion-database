@@ -29,6 +29,18 @@ Originally designed to handle dangerous waste in Zaun, Blitzcrank has grown beyo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Threaten early hooks after enemy escapes are spent, then look for useful roams. |
+| Mid | Medium | Use vision and ambushes to find hooks that lead into objectives. |
+| Late | Low | Choose fragile hook targets carefully and establish vision with allies rather than wandering alone. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/blitzcrank/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Climb](https://youtu.be/3Eu7NzzHC84) (video; catalogued, not read)

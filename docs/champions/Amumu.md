@@ -29,6 +29,18 @@ Shuriman legends describe a bandaged wanderer seeking companionship while a curs
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Prioritize reaching level six, then turn successful ultimate ganks into objective opportunities. |
+| Mid | High | Keep farming while using ultimate windows to force fights and secure objectives. |
+| Late | Medium | Catch enemies near your team, land grouped crowd control and protect carries when needed. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/amumu/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Curse of the Sad Mummy](https://www.youtube.com/watch?v=0AvWV6Mk374) (video; catalogued, not read)

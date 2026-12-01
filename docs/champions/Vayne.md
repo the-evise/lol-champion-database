@@ -29,6 +29,18 @@ After a demon killed her family, Vayne devoted herself to hunting monstrous thre
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Protect early farm and health, committing only when your lane has a clear advantage. |
+| Mid | Medium | Keep allied protection nearby while maintaining income through safe waves. |
+| Late | High | Stay near your support and deliver sustained attacks without exposing yourself to reach distant enemies. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/vayne/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

@@ -29,6 +29,18 @@ Taliyah traveled to understand her growing earth magic before returning toward h
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build early pressure carefully and use terrain-assisted movement to help nearby skirmishes. |
+| Mid | Medium | Respond to enemy ganks and favor confined fights where your abilities can disrupt several opponents. |
+| Late | Medium | Soften enemies before committing and use coordinated catches to make team fights uneven. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/taliyah/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Climb](https://youtu.be/3Eu7NzzHC84) (video; catalogued, not read)

@@ -29,6 +29,18 @@ Released after millennia frozen in True Ice, Gnar encounters the modern world wi
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Harass with your ranged form while tracking the resource that determines your next transformation. |
+| Mid | Medium | Prepare your transformation before grouping and use the empowered form to initiate effectively. |
+| Late | Medium | Remain grouped and time your transformation so your team can fight around your strongest window. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/gnar/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Snow Day](https://universe.leagueoflegends.com/en_us/story/snow-day) (story; catalogued, not read)

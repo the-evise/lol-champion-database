@@ -29,6 +29,18 @@ Annie is a young fire mage whose emotional outbursts can become dangerous magic.
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build efficient farm and look for burst opportunities once your ultimate becomes available. |
+| Mid | High | Roam with allies and use stun-backed burst to catch vulnerable enemies around vision gaps. |
+| Late | Medium | Seek clustered targets or flanks for a decisive stun and area-damage combination. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/annie/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [ANNIE: Origins](https://youtu.be/aUTU-GnxVuM) (video; catalogued, not read)

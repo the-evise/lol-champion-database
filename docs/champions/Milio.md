@@ -29,6 +29,18 @@ Milio discovered a form of fire magic that comforts rather than burns. He travel
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Favor safe harassment while keeping defensive tools available to protect your lane partner. |
+| Mid | High | Accompany a carry through mid and establish nearby vision with allied support. |
+| Late | Medium | Remain with your team and approach objective vision together instead of entering alone. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/milio/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Milio's Super-Special Adventure Reports](https://universe.leagueoflegends.com/en_us/story/milios-reports) (story; catalogued, not read)

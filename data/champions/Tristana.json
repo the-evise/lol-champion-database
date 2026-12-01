@@ -228,7 +228,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Tristana"
+    "source_id": "ddragon:Tristana",
+    "game_phases": {
+      "role": "bottom",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Secure early levels and turn favorable lane progress into pressure on the next tower."
+        },
+        "mid": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Keep your support nearby and maintain farm without exposing yourself away from team action."
+        },
+        "late": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Stay protected, kite immediate threats and preserve your repositioning options during fights."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/tristana/guide",
+      "source_id": "mobalytics:phases:Tristana",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

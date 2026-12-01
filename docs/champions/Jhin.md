@@ -29,6 +29,18 @@ Jhin treats carefully arranged murders as artistic performances. Released from i
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Secure early levels before forcing trades and rotate to mid after taking your lane tower. |
+| Mid | Medium | Stay with support and jungler, combining coordinated catches with pressure on nearby objectives. |
+| Late | Medium | Remain behind allied protection, kite and attack reachable enemies without exposing yourself. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/jhin/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Mind of the Virtuoso](https://www.youtube.com/watch?v=B4-BgDEy2AE) (video; catalogued, not read)

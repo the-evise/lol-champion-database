@@ -240,7 +240,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Varus"
+    "source_id": "ddragon:Varus",
+    "game_phases": {
+      "role": "bottom",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Build safe early levels, combining wave pressure with poke before looking for a commitment."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Maintain farm near your support and avoid isolated movement between team actions."
+        },
+        "late": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Stay protected with allies and keep repositioning while attacking the nearest suitable target."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/varus/guide",
+      "source_id": "mobalytics:phases:Varus",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

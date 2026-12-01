@@ -29,6 +29,18 @@ Irelia transformed traditional Ionian dance into a method of fighting Noxian inv
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use lane trading opportunities and minion resets to prepare favorable all-ins. |
+| Mid | High | Pressure side lanes, duel challengers and rotate when your allies need support. |
+| Late | Medium | Split only when your team can remain safe; otherwise regroup near the next important objective. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/irelia/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Irelia: The Defiant Blade | Champion Teaser](https://www.youtube.com/watch?v=IPCnts6v_Pc) (video; catalogued, not read)

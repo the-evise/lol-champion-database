@@ -29,6 +29,18 @@ Aphelios fights for the Lunari using weapons supplied through his sister Alune's
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Prioritize income, manage ammunition and coordinate weapon-based trades with your support. |
+| Mid | High | Prepare useful weapons for objectives while farming safely near the center of the map. |
+| Late | High | Remain protected near objectives and save suitable ammunition for important team fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/aphelios/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [You Are the Weapon](https://universe.leagueoflegends.com/en_us/story/aphelios-color-story) (story; catalogued, not read)

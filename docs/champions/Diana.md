@@ -29,6 +29,18 @@ Diana carries the power of a celestial Aspect associated with the moon. This tra
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Remain healthy until your abilities are available, then poke before selecting an all-in or roam. |
+| Mid | High | Farm between fights and approach enemy carries from a flank rather than directly through their frontline. |
+| Late | Medium | Coordinate flanks with nearby allies and wait for your ultimate and defensive tools before committing. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/diana/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Night’s Work](https://universe.leagueoflegends.com/en_us/story/diana-color-story) (story; catalogued, not read)

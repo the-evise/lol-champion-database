@@ -29,6 +29,18 @@ Ryze searches for World Runes because he understands the disasters their misuse 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Prioritize farm and experience instead of forcing fights before your damage develops. |
+| Mid | Medium | Build income in a side lane, then regroup when the map begins to demand team presence. |
+| Late | High | Stay near your team and use repeated damage to soften opponents before committing. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ryze/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Twist of Fate](https://www.youtube.com/watch?v=tEnsqpThaFg) (video; catalogued, not read)

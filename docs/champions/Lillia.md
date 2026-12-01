@@ -29,6 +29,18 @@ Lillia is fascinated by people but afraid to approach them. When mortal dreams s
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build gold and experience through efficient farming and ganks on exposed lanes. |
+| Mid | High | Play around ultimate windows and convert catches into objectives with your team. |
+| Late | High | Remain with allies and seek a vulnerable target or grouped opening while your ultimate is ready. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/lillia/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Garden of Dreaming](https://universe.leagueoflegends.com/en_us/story/lillia-color-story) (story; catalogued, not read)

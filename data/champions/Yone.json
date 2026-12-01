@@ -230,7 +230,38 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Yone"
+    "source_id": "ddragon:Yone",
+    "game_phases": {
+      "role": "top",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Trade when your lane position permits while keeping farm and experience progressing."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Balance side-lane income with angled approaches to fights your allies can support."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Stay near your team and look for vulnerable targets before major grouped engagements."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/yone/guide",
+      "source_id": "mobalytics:phases:Yone",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [
+        "The early-game section includes lane-rotation advice; that later-phase instruction is omitted from the early summary."
+      ],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

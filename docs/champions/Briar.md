@@ -29,6 +29,18 @@ Created as a weapon by the Black Rose, Briar spent years confined because her hu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Reach your basic ability unlocks quickly, then use ganks and ultimate openings to build momentum. |
+| Mid | Medium | Hunt vulnerable targets and approach from concealed angles while coordinating with allies. |
+| Late | Medium | Stay near your team and exploit exposed backline targets instead of entering blindly. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/briar/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

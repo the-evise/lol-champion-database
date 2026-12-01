@@ -290,7 +290,38 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Taliyah"
+    "source_id": "ddragon:Taliyah",
+    "game_phases": {
+      "role": "jungle",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Build early pressure carefully and use terrain-assisted movement to help nearby skirmishes."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Respond to enemy ganks and favor confined fights where your abilities can disrupt several opponents."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Soften enemies before committing and use coordinated catches to make team fights uneven."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/taliyah/guide",
+      "source_id": "mobalytics:phases:Taliyah",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [
+        "The Jungle guide contains laning advice; the summary keeps only general pressure, movement and skirmishing concepts."
+      ],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

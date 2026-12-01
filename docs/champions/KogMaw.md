@@ -29,6 +29,18 @@ Kog'Maw is a curious Void creature that learns by biting and dissolving whatever
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Favor safe farming over early fights while building the levels and purchases you need. |
+| Mid | Medium | Stay protected by allies and avoid unsupported movement while your damage develops. |
+| Late | High | Fight from the back of your formation and maintain distance while delivering sustained attacks. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/kogmaw/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

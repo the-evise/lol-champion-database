@@ -223,7 +223,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Talon"
+    "source_id": "ddragon:Talon",
+    "game_phases": {
+      "role": "jungle",
+      "phases": {
+        "early": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Unlock your mobility, then punish exposed lanes with early ganks and quick approaches."
+        },
+        "mid": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Hunt vulnerable enemies between rotations and use terrain routes to escape unfavorable responses."
+        },
+        "late": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Seek selective catches near your team and avoid unsupported entries into grouped opponents."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/talon/guide",
+      "source_id": "mobalytics:phases:Talon",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

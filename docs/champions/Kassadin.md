@@ -29,6 +29,18 @@ After the Void consumed his village, Kassadin assembled dangerous artifacts and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Protect your farm and health while working toward level six and reliable mobility. |
+| Mid | Medium | Prioritize gold and experience, joining fights selectively instead of delaying your scaling. |
+| Late | High | Group when your team can fight effectively, or apply side pressure when it creates a better opening. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/kassadin/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Whom Does the Desert Know?](https://universe.leagueoflegends.com/en_us/story/kassadin-color-story) (story; catalogued, not read)

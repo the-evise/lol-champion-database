@@ -239,7 +239,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Nami"
+    "source_id": "ddragon:Nami",
+    "game_phases": {
+      "role": "support",
+      "phases": {
+        "early": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Combine lane harassment with healing to prepare favorable attacks alongside your partner."
+        },
+        "mid": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Stay with teammates and establish vision without exposing yourself to isolated catches."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Maintain objective vision with allied cover and stay near the teammates who need protection."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/nami/guide",
+      "source_id": "mobalytics:phases:Nami",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

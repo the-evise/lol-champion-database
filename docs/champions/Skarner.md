@@ -29,6 +29,18 @@ Skarner is an ancient brackern and founding Yun Tal figure who monitors threats 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Farm toward your ultimate and use its availability to create effective ganks. |
+| Mid | High | Maintain camp income and coordinate dragon control with your team. |
+| Late | Low | Catch a reachable carry when possible, otherwise use your disruption to protect allied damage dealers. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/skarner/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

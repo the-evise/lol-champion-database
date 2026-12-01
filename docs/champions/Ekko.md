@@ -29,6 +29,18 @@ Ekko invented a device that lets him explore and revise moments in time. He enjo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Preserve early health, then use wave priority to join skirmishes and help nearby lanes. |
+| Mid | High | Collect side waves and use concealed approaches to catch isolated targets or flank fights. |
+| Late | Medium | Remain near objective action and wait for your ultimate and defensive options before taking risks. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ekko/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Ekko: Seconds](https://www.youtube.com/watch?v=FtEpp9lkfxA) (video; catalogued, not read)

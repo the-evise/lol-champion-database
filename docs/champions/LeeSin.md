@@ -29,6 +29,18 @@ Lee Sin is a blind Ionian martial artist who channels a dragon spirit. His disci
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Turn efficient jungle clears into frequent ganks against accessible, overextended opponents. |
+| Mid | High | Use your mobility to reach priority targets while avoiding decisive enemy crowd control. |
+| Late | Low | Create selective catches or peel for allied carries rather than forcing unsupported damage plays. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/leesin/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [All That Glitters...](https://universe.leagueoflegends.com/en_us/story/leesin-color-story) (story; catalogued, not read)

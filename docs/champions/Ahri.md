@@ -29,6 +29,18 @@ A vastaya who absorbs emotions and memories through consumed life essence, Ahri 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Farm toward your first purchase, manage jungle pressure, then roam after unlocking your ultimate. |
+| Mid | High | Push waves and hunt exposed enemies, using mobility to create picks around objectives. |
+| Late | Medium | Use concealment and flanking angles to catch vulnerable targets without abandoning your escape. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ahri/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A New Dawn](https://www.youtube.com/watch?v=vzHrjOMfHPY) (video; catalogued, not read)

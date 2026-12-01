@@ -29,6 +29,18 @@ Corki left Bandle City for Piltover's machinery and became a pilot in its aerial
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Balance farming and poke, looking to hit enemies and minions with the same abilities. |
+| Mid | Medium | Soften opponents before engagements and collect side-lane income without becoming isolated. |
+| Late | High | Poke from near your team and preserve your escape unless allies can support a commitment. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/corki/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

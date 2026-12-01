@@ -29,6 +29,18 @@ Galio is a magical stone defender who awakens in the presence of strong magic. H
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Protect early farm and health rather than forcing lane kills without an advantage. |
+| Mid | Medium | Collect side-lane income while monitoring allies for a timely ultimate response. |
+| Late | Medium | Stay near your team and use your ultimate to reinforce allied engagements or counter enemy pressure. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/galio/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Hero Wakes](https://universe.leagueoflegends.com/en_us/story/galio-color-story) (story; catalogued, not read)

@@ -29,6 +29,18 @@ Lux concealed her light magic within a Demacian noble family because discovery c
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use poke to gain lane pressure while shielding your partner against retaliation. |
+| Mid | Medium | Stay within allied protection and establish vision without exposing yourself alone. |
+| Late | Medium | Control objective approaches with your team and contribute safely from behind allied protection. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/lux/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Flesh and Stone](https://universe.leagueoflegends.com/en_us/story/flesh-and-stone) (story; catalogued, not read)

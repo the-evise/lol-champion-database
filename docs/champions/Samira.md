@@ -29,6 +29,18 @@ After losing her Shuriman home, Samira found a place in Noxus through dangerous 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Secure your first levels safely, then act on favorable openings created by your lane. |
+| Mid | High | Keep support protection nearby and collect side waves only when team actions permit it. |
+| Late | Medium | Remain with allies and attack accessible targets without exposing yourself to a reckless approach. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/samira/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Daredevil Impulse](https://universe.leagueoflegends.com/en_us/story/samira-color-story) (story; catalogued, not read)

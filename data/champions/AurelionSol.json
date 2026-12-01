@@ -243,7 +243,38 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:AurelionSol"
+    "source_id": "ddragon:AurelionSol",
+    "game_phases": {
+      "role": "mid",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Build your resource stacks through farming and look for safe opportunities to help side lanes."
+        },
+        "mid": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Combine wave pressure with rotations, collecting side-lane income between team actions."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Stay with allies, control approaching enemies and keep repositioning to sustain damage."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/aurelionsol/guide",
+      "source_id": "mobalytics:phases:AurelionSol",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [
+        "The guide mixes current stacking references with potentially older ability advice; the summary omits ability-specific claims."
+      ],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

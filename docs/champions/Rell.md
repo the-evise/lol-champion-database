@@ -29,6 +29,18 @@ The Black Rose subjected Rell to experiments intended to weaponize her control o
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Keep enough health to exploit early engage windows rather than accepting repeated free poke. |
+| Mid | Medium | Group with allies and look for crowd-control catches around objective setups. |
+| Late | Medium | Return to protecting your carries after the opening engagement instead of chasing alone. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/rell/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

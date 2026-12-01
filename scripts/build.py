@@ -3,6 +3,7 @@
 import argparse, collections, csv, datetime, hashlib, html, json, pathlib, re, sqlite3, sys
 from urllib.parse import quote
 from lua_table import parse
+from game_phases import load_profiles, attach_profile, phase_markdown
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DATA=ROOT/'data';CACHE=ROOT/'.cache'
 POSITIONS={'Top':'top','Jungle':'jungle','Middle':'mid','Bottom':'bottom','Support':'support'}
@@ -21,7 +22,7 @@ def build_sqlite(path,records,sources):
     con.executescript((ROOT/'schema.sql').read_text())
     con.executescript((ROOT/'skin_schema.sql').read_text())
     with con:
-        for table in ['skin_vibe_tags','skin_chromas','skin_line_memberships','skin_universe_memberships','skins','skin_lines','skin_universes','champion_roles','champion_themes','related_champions','champion_resources','abilities','sources','champions']:con.execute('DELETE FROM '+table)
+        for table in ['champion_phases','skin_vibe_tags','skin_chromas','skin_line_memberships','skin_universe_memberships','skins','skin_lines','skin_universes','champion_roles','champion_themes','related_champions','champion_resources','abilities','sources','champions']:con.execute('DELETE FROM '+table)
         for c in records:
             g=c['gameplay'];l=c['lore'];a=c['analysis'];r=g['ratings']
             con.execute('INSERT INTO champions VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(c['id'],c['riot_id'],c['name'],c['title'],l['region'],l['summary'],a['central_motivation'],g['range_type'],r.get('difficulty'),r.get('damage'),r.get('toughness'),r.get('control'),r.get('mobility'),r.get('utility'),json.dumps(c,ensure_ascii=False)))
@@ -31,6 +32,10 @@ def build_sqlite(path,records,sources):
             for t in l['related_champions']:con.execute('INSERT INTO related_champions VALUES (?,?,?,?)',(c['id'],t['id'],t['name'],'universe_curated_relation'))
             for t in l['resources']:con.execute('INSERT INTO champion_resources VALUES (?,?,?,?,?)',(c['id'],t['type'],t['title'],t['url'],t['review_status']))
             for t in g['abilities']:con.execute('INSERT INTO abilities VALUES (?,?,?,?)',(c['id'],t['slot'],t['name'],json.dumps(t,ensure_ascii=False)))
+            profile=g.get('game_phases')
+            if profile:
+                for phase,value in profile['phases'].items():
+                    con.execute('INSERT INTO champion_phases VALUES (?,?,?,?,?,?,?)',(c['id'],profile['role'],phase,value['potential'],value['summary'],profile['source_url'],profile['reviewed_at']))
         for s in sources:con.execute('INSERT INTO sources VALUES (?,?,?,?)',(s['id'],s['kind'],s['url'],json.dumps(s,ensure_ascii=False)))
         if (DATA/'skins.json').exists():
             for line in load(DATA/'skinlines.json'):con.execute('INSERT INTO skin_lines VALUES (?,?,?)',(line['id'],line['name'],json.dumps(line,ensure_ascii=False)))
@@ -53,7 +58,7 @@ def main():
     editorial={r['id']:r for r in csv.DictReader((DATA/'editorial.tsv').open(encoding='utf-8'),delimiter='\t')}
     pinned_path=DATA/'editorial_source_hashes.json';pins=load(pinned_path) if pinned_path.exists() else {}
     sources=[source('roster','riot_data_dragon',f'https://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/champion.json',CACHE/'roster.json',version=version),source('universe_index','riot_universe','https://universe-meeps.leagueoflegends.com/v1/en_us/champion-browse/index.json',CACHE/'universe_index.json'),source('wiki_champion_data','league_wiki','https://wiki.leagueoflegends.com/en-us/Module:ChampionData/data',CACHE/'wiki.json',revision_id=rev['revid'],revision_timestamp=rev['timestamp'],permalink=f'https://wiki.leagueoflegends.com/en-us/index.php?title=Module:ChampionData/data&oldid={rev["revid"]}',history_url='https://wiki.leagueoflegends.com/en-us/Module:ChampionData/data?action=history',license=load(CACHE/'wiki_rights.json')['query']['rightsinfo'])]
-    records=[];gaps=[]
+    records=[];gaps=[];phase_profiles=load_profiles()
     for id,b in roster['data'].items():
         up=CACHE/'universe'/(id+'.json');dp=CACHE/'ddragon'/(id+'.json')
         ud=load(up) if up.exists() else {};dd=load(dp) if dp.exists() else {};uc=ud.get('champion',{});d=dd.get('data',{}).get(id,{});w=byid.get(b['key'],{})
@@ -98,6 +103,7 @@ def main():
            'analysis':{'status':'exploratory_not_quiz_validated','central_motivation':ed['motivation'] if ed else None,'candidate_themes':themes,'personality_scores':None,'personality_quiz_ready':False,'gameplay_features':{**{k:((v-1)/2 if k=='difficulty' else v/3) if isinstance(v,(int,float)) else None for k,v in ratings.items() if k!='style'},'ability_vs_attack_style':ratings['style']/100 if isinstance(ratings['style'],(int,float)) else None},'feature_method':'Source rating normalization only: difficulty: (rating-1)/2; capabilities: rating/3; style/100. Not measured performance or personality.'},
            'provenance':{'lore':universe_id,'gameplay_api':game_id,'gameplay_wiki':'wiki_champion_data','editorial':'data/editorial.tsv','field_exceptions':['candidate themes and motivation are interpretations, not Riot labels','specific relationship types and unlisted species are unknown']},
            'coverage':{'universe_available':bool(uc),'full_biography_available':bool(full),'short_bio_editorial_review':reviewed,'full_biography_editorial_review':False,'linked_story_editorial_review':False,'wiki_available':bool(w),'game_data_available':bool(d),'continuity_reconciled':False}}
+        attach_profile(c,phase_profiles)
         records.append(c);write(DATA/'champions'/(id+'.json'),c)
     records.sort(key=lambda c:c['name'].casefold())
     expected={c['id'] for c in records}
@@ -123,7 +129,7 @@ def main():
         text+='## Gameplay snapshot\n\n| Field | Value |\n|---|---|\n'
         for k,v in [('Client positions',', '.join(g['positions']['client'])),('External positions',', '.join(g['positions']['external'])),('Wiki subclasses',', '.join(g['subclasses_wiki'])),('Range type',g['range_type']),('Resource',g['resource']),*g['ratings'].items()]:text+=f'| {k} | {v} |\n'
         text+='\nDifficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.\n\n'
-        text+='## Linked stories and media\n\n'
+        text+=phase_markdown(g.get('game_phases'))+'\n## Linked stories and media\n\n'
         text+='\n'.join(f'- [{r["title"]}]({r["url"]}) ({r["type"]}; catalogued, not read)' for r in l['resources']) or 'No linked resource in the retrieved profile.'
         text+='\n\n## Research status\n\n'+'\n'.join('- '+n for n in l['notes'])+'\n\nSee [source manifest](../../data/sources.json) for retrieval timestamps, hashes, and Wiki revision.\n'
         (dossiers/(c['id']+'.md')).write_text(text,encoding='utf-8')

@@ -222,7 +222,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:XinZhao"
+    "source_id": "ddragon:XinZhao",
+    "game_phases": {
+      "role": "jungle",
+      "phases": {
+        "early": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Look for ganks that help your lanes while keeping objective opportunities in view."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Continue collecting camps and coordinate dragon control rather than neglecting jungle progress."
+        },
+        "late": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Engage with allied support and return to protecting your carries after the initial entry."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/xinzhao/guide",
+      "source_id": "mobalytics:phases:XinZhao",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

@@ -29,6 +29,18 @@ Seraphine hears other people's souls as music. After learning to work with that 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Combine lane poke with protection for your partner, committing only after creating an advantage. |
+| Mid | Medium | Stay with teammates and establish vision without becoming an easy isolated target. |
+| Late | High | Group near objectives and keep your supportive presence available for decisive team fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/seraphine/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Standing Room Only](https://universe.leagueoflegends.com/en_us/story/seraphine-color-story) (story; catalogued, not read)

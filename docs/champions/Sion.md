@@ -29,6 +29,18 @@ Noxus resurrected a celebrated warlord to fight again, but little of his former 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build farm and levels safely before looking for heavier lane commitments. |
+| Mid | Medium | Pressure side lanes between team actions and contest favorable opportunities to advance structures. |
+| Late | Medium | Stay grouped and protect your carries rather than leaving them exposed to a forced fight. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/sion/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [In the Mind of Madness](https://universe.leagueoflegends.com/en_us/story/sion-color-story) (story; catalogued, not read)

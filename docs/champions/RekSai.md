@@ -29,6 +29,18 @@ Rek'Sai hunts beneath Shurima, using tunnels to ambush prey. Her feeding and off
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use early ganks to generate lane advantages while keeping objective opportunities in view. |
+| Mid | High | Preserve jungle income and turn team pressure into control of remaining objectives. |
+| Late | Low | Commit to priority targets with allied support and avoid dying before major objective contests. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/reksai/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Terror Beneath](https://www.youtube.com/watch?v=OcB-FreSnG8) (video; catalogued, not read)

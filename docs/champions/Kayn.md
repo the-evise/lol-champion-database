@@ -29,6 +29,18 @@ Kayn hopes to lead the Order of Shadow and advance Ionian supremacy. He uses the
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Mix farming with suitable skirmishes to work toward your chosen transformation. |
+| Mid | High | Use concealed approaches to catch isolated enemies or reach vulnerable backline targets. |
+| Late | Medium | Coordinate with allies and adapt your protection or flanking role to your transformation. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/kayn/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Blade of Millennia](https://universe.leagueoflegends.com/en_us/story/kayn-color-story) (story; catalogued, not read)

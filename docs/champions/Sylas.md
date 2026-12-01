@@ -29,6 +29,18 @@ Demacia first used Sylas's ability to detect magic and later imprisoned him. Aft
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use suitable lane openings to build pressure and exploit favorable ultimate opportunities. |
+| Mid | High | Farm side lanes between ultimate windows and rotate when your team can follow a catch. |
+| Late | High | Stay with allies and use control or threat to keep your carries alive during grouped fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/sylas/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Shackles of Belief](https://universe.leagueoflegends.com/en_us/story/shackles-of-belief) (story; catalogued, not read)

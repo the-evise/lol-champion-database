@@ -29,6 +29,18 @@ Hwei uses magical painting to challenge criminals and comfort people they hurt. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Unlock your basic kit safely, then use range to harass and coordinate fights with your jungler. |
+| Mid | Medium | Collect side waves under vision and join team actions as your core purchases arrive. |
+| Late | Medium | Stay protected with allies and use crowd control or your ultimate to catch exposed enemies. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/hwei/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Paintings Framed in Half-Light](https://universe.leagueoflegends.com/en_us/story/paintings-framed-in-half-light) (story; catalogued, not read)

@@ -29,6 +29,18 @@ The Ruination fused a violent cavalry leader with his mount and bound him to the
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Mix frequent ganks with camp income and invade only when the opportunity supports it. |
+| Mid | High | Turn skirmish pressure into objectives while maintaining your farming tempo. |
+| Late | Medium | Look for an engagement or catch, then return to defending allies when the fight requires it. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/hecarim/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [No One Lives](https://universe.leagueoflegends.com/en_us/story/hecarim-color-story) (story; catalogued, not read)

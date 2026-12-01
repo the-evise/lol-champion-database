@@ -29,6 +29,18 @@ Twisted Fate travels through gambling, deception, and charm. He projects a relax
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use safe poke while building farm and the levels needed to influence the map. |
+| Mid | Medium | Collect side waves between rotations and use your ranged pressure to support a siege. |
+| Late | Medium | Remain with allies and look for a catch that creates an objective or numbers advantage. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/twistedfate/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Twist of Fate](https://www.youtube.com/watch?v=tEnsqpThaFg) (video; catalogued, not read)

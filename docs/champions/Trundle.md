@@ -29,6 +29,18 @@ Trundle defends his domain with cunning and overwhelming violence. His True Ice 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build early income and levels before looking for favorable lane skirmishes. |
+| Mid | Medium | Draw attention in a side lane and use your dueling opportunities to advance objectives. |
+| Late | Medium | Stay with allies when grouped action is required and help protect your carries. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/trundle/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Feast Fit for A King](https://universe.leagueoflegends.com/en_us/story/feast-fit-for-a-king) (story; catalogued, not read)

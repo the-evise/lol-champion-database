@@ -29,6 +29,18 @@ Nunu set out to defeat a monster and instead befriended the magical yeti Willump
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Balance objective securing with camp income and frequent opportunities to help your lanes. |
+| Mid | Medium | Continue farming and coordinate dragon control with your team's pressure. |
+| Late | Medium | Use an angled approach to start pressure, then protect your allies as the fight develops. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/nunu/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Legend of the Frozen Watchers](https://universe.leagueoflegends.com/en_us/story/legend-of-the-frozen-watchers) (story; catalogued, not read)

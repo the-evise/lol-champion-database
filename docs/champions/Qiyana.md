@@ -29,6 +29,18 @@ As the youngest royal heir in Ixaocan, Qiyana seeks authority beyond her positio
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Unlock your basic abilities before emphasizing ganks on exposed, vulnerable lanes. |
+| Mid | High | Use burst opportunities and repeated catches to extend your advantage across the map. |
+| Late | Medium | Approach through concealment and time your ultimate without rushing into available enemy crowd control. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/qiyana/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Fit to Rule](https://universe.leagueoflegends.com/en_us/story/qiyana-color-story) (story; catalogued, not read)

@@ -29,6 +29,18 @@ Sejuani leads the Winter's Claw through conditions she sees as a continuous figh
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build toward level six and use ultimate opportunities to help your lanes establish leads. |
+| Mid | High | Maintain camp income and coordinate control of dragons and other major objectives. |
+| Late | Medium | Engage with allied support, then return to protecting vulnerable teammates when necessary. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/sejuani/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Enter the Freljord](https://www.youtube.com/watch?v=gPBUcguEGAI) (video; catalogued, not read)

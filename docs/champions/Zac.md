@@ -29,6 +29,18 @@ Zac emerged from toxic material in Zaun and developed into a self-aware being. R
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Mix helpful ganks with jungle progress and accessible objective opportunities. |
+| Mid | Medium | Continue farming between team actions and avoid falling behind while the map opens up. |
+| Late | Medium | Approach with allies nearby, then return to protecting your carries after engaging. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/zac/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Protection](https://universe.leagueoflegends.com/en_us/story/zac-color-story) (story; catalogued, not read)

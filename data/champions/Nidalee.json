@@ -220,7 +220,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Nidalee"
+    "source_id": "ddragon:Nidalee",
+    "game_phases": {
+      "role": "jungle",
+      "phases": {
+        "early": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Create early pressure through ganks and objective opportunities while maintaining jungle progress."
+        },
+        "mid": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Keep collecting camps and nearby income rather than sacrificing your lead to idle grouping."
+        },
+        "late": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Stay near allies and help protect your carries instead of attempting isolated late-game plays."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/nidalee/guide",
+      "source_id": "mobalytics:phases:Nidalee",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

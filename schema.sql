@@ -25,6 +25,17 @@ CREATE TABLE IF NOT EXISTS abilities (
  PRIMARY KEY(champion_id,slot)
 );
 CREATE TABLE IF NOT EXISTS sources (id TEXT PRIMARY KEY, kind TEXT, url TEXT, record_json TEXT);
+CREATE TABLE IF NOT EXISTS champion_phases (
+ champion_id TEXT NOT NULL REFERENCES champions(id),
+ role TEXT NOT NULL CHECK(role IN ('top','jungle','mid','bottom','support')),
+ phase TEXT NOT NULL CHECK(phase IN ('early','mid','late')),
+ potential TEXT NOT NULL CHECK(potential IN ('low','medium','high')),
+ summary TEXT NOT NULL,
+ source_url TEXT NOT NULL,
+ reviewed_at TEXT NOT NULL,
+ PRIMARY KEY(champion_id,role,phase)
+);
+CREATE INDEX IF NOT EXISTS phase_potential_lookup ON champion_phases(phase,potential,role);
 CREATE INDEX IF NOT EXISTS roles_lookup ON champion_roles(role,source_kind);
 CREATE INDEX IF NOT EXISTS themes_lookup ON champion_themes(theme);
 CREATE VIEW IF NOT EXISTS role_candidates AS

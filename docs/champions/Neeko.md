@@ -29,6 +29,18 @@ Neeko survived the loss of her vastayan tribe and can borrow other people's appe
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use brush concealment to harass without unnecessarily disrupting your partner's wave. |
+| Mid | High | Roam for catches and coordinate your ultimate with allies during grouped fights. |
+| Late | Medium | Keep your ultimate available and use a concealed approach to enable a coordinated engagement. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/neeko/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Monster of Kalduga Outpost](https://universe.leagueoflegends.com/en_us/story/neeko-color-story) (story; catalogued, not read)

@@ -29,6 +29,18 @@ Universe's profile presents Jarvan as Demacia's prince, balancing inherited expe
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Create pressure through early ganks while keeping camp income and objectives on schedule. |
+| Mid | High | Seek catches and coordinate objective contests that exploit your team's numbers advantage. |
+| Late | Low | Stay alive for objectives, isolate a useful target and then help protect your carries. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/jarvaniv/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Ivory, Ebony, Jasper](https://universe.leagueoflegends.com/en_us/story/jarvaniv-color-story) (story; catalogued, not read)

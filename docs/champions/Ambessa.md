@@ -29,6 +29,18 @@ Ambessa leads the Medarda family and commands Noxian forces with calculated forc
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Control the wave near your side and coordinate committed attacks with your jungler. |
+| Mid | Medium | Balance side-lane income with coordinated pressure on vulnerable targets in team fights. |
+| Late | Medium | Stay near allies, punish isolated opponents and commit when your team can follow. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ambessa/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

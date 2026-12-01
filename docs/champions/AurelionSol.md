@@ -29,6 +29,18 @@ A celestial creator of stars, Aurelion Sol was deceived by Targon's Aspects and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build your resource stacks through farming and look for safe opportunities to help side lanes. |
+| Mid | High | Combine wave pressure with rotations, collecting side-lane income between team actions. |
+| Late | Medium | Stay with allies, control approaching enemies and keep repositioning to sustain damage. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/aurelionsol/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Aurelion Sol: The Star Forger Returns](https://www.youtube.com/watch?v=CAAnY_L4Pp4) (video; catalogued, not read)

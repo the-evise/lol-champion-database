@@ -29,6 +29,18 @@ Vex chooses isolation in the Shadow Isles with her powerful shadow. Rather than 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Manage mana and passive timing while combining wave clear with harassment. |
+| Mid | Medium | Favor grouped skirmishes and attend objectives where your area damage can affect several targets. |
+| Late | Medium | Use burst and ultimate opportunities to catch vulnerable enemies from concealed setups. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/vex/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Meaning in Misery](https://universe.leagueoflegends.com/en_us/story/vex-color-story) (story; catalogued, not read)

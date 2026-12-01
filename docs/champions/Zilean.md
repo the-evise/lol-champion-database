@@ -29,6 +29,18 @@ Zilean tried to save Icathia through time magic and now searches across possible
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use early level windows to create favorable trades alongside your lane partner. |
+| Mid | High | Stay with teammates and avoid exposed movement while establishing vision or rotating. |
+| Late | High | Remain grouped near objectives and preserve your supportive presence for decisive fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/zilean/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Where Icathia Once Stood](https://universe.leagueoflegends.com/en_us/story/where-icathia-once-stood) (story; catalogued, not read)

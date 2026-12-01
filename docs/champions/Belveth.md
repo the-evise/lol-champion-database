@@ -29,6 +29,18 @@ Born from a city consumed by the Void, Bel'Veth carries absorbed memories and kn
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build gold and experience, gank accessible targets and pursue objectives that enable transformation. |
+| Mid | High | Convert item advantages into objective fights, empowered form and pressure on structures. |
+| Late | High | Follow allied initiation, avoid key crowd control and use takedown opportunities to sustain your momentum. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/belveth/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Pinwheel](https://universe.leagueoflegends.com/en_us/story/belveth-color-story) (story; catalogued, not read)

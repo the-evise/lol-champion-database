@@ -29,6 +29,18 @@ Yunara spent centuries in the spirit realm training with a Kinkou relic. Her com
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Prepare favorable early trades through your ability sequence and rotate after taking your lane tower. |
+| Mid | Medium | Stay near support protection and coordinate catches instead of risking isolated movement. |
+| Late | Medium | Remain behind your team's protection and prioritize survival through important objective fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/yunara/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

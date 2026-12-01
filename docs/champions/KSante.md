@@ -29,6 +29,18 @@ K'Sante protects Nazumah against enormous beasts and hostile Ascended. A broken 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Manage your wave and ability sequence carefully, creating room for coordinated jungle assistance. |
+| Mid | Medium | Balance side-lane income with crowd-control catches and protection for your carries. |
+| Late | Medium | Group as your team's frontline and isolate key threats without leaving your carries unsupported. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ksante/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Everything We Should Have Said](https://universe.leagueoflegends.com/en_us/story/ksante-color-story) (story; catalogued, not read)

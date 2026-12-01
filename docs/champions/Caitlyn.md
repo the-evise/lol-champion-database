@@ -29,6 +29,18 @@ Caitlyn is a Piltover investigator who relies on observation, planning, and mark
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use lane range and wave pressure to damage towers and punish exposed opponents. |
+| Mid | Low | Rotate toward mid after taking your tower, preserving your escape and support protection. |
+| Late | High | Attack safely from behind allies and reposition continuously instead of chasing distant targets. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/caitlyn/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Thrill of the Chase](https://universe.leagueoflegends.com/en_us/story/caitlyn-color-story) (story; catalogued, not read)

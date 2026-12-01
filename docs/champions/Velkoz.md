@@ -29,6 +29,18 @@ Vel'Koz studies the physical world to discover weaknesses the Void can exploit. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Harass from range and convert lane pressure into opportunities to rotate with your partner. |
+| Mid | High | Poke before engagements and help prepare vision around the next objective. |
+| Late | Medium | Remain grouped near objective action and avoid isolated movement while contributing damage safely. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/velkoz/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [First Contact](https://www.youtube.com/watch?v=fyb2KC-q7ls) (video; catalogued, not read)

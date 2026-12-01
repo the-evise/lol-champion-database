@@ -29,6 +29,18 @@ After Norra vanished, Yuumi took responsibility for a magical book that opens po
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Combine safe poke with shielding for your lane partner rather than forcing unsupported commitments. |
+| Mid | Medium | Stay with allies and avoid exposing yourself during rotations or vision setups. |
+| Late | Medium | Remain with the team around objectives and preserve your supportive presence for fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/yuumi/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Biggest Catch](https://universe.leagueoflegends.com/en_us/story/yuumi-color-story) (story; catalogued, not read)

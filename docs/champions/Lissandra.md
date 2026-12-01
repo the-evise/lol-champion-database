@@ -29,6 +29,18 @@ Lissandra's Frostguard presents her as a source of wisdom and healing. Beneath t
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build early levels safely, then use wave pressure to create opportunities for aggression. |
+| Mid | High | Maintain side-lane income while staying ready to join nearby team actions. |
+| Late | Medium | Prepare your ultimate and defensive tools before fights, using control to protect your carries. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/lissandra/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Legend of the Frozen Watchers](https://universe.leagueoflegends.com/en_us/story/legend-of-the-frozen-watchers) (story; catalogued, not read)

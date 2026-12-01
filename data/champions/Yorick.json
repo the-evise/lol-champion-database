@@ -245,7 +245,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Yorick"
+    "source_id": "ddragon:Yorick",
+    "game_phases": {
+      "role": "top",
+      "phases": {
+        "early": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Protect income through early levels before looking for favorable lane skirmishes."
+        },
+        "mid": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Pressure side lanes and use dueling opportunities to contest structures and draw responses."
+        },
+        "late": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Regroup when team protection is needed rather than remaining absent from a forced fight."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/yorick/guide",
+      "source_id": "mobalytics:phases:Yorick",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

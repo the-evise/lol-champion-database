@@ -29,6 +29,18 @@ Viktor embraced a transformed existence under the belief that removing emotion w
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Emphasize farm and experience while avoiding fights before your damage develops. |
+| Mid | Medium | Maintain income through rotations and use wave clear to support or prevent sieges. |
+| Late | High | Stay grouped and punish exposed enemies to create favorable fights or objective opportunities. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/viktor/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

@@ -29,6 +29,18 @@ Zaahen once accepted imprisonment within his weapon to resist corruption. Free a
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use lane aggression and passive-stack awareness to build an early advantage. |
+| Mid | High | Pressure side lanes and structures while punishing opponents who contest your dueling strength. |
+| Late | Medium | Approach carries from a flank and prepare your ultimate and passive window before committing. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/zaahen/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

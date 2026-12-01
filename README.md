@@ -35,6 +35,14 @@ Every skin now has **exactly two simple aesthetic vibe tags**, such as **mysteri
 
 Example dossiers: [Ahri](docs/champions/Ahri.md), [Jhin](docs/champions/Jhin.md), [Braum](docs/champions/Braum.md), [Locke](docs/champions/Locke.md).
 
+## Game-phase profiles
+
+Each champion now has brief early, mid and late plans plus **Low / Medium / High potential**, based on the role covered by its Mobalytics guide. Summaries are original paraphrases; labels map the guide’s Weak / Average / Strong ratings. This is a reviewed strategy snapshot, not current win-rate data.
+
+[Browse the phase data](data/champion_phases.json) · [CSV: 519 phase rows](data/champion_phases.csv) · [Method and source quality](docs/GAME_PHASES.md)
+
+Skin matching is on hold; archived skin data is not used for these gameplay profiles.
+
 ## What is included
 
 | Layer | Coverage | Contents |

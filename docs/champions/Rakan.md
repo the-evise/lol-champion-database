@@ -29,6 +29,18 @@ Rakan was known for performance, celebration, and disruption before dedicating h
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use early level windows to create favorable trades alongside your lane partner. |
+| Mid | High | Stay near teammates and avoid exposed vision routes while preparing coordinated plays. |
+| Late | Medium | Help establish objective vision with allies and preserve your presence for grouped fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/rakan/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Xayah and Rakan: Wild Magic](https://youtu.be/O4PDzBnBMU4) (video; catalogued, not read)

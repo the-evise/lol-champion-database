@@ -29,6 +29,18 @@ Kayle inherited celestial power and once protected Demacia alongside Morgana. Di
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Preserve health and experience while farming toward your first major level upgrades. |
+| Mid | Medium | Prioritize safe side-lane income and experience, joining only fights that justify delaying your growth. |
+| Late | High | Group for important fights and combine sustained attacks with well-timed ultimate protection. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/kayle/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [In the Fires of Justice](https://universe.leagueoflegends.com/en_us/story/kayle-color-story) (story; catalogued, not read)

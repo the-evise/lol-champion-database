@@ -29,6 +29,18 @@ Rengar hunts dangerous creatures for the satisfaction of the pursuit rather than
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build toward level six and convert ultimate availability into opportunities to help your lanes. |
+| Mid | High | Keep clearing camps and contest objectives alongside your team instead of neglecting income. |
+| Late | Medium | Seek vulnerable targets near your team and turn successful catches into major objective pressure. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/rengar/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A New Dawn](https://www.youtube.com/watch?v=vzHrjOMfHPY) (video; catalogued, not read)

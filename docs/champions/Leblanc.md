@@ -29,6 +29,18 @@ LeBlanc is a longstanding manipulator associated with the Black Rose. Her duplic
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Preserve health through initial levels, then use your developed kit to pressure lane opponents. |
+| Mid | High | Collect side waves and punish isolated enemies moving between lanes. |
+| Late | Low | Use hidden approaches to threaten vulnerable targets without committing through a grouped frontline. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/leblanc/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Everywhere, and Everyone](https://universe.leagueoflegends.com/en_us/story/leblanc-everywhere-and-everyone) (story; catalogued, not read)

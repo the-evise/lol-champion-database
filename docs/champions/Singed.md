@@ -29,6 +29,18 @@ Singed sells exceptional alchemical skill with little concern for its victims. H
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Choose a suitable farming approach and look for roams after moving your wave. |
+| Mid | High | Apply side-lane pressure and make opponents respond while monitoring team opportunities. |
+| Late | Low | Regroup when enemies assemble and look for vulnerable targets before major objective fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/singed/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Host](https://universe.leagueoflegends.com/en_us/story/the-host) (story; catalogued, not read)

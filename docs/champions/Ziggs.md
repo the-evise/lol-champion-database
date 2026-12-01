@@ -29,6 +29,18 @@ Bored by predictable work in Piltover, Ziggs moved to Zaun after befriending Jin
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Combine wave pressure with poke to weaken your opponents and gain lane control. |
+| Mid | Medium | Rotate toward mid and convert your ranged pressure into sieges and map control. |
+| Late | High | Stay protected while damaging towers and using your range to support coordinated objective pressure. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ziggs/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Ziggs Art Spotlight](https://www.youtube.com/watch?v=V4HDIir4DyA) (video; catalogued, not read)

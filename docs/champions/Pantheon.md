@@ -29,6 +29,18 @@ Atreus survived the death of the celestial Aspect that had occupied his body. He
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Control lane brushes and use poke or targeted crowd control to punish exposed opponents. |
+| Mid | Medium | Coordinate with your jungler to catch priority enemies and influence nearby objective fights. |
+| Late | Low | Favor selective catches and objective presence over forcing full engagements without an advantage. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/pantheon/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [For Those Who Have Fallen](https://universe.leagueoflegends.com/en_us/story/pantheon-color-story) (story; catalogued, not read)

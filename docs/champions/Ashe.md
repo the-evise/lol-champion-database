@@ -29,6 +29,18 @@ Ashe leads the Avarosan people while carrying expectations tied to an ancient he
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use range and poke to gain lane pressure while scouting before pushing forward. |
+| Mid | Medium | Rotate after taking towers, scout objective approaches and hold your arrow for a clear opening. |
+| Late | High | Stay behind protection, kite nearby threats and use your arrow to establish a numbers advantage. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ashe/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Enter the Freljord](https://www.youtube.com/watch?v=gPBUcguEGAI) (video; catalogued, not read)

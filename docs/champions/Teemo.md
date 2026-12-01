@@ -29,6 +29,18 @@ Teemo leads the Bandle Scouts in exploring Runeterra, collecting merit badges, a
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Build income through controlled trades, avoiding unnecessary early exposure despite your lane threat. |
+| Mid | Medium | Apply side-lane pressure and contest favorable duels while watching your team's position. |
+| Late | High | Stay grouped when a fight is imminent and help keep your damage dealers safe. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/teemo/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

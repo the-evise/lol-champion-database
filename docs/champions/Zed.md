@@ -29,6 +29,18 @@ Zed founded the Order of Shadow to turn Ionian traditions into a force against i
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use favorable lane aggression and roaming opportunities to build a lead through isolated kills. |
+| Mid | High | Collect side waves and approach enemy carries from a flank within reach of your team. |
+| Late | Low | Seek exposed targets before objective fights and avoid unsupported attacks on a grouped enemy team. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/zed/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [ZED: DEATH MARK](https://youtu.be/5nzeQ-vHF34) (video; catalogued, not read)

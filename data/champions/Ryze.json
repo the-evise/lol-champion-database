@@ -281,7 +281,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Ryze"
+    "source_id": "ddragon:Ryze",
+    "game_phases": {
+      "role": "mid",
+      "phases": {
+        "early": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Prioritize farm and experience instead of forcing fights before your damage develops."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Build income in a side lane, then regroup when the map begins to demand team presence."
+        },
+        "late": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Stay near your team and use repeated damage to soften opponents before committing."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/ryze/guide",
+      "source_id": "mobalytics:phases:Ryze",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

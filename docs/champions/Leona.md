@@ -29,6 +29,18 @@ Leona serves the Solari as a warrior empowered by the sun's celestial Aspect. Sh
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Protect your health and exploit early level advantages to initiate favorable lane fights. |
+| Mid | High | Move with allies and use ultimate catches to create objective or teamfight opportunities. |
+| Late | Medium | Stay near your carry and return to protecting them after your opening crowd-control sequence. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/leona/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A New Dawn](https://www.youtube.com/watch?v=vzHrjOMfHPY) (video; catalogued, not read)

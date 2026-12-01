@@ -29,6 +29,18 @@ The destruction of his clan drove Tryndamere toward revenge and relentless comba
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Look for favorable lane aggression and use ultimate windows to extend your advantage. |
+| Mid | Medium | Pressure side lanes and punish opponents who try to contest a favorable duel. |
+| Late | High | Exploit exposed side-lane targets while remaining ready to join allies against grouped enemies. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/tryndamere/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Smoldering Coal](https://universe.leagueoflegends.com/en_us/story/tryndamere-color-story) (story; catalogued, not read)

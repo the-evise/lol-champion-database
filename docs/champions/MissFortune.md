@@ -29,6 +29,18 @@ Sarah Fortune became a feared Bilgewater captain after Gangplank murdered her fa
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use lane poke to pressure opponents and rotate your tower advantage toward mid. |
+| Mid | High | Stay with your support and seek coordinated catches instead of unsupported movement. |
+| Late | Medium | Position behind allies and preserve your survival while contributing damage to team fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/missfortune/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Climb](https://youtu.be/3Eu7NzzHC84) (video; catalogued, not read)

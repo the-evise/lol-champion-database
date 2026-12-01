@@ -29,6 +29,18 @@ Experiments transformed Warwick into a creature driven by blood and chemically i
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Maintain jungle income toward your ultimate and use it to create successful ganks. |
+| Mid | Medium | Keep collecting camps and coordinate dragon contests with your team. |
+| Late | Low | Initiate alongside allies, then help protect your carries instead of chasing without support. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/warwick/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Warwick: The Wrath of Zaun](https://www.youtube.com/watch?v=fsnDbealN9E) (video; catalogued, not read)

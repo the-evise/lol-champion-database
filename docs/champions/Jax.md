@@ -29,6 +29,18 @@ The destruction of Icathia left Jax as the last surviving Kohari defender. Carry
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build levels and income, accepting safer farming when the matchup prevents favorable trades. |
+| Mid | High | Draw side-lane pressure through dueling and rotate when your team faces a forced fight. |
+| Late | High | Continue split pressure only while allies are safe, remaining ready to join objective fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/jax/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A New Dawn](https://www.youtube.com/watch?v=vzHrjOMfHPY) (video; catalogued, not read)

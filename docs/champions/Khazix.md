@@ -29,6 +29,18 @@ Kha'Zix grows by hunting dangerous prey and changing in response to difficulty. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Look for favorable duels and ganks that establish a lead without neglecting objectives. |
+| Mid | High | Ambush isolated enemies and use successful catches to secure nearby objectives. |
+| Late | Medium | Approach from concealment and seek vulnerable targets rather than revealing your entry too early. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/khazix/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Adaptation](https://universe.leagueoflegends.com/en_us/story/khazix-color-story) (story; catalogued, not read)

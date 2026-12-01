@@ -29,6 +29,18 @@ Smolder is a young dragon growing up under his mother's protection near Noxus. H
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build farm while punishing spent enemy abilities and favorable early level windows. |
+| Mid | High | Stay protected by your support and participate in coordinated catches near your team. |
+| Late | High | Fight beside allies, preserve your escape and damage the nearest safe target. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/smolder/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

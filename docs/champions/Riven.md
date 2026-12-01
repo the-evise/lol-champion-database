@@ -29,6 +29,18 @@ Riven earned status as a Noxian soldier before the Ionian campaign destroyed her
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use suitable lane aggression and ultimate windows to establish a lead. |
+| Mid | Medium | Apply side-lane pressure and contest favorable duels while remaining ready to assist your team. |
+| Late | Medium | Approach from a flank with allied support, then adapt between threatening carries and protecting teammates. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/riven/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Seams and Scars](https://universe.leagueoflegends.com/en_us/story/riven-color-story) (story; catalogued, not read)

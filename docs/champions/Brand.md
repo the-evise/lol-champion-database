@@ -29,6 +29,18 @@ Kegan Rodhe became Brand after betraying his companions to seize a World Rune. T
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use repeated poke to weaken your lane opponents, managing mana before committing. |
+| Mid | Medium | Soften enemies before fights and stay with your lane partner while establishing vision. |
+| Late | Medium | Stay protected and seek clustered enemies so your ultimate can spread damage effectively. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/brand/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [From The Ashes](https://universe.leagueoflegends.com/en_us/story/from-the-ashes) (story; catalogued, not read)

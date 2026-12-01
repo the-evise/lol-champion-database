@@ -29,6 +29,18 @@ Yone returned from death after killing a spirit-realm predator with its own weap
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Trade when your lane position permits while keeping farm and experience progressing. |
+| Mid | Medium | Balance side-lane income with angled approaches to fights your allies can support. |
+| Late | Medium | Stay near your team and look for vulnerable targets before major grouped engagements. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/yone/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Severed](https://universe.leagueoflegends.com/en_us/story/yone-color-story) (story; catalogued, not read)

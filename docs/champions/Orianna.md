@@ -29,6 +29,18 @@ Orianna's failing human body was gradually replaced with clockwork after an acci
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Poke while protecting your early levels and avoid turning harassment into unnecessary risk. |
+| Mid | Medium | Maintain side-lane income between rotations and use poke to support coordinated sieges. |
+| Late | High | Stay grouped and prepare your ultimate and defensive options before a decisive fight. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/orianna/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Fieram](https://universe.leagueoflegends.com/en_us/story/orianna-color-story) (story; catalogued, not read)

@@ -29,6 +29,18 @@ Veigar's interest in celestial magic was distorted by captivity in the Immortal 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Prioritize farm and experience before attempting fights that require developed damage. |
+| Mid | Medium | Continue stacking in a side lane and regroup as the enemy starts moving together. |
+| Late | High | Stay with allies and use cage opportunities to create a catch before a decisive fight. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/veigar/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The True and Ghastly Tale of the Beast of Boleham Tower](https://universe.leagueoflegends.com/en_us/story/veigar-color-story) (story; catalogued, not read)

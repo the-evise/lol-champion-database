@@ -29,6 +29,18 @@ Garen commands Demacia's Dauntless Vanguard and embodies the public ideals of th
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Build your early levels safely, then use your ultimate to finish favorable lane fights. |
+| Mid | High | Draw side-lane pressure and punish vulnerable enemies when you can convert a catch into progress. |
+| Late | Low | Stay near allies and prioritize protecting them or finishing an exposed target with team support. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/garen/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Twist of Fate](https://www.youtube.com/watch?v=tEnsqpThaFg) (video; catalogued, not read)

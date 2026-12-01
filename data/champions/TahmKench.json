@@ -262,7 +262,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:TahmKench"
+    "source_id": "ddragon:TahmKench",
+    "game_phases": {
+      "role": "support",
+      "phases": {
+        "early": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Protect your lane partner and avoid taking unnecessary poke while developing your early kit."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Move with allies and establish vision without exposing yourself to isolated catches."
+        },
+        "late": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Stay grouped near objectives and preserve your protective presence for your teammates."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/tahmkench/guide",
+      "source_id": "mobalytics:phases:TahmKench",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

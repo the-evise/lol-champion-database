@@ -29,6 +29,18 @@ A former Shuriman defender became a darkin imprisoned inside a weapon. By taking
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Build levels before committing; trade around Q sweet spots and passive attacks. |
+| Mid | High | Pressure side lanes between fights, then flank while your ultimate is available. |
+| Late | Medium | Stay within reach of allies and threaten carries from a flank with your ultimate ready. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/aatrox/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Aatrox: World Ender | Champion Teaser](https://youtu.be/s8p_brCVNOA) (video; catalogued, not read)

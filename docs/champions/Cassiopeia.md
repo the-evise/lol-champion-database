@@ -29,6 +29,18 @@ A Noxian noble seeking ancient power in Shurima was transformed by a tomb guardi
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Manage mana carefully and favor sustained trades when you can keep applying damage. |
+| Mid | Medium | Farm side waves and seek confined fights where your ultimate can create an opening. |
+| Late | High | Prioritize survival near your team and punish enemies that expose themselves to your ultimate. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/cassiopeia/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Shedding of Skin](https://universe.leagueoflegends.com/en_us/story/cassiopeia-color-story) (story; catalogued, not read)

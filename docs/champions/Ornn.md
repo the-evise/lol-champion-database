@@ -29,6 +29,18 @@ Ornn is a reclusive Freljordian forge deity devoted to making things of exceptio
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build early levels safely and trade only when your lane position supports it. |
+| Mid | Medium | Maintain side-lane income and pressure while remaining prepared to rotate for team actions. |
+| Late | High | Group with allies and coordinate engagements around your ultimate rather than fighting without it. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/ornn/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Voice from the Hearth](https://universe.leagueoflegends.com/en_us/story/ornn-color-story) (story; catalogued, not read)

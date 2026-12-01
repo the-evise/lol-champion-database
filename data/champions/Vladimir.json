@@ -242,7 +242,36 @@
         "data_caveat": "Static API values may omit conditional changes or special cases."
       }
     ],
-    "source_id": "ddragon:Vladimir"
+    "source_id": "ddragon:Vladimir",
+    "game_phases": {
+      "role": "mid",
+      "phases": {
+        "early": {
+          "potential": "low",
+          "source_rating": "Weak",
+          "summary": "Prioritize safe income and levels before seeking fights that depend on stronger scaling."
+        },
+        "mid": {
+          "potential": "medium",
+          "source_rating": "Average",
+          "summary": "Keep collecting waves and use your clear to support map pressure between team actions."
+        },
+        "late": {
+          "potential": "high",
+          "source_rating": "Strong",
+          "summary": "Stay near allies and punish vulnerable enemy positioning before important grouped fights."
+        }
+      },
+      "source_name": "Mobalytics",
+      "source_url": "https://mobalytics.gg/lol/champions/vladimir/guide",
+      "source_id": "mobalytics:phases:Vladimir",
+      "reviewed_at": "2026-12-01",
+      "summary_kind": "original_brief_paraphrase",
+      "rating_method": "guide_label_mapping",
+      "verified_patch": null,
+      "source_quality_notes": [],
+      "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    }
   },
   "analysis": {
     "status": "exploratory_not_quiz_validated",

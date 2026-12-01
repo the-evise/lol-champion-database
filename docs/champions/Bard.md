@@ -29,6 +29,18 @@ Bard moves through the world pursuing a cosmic balance that mortals do not alway
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Collect nearby chimes, threaten favorable stuns and roam when your lane partner can manage safely. |
+| Mid | Medium | Coordinate roaming plays with allies while placing vision and leaving useful healing shrines. |
+| Late | Medium | Disrupt objective setups, catch exposed enemies and keep collecting chimes between team actions. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/bard/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Testimony of the Balladeer](https://universe.leagueoflegends.com/en_us/story/bard-color-story) (story; catalogued, not read)

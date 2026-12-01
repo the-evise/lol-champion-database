@@ -29,6 +29,18 @@ Bilgewater legends describe Nautilus as an armored figure driven by betrayal ben
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Preserve enough health to exploit early level windows with coordinated crowd control. |
+| Mid | Medium | Stay with allies and use your ultimate to create catches near important objectives. |
+| Late | Medium | Protect your carry after initiating rather than remaining committed to an unsupported chase. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/nautilus/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Legends of Bilgewater: Nautilus & The Ophidian](https://youtu.be/aSNzccB5hbc) (video; catalogued, not read)

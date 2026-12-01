@@ -29,6 +29,18 @@ Zoe serves as Targon's cosmic messenger while approaching existence as an opport
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use safe ranged poke to create lane pressure without sacrificing your early position. |
+| Mid | High | Maintain income through rotations and use ranged harassment to support your team's siege. |
+| Late | Medium | Stay with allies and look for a crowd-control catch that creates an objective advantage. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/zoe/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Meet Zoe](https://universe.leagueoflegends.com/en_us/story/zoe-color-story) (story; catalogued, not read)

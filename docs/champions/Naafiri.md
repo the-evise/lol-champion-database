@@ -29,6 +29,18 @@ A Shuriman pack of dune hounds is directed by a darkin presence. Their shared hu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Complete a healthy clear, then seek accessible ganks and play around your ultimate. |
+| Mid | High | Contest objectives and punish exposed enemies moving alone to establish vision. |
+| Late | Medium | Approach fights with your allies and seek flanks or isolated targets around objective setups. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/naafiri/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [HOUNDS OF IRON](https://www.youtube.com/watch?v=xIWsch7cumQ) (video; catalogued, not read)

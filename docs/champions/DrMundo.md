@@ -29,6 +29,18 @@ A former asylum patient, Mundo now imitates the abusive medical practices once u
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Play cautiously until levels and components improve your ability to trade and recover. |
+| Mid | Medium | Frontline for allies, applying side pressure between fights without neglecting carry protection. |
+| Late | Medium | Remain ahead of your team to absorb pressure and slow enemies threatening your carries. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/drmundo/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Do No Harm](https://universe.leagueoflegends.com/en_us/story/drmundo-color-story) (story; catalogued, not read)

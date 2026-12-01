@@ -29,6 +29,18 @@ Azir's imperial ambitions ended in betrayal at the moment of his intended Ascens
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Prioritize farm and careful soldier pressure while keeping your escape available. |
+| Mid | Medium | Collect side waves between fights, soften enemies from range and preserve defensive displacement. |
+| Late | High | Exploit vision gaps for displacement plays or catch exposed enemies before important fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/azir/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Arisen](https://universe.leagueoflegends.com/en_us/story/azir-color-story) (story; catalogued, not read)

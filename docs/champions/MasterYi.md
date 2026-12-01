@@ -29,6 +29,18 @@ Master Yi's training joins mental discipline with extraordinary physical skill. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Emphasize jungle income and experience while taking accessible objective opportunities. |
+| Mid | Medium | Keep collecting camps and side waves, joining fights without abandoning your growth. |
+| Late | High | Coordinate attacks on enemy carries and avoid dying before your team needs objective control. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/masteryi/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Homecoming](https://universe.leagueoflegends.com/en_us/story/masteryi-color-story) (story; catalogued, not read)

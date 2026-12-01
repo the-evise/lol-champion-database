@@ -29,6 +29,18 @@ Twitch is a mutated Zaunite rat who embraces the filth others reject. He scaveng
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Prioritize safe early levels and farm unless your lane already has a clear advantage. |
+| Mid | Medium | Stay near your support and keep collecting income without becoming isolated. |
+| Late | High | Fight from allied protection and prioritize safe attacks over chasing unreachable opponents. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/twitch/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Do Not Engage](https://universe.leagueoflegends.com/en_us/story/twitch-color-story) (story; catalogued, not read)

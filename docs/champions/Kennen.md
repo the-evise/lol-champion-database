@@ -29,6 +29,18 @@ Kennen has spent centuries serving the Kinkou's responsibility for Ionian balanc
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Maintain farm and health so your later teamfight tools arrive without a major deficit. |
+| Mid | High | Farm side lanes between ultimate windows, then seek a flank when your team is ready. |
+| Late | Medium | Stay close to allies and delay commitments until your ultimate provides a meaningful entry. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/kennen/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Bow, and the Kunai](https://universe.leagueoflegends.com/en_us/story/bow-and-kunai) (story; catalogued, not read)

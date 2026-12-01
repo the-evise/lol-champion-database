@@ -29,6 +29,18 @@ Udyr experiences and channels the spirits of the Freljord. He works to retain hi
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Balance camp income, ganks and early opportunities to secure objectives. |
+| Mid | High | Maintain farming tempo while coordinating control of the map's remaining objectives. |
+| Late | Low | Coordinate pressure on carries and remain alive for major objective contests. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/udyr/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Walk with the Voices](https://universe.leagueoflegends.com/en_us/story/udyr-color-story) (story; catalogued, not read)

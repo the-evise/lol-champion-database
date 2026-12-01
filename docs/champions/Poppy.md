@@ -29,6 +29,18 @@ Poppy carries Orlon's legendary hammer while searching for the hero she believes
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Protect your income through early levels and avoid unnecessary commitments before you are ready. |
+| Mid | Medium | Apply side-lane pressure between team actions and contest favorable duels with support awareness. |
+| Late | Medium | Stay grouped and use your disruption to keep allied damage dealers alive. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/poppy/guide/top) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Slayer](https://universe.leagueoflegends.com/en_us/story/poppy-color-story) (story; catalogued, not read)

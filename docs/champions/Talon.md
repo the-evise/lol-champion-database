@@ -29,6 +29,18 @@ Talon learned violence as a means of surviving Noxian streets. Taken into the Du
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Unlock your mobility, then punish exposed lanes with early ganks and quick approaches. |
+| Mid | High | Hunt vulnerable enemies between rotations and use terrain routes to escape unfavorable responses. |
+| Late | Low | Seek selective catches near your team and avoid unsupported entries into grouped opponents. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/talon/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Name of the Blade](https://universe.leagueoflegends.com/en_us/story/name-of-the-blade) (story; catalogued, not read)

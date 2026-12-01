@@ -29,6 +29,18 @@ Sona communicates through the music of her etwahl and is celebrated among Demaci
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Use safe lane harassment without sacrificing the health needed to remain with your partner. |
+| Mid | Medium | Stay with teammates and avoid isolated vision routes or unsupported movement. |
+| Late | High | Remain grouped and establish objective vision with allies so your supportive presence is available. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/sona/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Fragile Legacies](https://universe.leagueoflegends.com/en_us/story/fragile-legacies) (story; catalogued, not read)

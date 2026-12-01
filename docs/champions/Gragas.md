@@ -29,6 +29,18 @@ Gragas travels the Freljord searching for ingredients for an ideal brew. His ent
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Combine wave clear and poke while preserving your dash against jungle pressure. |
+| Mid | Medium | Support your jungler and use displacement to separate a vulnerable enemy from their team. |
+| Late | Medium | Protect allied damage dealers and return to them after making an aggressive play. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/gragas/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Well-Earned Tip](https://universe.leagueoflegends.com/en_us/story/gragas-color-story) (story; catalogued, not read)

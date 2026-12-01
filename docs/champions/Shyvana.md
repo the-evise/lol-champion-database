@@ -29,6 +29,18 @@ Shyvana is a half-dragon who saved Jarvan and joined Demacia's royal guard. Her 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Prioritize jungle income toward your ultimate, then use it to create gank opportunities. |
+| Mid | High | Keep clearing camps and contest dragons while using your stronger combat windows. |
+| Late | Medium | Join from an angle with your team nearby and protect allies when the engagement turns. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/shyvana/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Winged Beast](https://universe.leagueoflegends.com/en_us/story/shyvana-color-story) (story; catalogued, not read)

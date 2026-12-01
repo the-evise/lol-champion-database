@@ -29,6 +29,18 @@ Morgana rejects an uncompromising celestial identity in favor of human feeling. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use poke and carefully chosen bindings to build lane pressure without wasting your threat. |
+| Mid | Medium | Stay with allies and establish vision while avoiding exposed, isolated paths. |
+| Late | Medium | Help control objective approaches and remain close enough to protect allies during fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/morgana/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Prayer to a Crumbling Shrine](https://universe.leagueoflegends.com/en_us/story/morgana-color-story) (story; catalogued, not read)

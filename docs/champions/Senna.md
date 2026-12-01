@@ -29,6 +29,18 @@ Senna survived imprisonment within Thresh's lantern by learning to wield the Bla
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Seek favorable early trades with your lane partner without neglecting safe positioning. |
+| Mid | Medium | Move with allies and avoid exposed paths when establishing vision or rotating. |
+| Late | High | Remain near your team and help control objective approaches without risking an isolated death. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/senna/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Tales of Runeterra: Shadow Isles](https://www.youtube.com/watch?v=3yxNUbYZEWU) (video; catalogued, not read)

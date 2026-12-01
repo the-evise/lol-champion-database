@@ -29,6 +29,18 @@ Aurora can cross between the physical and spirit worlds. Her research becomes a 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Combine farming with poke, preserve your escape and roam when your ultimate creates an opening. |
+| Mid | Medium | Pressure a side lane between rotations and prepare to join your team's fights. |
+| Late | Medium | Group near objectives, maintain your income and use your ultimate to catch exposed enemies. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/aurora/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

@@ -29,6 +29,18 @@ Syndra discovered that a mentor supposedly teaching control was instead suppress
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use safe lane poke to establish pressure while protecting your early levels. |
+| Mid | High | Maintain income through rotations and use wave clear to support or defend a siege. |
+| Late | High | Stay near allies and punish an exposed target to create a favorable numbers advantage. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/syndra/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Dreaming Pool](https://universe.leagueoflegends.com/en_us/story/the-dreaming-pool) (story; catalogued, not read)

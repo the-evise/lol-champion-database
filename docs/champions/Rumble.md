@@ -29,6 +29,18 @@ Rumble builds formidable machines from discarded materials. His temper and pride
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Protect farm through initial levels, then seek more favorable trades as your abilities develop. |
+| Mid | Medium | Rotate for safe income and use wave clear to support or prevent sieges. |
+| Late | Medium | Stay with allies and punish vulnerable enemy positioning before important objective fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/rumble/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Shuriman Trash](https://universe.leagueoflegends.com/en_us/story/rumble-color-story) (story; catalogued, not read)

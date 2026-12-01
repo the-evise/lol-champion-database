@@ -8,7 +8,7 @@ class WebBuildTests(unittest.TestCase):
    self.assertEqual({c['id'] for c in catalog['champions']},{c['id'] for c in records})
    self.assertLess((out/'data/catalog.json').stat().st_size,100000)
    for c in catalog['champions']:
-    full=json.loads((out/'data/champions'/(c['id']+'.json')).read_text());self.assertEqual(c['positions'],full['gameplay']['positions']['client']);self.assertEqual(c['region'],full['lore']['region'])
+    full=json.loads((out/'data/champions'/(c['id']+'.json')).read_text());self.assertEqual(full['gameplay']['game_phases'],next(r for r in records if r['id']==c['id'])['gameplay']['game_phases']);self.assertEqual(c['positions'],full['gameplay']['positions']['client']);self.assertEqual(c['region'],full['lore']['region'])
     self.assertEqual(c['story_count'],sum(r['type']=='story' for r in full['lore']['resources']))
     for key in ['portrait','hero']:
      self.assertTrue(c[key].startswith('https://ddragon.leagueoflegends.com/') or (out/c[key]).is_file())

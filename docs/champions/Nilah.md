@@ -29,6 +29,18 @@ Nilah gained exceptional power through a pact involving a demon of joy. Unable t
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Preserve health through initial levels and take brief trades when enemy responses are limited. |
+| Mid | High | Follow suitable allied openings and avoid committing into available enemy crowd control. |
+| Late | Low | Coordinate ultimate opportunities and keep repositioning rather than standing exposed during fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/nilah/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [An Intimate Evening at Oyster Bill’s](https://universe.leagueoflegends.com/en_us/story/nilah-color-story) (story; catalogued, not read)

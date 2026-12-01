@@ -29,6 +29,18 @@ Thresh imprisons souls and studies ways to prolong their suffering. His former c
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use an early level advantage to create favorable trades and pressure with your lane partner. |
+| Mid | High | Coordinate with teammates and avoid isolated vision routes while looking for useful catches. |
+| Late | Medium | Help establish objective vision with allied cover and remain available to protect your team. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/thresh/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Tales of Runeterra: Shadow Isles](https://www.youtube.com/watch?v=3yxNUbYZEWU) (video; catalogued, not read)

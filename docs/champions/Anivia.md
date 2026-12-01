@@ -29,6 +29,18 @@ Anivia is a Freljordian spirit whose repeated deaths and rebirths sustain her gu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Farm cautiously before six, then use wave control without exhausting your mana. |
+| Mid | Medium | Maintain safe wave pressure and rotate to support nearby objective contests. |
+| Late | High | Defend with wave clear, preserve your passive and use your wall to interrupt enemy advances. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/anivia/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [The Legend of the Frozen Watchers](https://universe.leagueoflegends.com/en_us/story/legend-of-the-frozen-watchers) (story; catalogued, not read)

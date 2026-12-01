@@ -29,6 +29,18 @@ Maokai survived the catastrophe that transformed his homeland through life-givin
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use saplings to control bushes and coordinate early crowd-control opportunities with allies. |
+| Mid | Medium | Work with your jungler to establish vision, catch enemies and protect your carries. |
+| Late | Medium | Use concealed positions and frequent ultimate opportunities to disrupt enemies before coordinated fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/maokai/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Nightbloom](https://universe.leagueoflegends.com/en_us/story/maokai-color-story) (story; catalogued, not read)

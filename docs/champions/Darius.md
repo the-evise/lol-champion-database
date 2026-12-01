@@ -29,6 +29,18 @@ Darius rose from modest beginnings to lead Noxus's Trifarian Legion. His certain
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Seek favorable extended trades and use your execute to turn lane pressure into a lead. |
+| Mid | High | Pressure side lanes, punish challengers and look for ultimate resets against reachable enemies. |
+| Late | Medium | Stay grouped and protect allies, committing to enemy carries only when an approach is available. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/darius/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Tales of Runeterra: Noxus](https://www.youtube.com/watch?v=FGlhWPwrkDg) (video; catalogued, not read)

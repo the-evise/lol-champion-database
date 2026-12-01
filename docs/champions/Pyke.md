@@ -29,6 +29,18 @@ A Bilgewater harpooner returned from an apparent death with supernatural abiliti
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Look for an early level advantage and use it to create favorable lane pressure. |
+| Mid | High | Prepare objective vision safely and coordinate catches with nearby allies. |
+| Late | Low | Move with your team and establish vision together, looking for picks without becoming isolated. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/pyke/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Legends of Bilgewater: Pyke, the Drowned Man](https://youtu.be/eFRwP9lsLEo) (video; catalogued, not read)

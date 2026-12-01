@@ -29,6 +29,18 @@ Rammus travels Shurima while observers invent competing accounts of what he is. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Mix ganks and camp income while helping your team secure accessible objectives. |
+| Mid | High | Maintain jungle progress and coordinate dragon contests rather than abandoning your farming tempo. |
+| Late | Medium | Coordinate pressure on enemy carries and stay alive for your team's important objective attempts. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/rammus/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Caravan North](https://universe.leagueoflegends.com/en_us/story/rammus-color-story) (story; catalogued, not read)

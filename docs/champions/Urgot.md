@@ -29,6 +29,18 @@ Betrayal sent a Noxian executioner into Zaun's prison mines, where he developed 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use calculated lane trades and your range where appropriate to build an advantage. |
+| Mid | High | Farm side lanes between ultimate windows and regroup when your team can follow a catch. |
+| Late | Medium | Stay grouped and use your disruption to preserve allied carries through team fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/urgot/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Son of Ur](https://universe.leagueoflegends.com/en_us/story/urgot-color-story) (story; catalogued, not read)

@@ -29,6 +29,18 @@ Vi survived Zaun's streets and a long imprisonment before joining Piltover's Enf
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Create lane advantages through ganks while taking accessible objective opportunities. |
+| Mid | High | Maintain camp income and coordinate dragon control as your team moves around the map. |
+| Late | Low | Approach with allied support and return to protecting your carries after your initial entry. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/vi/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Interrogation 101](https://universe.leagueoflegends.com/en_us/story/vi-color-story) (story; catalogued, not read)

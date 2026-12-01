@@ -29,6 +29,18 @@ Xerath is an Ascended being of magical energy released after a long imprisonment
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use ranged harassment carefully while protecting your early levels and lane position. |
+| Mid | Medium | Rotate to maintain income and use wave clear to enable or defend a siege. |
+| Late | Medium | Stay with allies and use ranged catches to create a favorable numbers advantage. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/xerath/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Unbound](https://universe.leagueoflegends.com/en_us/story/xerath-color-story) (story; catalogued, not read)

@@ -29,6 +29,18 @@ Viego's attempt to resurrect his wife caused the Ruination. In undeath he remain
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Prioritize camp income and take nearby ganks when opponents expose themselves. |
+| Mid | High | Use core purchases to join more fights and exploit concealed approaches around terrain. |
+| Late | Medium | Coordinate attacks on vulnerable carries and use concealment to threaten objective approaches. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/viego/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [She](https://universe.leagueoflegends.com/en_us/story/viego-color-story) (story; catalogued, not read)

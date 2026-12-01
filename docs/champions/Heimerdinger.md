@@ -29,6 +29,18 @@ A longtime Piltover councilor and inventor, Heimerdinger has seen innovation bri
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Build income through lane pressure while watching for ganks caused by your natural push. |
+| Mid | Medium | Draw attention in side lanes and use an empowered grenade to create teamfight openings. |
+| Late | Medium | Threaten quick objectives and coordinate crowd-control catches with your allies. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/heimerdinger/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [From the Journal of Professor Cecil B. Heimerdinger](https://universe.leagueoflegends.com/en_us/story/heimerdinger-color-story) (story; catalogued, not read)

@@ -29,6 +29,18 @@ Kled is a combative Noxian yordle whose military legend is difficult to separate
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Build your first levels, then seek extended fights and coordinated pressure after six. |
+| Mid | High | Use side-lane pressure to stretch opponents and approach team fights from a flank. |
+| Late | Medium | Coordinate an angled entry onto vulnerable enemies while keeping allies close enough to capitalize. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/kled/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Kled: The Reunion](https://www.youtube.com/watch?v=Xw46WPuXMk0) (video; catalogued, not read)

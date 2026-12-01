@@ -29,6 +29,18 @@ Corvin Locke grew up among Demacian occultists and came to regard demons as cons
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Protect early income and use safe roaming opportunities to build a lead with allies. |
+| Mid | Medium | Collect side waves and threaten isolated enemies when your ultimate creates a favorable opportunity. |
+| Late | Medium | Time commitments around key cooldowns and stay near allies when enemy positions are unclear. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/locke/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

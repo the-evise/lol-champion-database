@@ -29,6 +29,18 @@ Shen leads the Kinkou and seeks judgment unclouded by personal feeling. His task
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Preserve income through early levels and wait for a favorable opening before trading heavily. |
+| Mid | Medium | Pressure a side lane while your ultimate is ready to reinforce an ally. |
+| Late | Medium | Stay close enough to protect your carries and prevent enemies exploiting your absence. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/shen/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Tales of Runeterra: Ionia](https://www.youtube.com/watch?v=HGPoGtSBhu0) (video; catalogued, not read)

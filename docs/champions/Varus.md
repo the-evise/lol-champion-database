@@ -29,6 +29,18 @@ The darkin Varus escaped imprisonment by taking a body formed from two Ionian hu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build safe early levels, combining wave pressure with poke before looking for a commitment. |
+| Mid | Medium | Maintain farm near your support and avoid isolated movement between team actions. |
+| Late | High | Stay protected with allies and keep repositioning while attacking the nearest suitable target. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/varus/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [As We Fall](https://www.youtube.com/watch?v=vzNcSvKCOyA&feature=youtu.be) (video; catalogued, not read)

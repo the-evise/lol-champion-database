@@ -29,6 +29,18 @@ Zyra arose from a magical catastrophe as a union of plant and human form. She sp
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use early level pressure to create favorable trades with your lane partner. |
+| Mid | High | Move with allies and establish vision without exposing yourself to isolated catches. |
+| Late | Medium | Remain with your team near objectives and contribute pressure without risking an unsupported route. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/zyra/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A New Dawn](https://www.youtube.com/watch?v=vzHrjOMfHPY) (video; catalogued, not read)

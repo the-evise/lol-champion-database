@@ -29,6 +29,18 @@ Nasus was an Ascended scholar and strategist who withdrew after Shurima's fall. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Minimize early risks and prioritize farming until levels and purchases improve your dueling. |
+| Mid | Medium | Continue building Q stacks while weighing team assistance against valuable side-lane progress. |
+| Late | High | Pressure structures when allies can capitalize elsewhere, regrouping when side pressure stops producing value. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/nasus/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Ouroboros](https://universe.leagueoflegends.com/en_us/story/nasus-color-story) (story; catalogued, not read)

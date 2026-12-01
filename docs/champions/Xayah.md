@@ -29,6 +29,18 @@ Xayah fights to protect the vastaya and restore the magic she sees as their birt
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: bottom. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Low | Build early farm and levels while avoiding commitments without a clear lane advantage. |
+| Mid | Medium | Stay near your support and collect safe waves between coordinated team actions. |
+| Late | High | Remain within allied protection, keep repositioning and attack targets you can reach safely. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/xayah/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Xayah and Rakan: Wild Magic](https://youtu.be/O4PDzBnBMU4) (video; catalogued, not read)

@@ -29,6 +29,18 @@ Braum is a wandering Freljordian protector whose extraordinary strength is match
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use early ability unlocks to threaten coordinated stuns while retaining defensive options. |
+| Mid | Medium | Accompany your carry, establish nearby vision and convert successful catches into objectives. |
+| Late | Medium | Remain with your team and shield your carries from incoming damage and pressure. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/braum/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Trials of the Poro](https://www.youtube.com/watch?v=5dvYxkyQFZU) (video; catalogued, not read)

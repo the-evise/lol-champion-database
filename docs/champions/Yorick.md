@@ -29,6 +29,18 @@ Yorick survives on the Shadow Isles with the ability to command dead companions.
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Protect income through early levels before looking for favorable lane skirmishes. |
+| Mid | High | Pressure side lanes and use dueling opportunities to contest structures and draw responses. |
+| Late | Low | Regroup when team protection is needed rather than remaining absent from a forced fight. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/yorick/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Last Rites](https://universe.leagueoflegends.com/en_us/story/yorick-color-story) (story; catalogued, not read)

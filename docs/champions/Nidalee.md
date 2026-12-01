@@ -29,6 +29,18 @@ Nidalee grew up in the wilderness and moves between human and feline forms. Her 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Create early pressure through ganks and objective opportunities while maintaining jungle progress. |
+| Mid | High | Keep collecting camps and nearby income rather than sacrificing your lead to idle grouping. |
+| Late | Low | Stay near allies and help protect your carries instead of attempting isolated late-game plays. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/nidalee/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Human Blood](https://universe.leagueoflegends.com/en_us/story/nidalee-color-story) (story; catalogued, not read)

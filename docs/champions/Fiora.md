@@ -29,6 +29,18 @@ Fiora took control of House Laurent after a scandal threatened its standing. A f
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: top. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Seek favorable skirmishes and hold the wave where you have room to chase. |
+| Mid | High | Draw attention in a side lane and approach team fights from an angle when needed. |
+| Late | High | Maintain side pressure when allies can capitalize, or secure an early takedown during a coordinated fight. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/fiora/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Matter of Honor](https://universe.leagueoflegends.com/en_us/story/fiora-color-story) (story; catalogued, not read)

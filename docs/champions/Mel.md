@@ -29,6 +29,18 @@ Mel is a politically skilled Medarda heir whose encounter with the Black Rose re
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build farm and purchases, using poke and crowd control to prepare jungle assistance. |
+| Mid | Medium | Collect side-lane income, then group after core purchases while reserving reflection for meaningful threats. |
+| Late | Medium | Stay near teammates and use coordinated catches rather than risking isolated movement. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/mel/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

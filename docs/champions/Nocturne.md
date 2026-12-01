@@ -29,6 +29,18 @@ Nocturne arose from nightmares and became a force that feeds on terror. After es
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build jungle income toward your ultimate and take objectives when opportunities are secure. |
+| Mid | High | Maintain farm while looking for isolated enemies your ultimate can help punish. |
+| Late | Low | Approach from an angle near your team and return to protecting allies after your initial entry. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/nocturne/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [A Twist of Fate](https://www.youtube.com/watch?v=tEnsqpThaFg) (video; catalogued, not read)

@@ -29,6 +29,18 @@ Janna is an ancient wind spirit who protects people with little power in Zaun. A
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use safe harassment while positioning to protect your lane partner from enemy pressure. |
+| Mid | High | Accompany a carry through mid and place nearby vision without becoming isolated. |
+| Late | High | Stay with allies and establish objective vision together, preserving your protective presence for fights. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/janna/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Deep Breath](https://universe.leagueoflegends.com/en_us/story/janna-color-story) (story; catalogued, not read)

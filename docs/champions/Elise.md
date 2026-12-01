@@ -29,6 +29,18 @@ Once a Noxian noblewoman, Elise became a spiderlike predator after encountering 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | High | Use early ganks to establish leads while maintaining enough jungle income and objective control. |
+| Mid | High | Turn successful catches into objectives and continue clearing camps between plays. |
+| Late | Low | Stay with allies and use your crowd control to create picks or protect vulnerable teammates. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/elise/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Strand by Silken Strand](https://universe.leagueoflegends.com/en_us/story/elise-color-story) (story; catalogued, not read)

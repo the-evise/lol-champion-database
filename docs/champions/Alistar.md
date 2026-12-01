@@ -29,6 +29,18 @@ After Noxus destroyed his clan and enslaved him as an arena fighter, Alistar sur
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Unlock your basic combo, punish overextension and roam when your lane allows it. |
+| Mid | Medium | Work with your jungler, establish vision and disrupt enemies contesting objectives. |
+| Late | Medium | Create openings near your team, then return to protecting your damage dealers. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/alistar/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

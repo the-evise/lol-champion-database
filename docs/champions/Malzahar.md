@@ -29,6 +29,18 @@ Malzahar followed visions to Icathia and interpreted the Void as salvation. He n
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: mid. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Build your early levels safely before applying more consistent lane pressure. |
+| Mid | High | Collect side waves between team actions rather than sacrificing income to unproductive grouping. |
+| Late | Medium | Coordinate fights around your ultimate's availability and keep allies close enough to follow. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/malzahar/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 No linked resource in the retrieved profile.

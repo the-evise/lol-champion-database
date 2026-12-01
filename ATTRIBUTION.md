@@ -39,3 +39,7 @@ Cosmetic names, artwork, biography source content, and client metadata remain Ri
 Additional Wiki-derived fields come from `Module:SkinData/data` and `Module:SkinData/universes`, by the League of Legends Wiki contributors, under the site's CC BY-SA 3.0 terms. The source manifest includes the exact revisions, permalinks, and contributor-history URLs. Changes include parsing data-only Lua, selecting metadata, combining client and Wiki sources, distinguishing cosmetics from chromas and quest tiers, and resolving memberships. These adaptations remain CC BY-SA 3.0, subject to Riot's underlying rights.
 
 The catalog redistributes source references and hashes rather than the complete original skin biographies. Fifteen initial summaries are original paraphrases with source review pins. The local biography resolver retrieves originals for research on demand; its cache is excluded from git and the hosted UI.
+
+## Champion game-phase guides
+
+Early/mid/late potential labels and brief original summaries draw on individually linked [Mobalytics champion guides](https://mobalytics.gg/lol/champions). Mobalytics owns its guide text; full guide bodies are not redistributed. See [game-phase methodology](docs/GAME_PHASES.md) and [per-guide metadata](data/phase_guide_metadata.json) for roles, review dates, fingerprints and source-quality notes. Guide labels are editorial assessments, not independently measured win rates.

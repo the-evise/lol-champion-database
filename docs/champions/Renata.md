@@ -29,6 +29,18 @@ Renata Glasc built commercial power from her parents' research after losing her 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: support. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Use brush pressure to threaten catches, or preserve your hook defensively for a scaling partner. |
+| Mid | Medium | Establish vision with allies and keep your displacement ready against enemies trying to catch you. |
+| Late | Medium | Prioritize team fights, timing your ultimate and rescue tools around threatened carries. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/renata/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Right On Time](https://universe.leagueoflegends.com/en_us/story/renataglasc-color-story) (story; catalogued, not read)

@@ -29,6 +29,18 @@ Kindred represents death through two connected figures. Lamb offers a gentler en
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Game phases
+
+Guide role: jungle. Potential is a guide assessment, not a measured win rate.
+
+| Phase | Potential | Brief plan |
+|---|---|---|
+| Early | Medium | Pursue accessible marks while balancing objective control with your team's ability to assist. |
+| Mid | Medium | Catch isolated targets and convert successful fights into jungle income or objectives. |
+| Late | High | Preserve your ultimate for important fights and exploit picks without abandoning allied support. |
+
+[Source: Mobalytics](https://mobalytics.gg/lol/champions/kindred/guide) · Reviewed 2026-12-01.
+
 ## Linked stories and media
 
 - [Kindred Teaser](https://www.youtube.com/watch?v=r4ufa7hik08) (video; catalogued, not read)
