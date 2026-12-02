@@ -29,6 +29,19 @@ K'Sante protects Nazumah against enormous beasts and hostile Ascended. A broken 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Pick | primary | Use the ultimate to remove an important enemy from their position. | — |
+| Extended fights | secondary | Chain attacks and crowd control to keep a target in a continuing fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ksante/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: top. Potential is a guide assessment, not a measured win rate.

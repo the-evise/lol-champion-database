@@ -251,6 +251,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "engage",
+      "tags": [
+        "engage",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "engage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Start fights with a long-range arrival and chained crowd control for allies.",
+          "source_id": "mobalytics:combat:Zac",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zac/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a1c0d18fe437b142e996fa9259e7e417d81af9c5ded9cdd9b6d28c55aedc4224"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Collect healing blobs to remain active through a continuing close fight.",
+          "source_id": "mobalytics:combat:Zac",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zac/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "26733eb2d71c58cc11cc41b3f948104e46a965e1eafd70d5b90ac35386c5d194"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

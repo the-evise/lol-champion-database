@@ -269,6 +269,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "zone_control",
+      "tags": [
+        "zone_control",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "zone_control",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use her wall and storm to deny routes and prevent enemy sieges.",
+          "source_id": "mobalytics:combat:Anivia",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/anivia/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "faa2ced136cb48c82b4e08c02181edf67bc58055b87084a45408b3577635e010"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Keep the wall available to interrupt an enemy approach.",
+          "source_id": "mobalytics:combat:Anivia",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/anivia/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "a5342f7c64b7d70aea43506f43f3871c80eff72d473fc18778c13675031d44ee"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

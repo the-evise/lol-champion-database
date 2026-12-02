@@ -29,6 +29,19 @@ Kha'Zix grows by hunting dangerous prey and changing in response to difficulty. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Pick | primary | Seek isolated targets rather than starting into a grouped enemy team. | — |
+| Burst | secondary | Use an assassination opening to remove a vulnerable enemy before help arrives. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/khazix/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

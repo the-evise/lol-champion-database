@@ -274,6 +274,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": "Maiden availability matters.",
+          "evidence": "Fight with the Maiden active to maintain damage across a prolonged duel.",
+          "source_id": "mobalytics:combat:Yorick",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yorick/guide",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "6d6cba0ff677f4f74706e73dd31298e922012fec4fa423ad0ae50f2b314d0e4d"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use summoned-unit pressure to damage opponents before committing.",
+          "source_id": "mobalytics:combat:Yorick",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yorick/guide",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "6f83bed1612ad8fa3c0ac3dacb18c116009595d4c3c4decf86a8e0f6d7a23041"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

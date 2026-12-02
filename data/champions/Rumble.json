@@ -268,6 +268,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "zone_control",
+      "tags": [
+        "zone_control",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "zone_control",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Make narrow routes dangerous with an area ultimate that punishes grouped enemies.",
+          "source_id": "mobalytics:combat:Rumble",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rumble/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "5c0e1370491797dd979f38fdb58edf42d8b070e77c5e7c76a616a8897177879e"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep nearby enemies in sustained flamethrower pressure during a close fight.",
+          "source_id": "mobalytics:combat:Rumble",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rumble/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "18adcb5d30316ec4095bc3ba4228d8dc3e690d4d9219c0d3199a4c1f03139044"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

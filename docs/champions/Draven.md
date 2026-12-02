@@ -29,6 +29,18 @@ Draven found the recognition he wanted in Noxian arenas rather than conventional
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Keep attacking and collecting axes while kiting the nearest threat. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/draven/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: bottom. Potential is a guide assessment, not a measured win rate.

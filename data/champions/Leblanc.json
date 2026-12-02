@@ -264,6 +264,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "burst",
+      "tags": [
+        "burst",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "burst",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use a brief spell combination to heavily damage a target before disengaging.",
+          "source_id": "mobalytics:combat:Leblanc",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/leblanc/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "ce73ec2c30bffce03352b01b3ed4fd27b331aa8411c74ffe4afdf925d7931de9"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Punish isolated opponents through an ambush rather than a frontal fight.",
+          "source_id": "mobalytics:combat:Leblanc",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/leblanc/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "0d2e20edab583244aaf42f76f4195697b01fefee28d00420b39165842959ec04"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

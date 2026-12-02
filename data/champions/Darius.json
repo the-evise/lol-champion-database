@@ -320,6 +320,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Build passive pressure through sustained attacks and longer exchanges.",
+          "source_id": "mobalytics:combat:Darius",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/darius/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "444dcacc887f8b484b52db91c275ac76f6f6560e7ac980a18b344b00bfb2e099"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Fight the closest threat rather than abandoning carries to chase the backline.",
+          "source_id": "mobalytics:combat:Darius",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/darius/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "99a310273e14537881e1f4a72c4720a05261afee6c7ff06064c2a01003292225"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

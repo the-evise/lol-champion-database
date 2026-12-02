@@ -29,6 +29,20 @@ Quinn undertakes distant reconnaissance missions for Demacia with her eagle Valo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Pick | primary | Roam to catch an isolated and vulnerable opponent. | — |
+| Burst | secondary | Concentrate damage on a squishy target caught without protection. | — |
+| Poke | secondary | Use a range advantage to wear melee opponents down during lane. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/quinn/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: top. Potential is a guide assessment, not a measured win rate.

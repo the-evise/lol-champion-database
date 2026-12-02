@@ -315,6 +315,60 @@
         "The guide mislabels an ability in one early-game instruction; the summary omits that instruction."
       ],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "burst",
+      "tags": [
+        "burst",
+        "pick",
+        "engage"
+      ],
+      "patterns": [
+        {
+          "tag": "burst",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Concentrate one spell rotation onto a vulnerable backline target.",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ekko/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "8c13306de4f20634d7e2b6150145b837cb5327f1c15fb89f392aaab1e16222d7"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Ambush an isolated opponent and convert the catch into an objective.",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ekko/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "0d2e20edab583244aaf42f76f4195697b01fefee28d00420b39165842959ec04"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Set up a stun from outside vision to let teammates follow.",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ekko/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "9f3b9681804694ba9d4d8b30387e43b06b8405a950a1ced1b771bdf8e8239fb3"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The guide mislabels an ability in one early-game instruction; the summary omits that instruction."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

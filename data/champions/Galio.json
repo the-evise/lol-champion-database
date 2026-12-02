@@ -271,6 +271,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "engage",
+      "tags": [
+        "engage",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "engage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Start an opening with a dash and follow it with area crowd control.",
+          "source_id": "mobalytics:combat:Galio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/galio/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0e1f2154f3d40bf6d397f71941833e98fe96f2bf371d3d4c72f139db8c4bc3da"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use allied follow-up and crowd control to protect carries in a fight.",
+          "source_id": "mobalytics:combat:Galio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/galio/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "0bf69cefafc5d6de343f598135c50e58a27e1e33437debe7432758b37759fb9b"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

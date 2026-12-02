@@ -29,6 +29,20 @@ Kai'Sa survived childhood exposure to the Void by forming a symbiosis with a liv
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Maintain attack damage while kiting the nearest available target. | — |
+| Burst | secondary | Concentrate Q onto an isolated opponent without nearby minions. | — |
+| All-in | secondary | Use the ultimate to join a favourable fight or finish a retreating target. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kaisa/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: bottom. Potential is a guide assessment, not a measured win rate.

@@ -249,6 +249,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Keep attacking from safety to wear down tanks and vulnerable targets alike.",
+          "source_id": "mobalytics:combat:KogMaw",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kogmaw/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d25b8fff085f91a37e014950bb7af3c069de08854a8b4c527e6f9699bd00f3a2"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": "More prominent with an AP-oriented build.",
+          "evidence": "Use ranged ultimate pressure before enemies can commit to a fight.",
+          "source_id": "mobalytics:combat:KogMaw",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kogmaw/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "cd99c56118f308cf986f898f384c8ac28b8e30a0413f8c3495403eee3c4be347"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

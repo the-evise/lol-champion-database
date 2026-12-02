@@ -253,6 +253,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "peel",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use healing, shielding and the ultimate to keep allies active in a fight.",
+          "source_id": "mobalytics:combat:Milio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/milio/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7e555a98250ab0717bfa6cd6e470efecee2276a8890939209afe1bbd39aa65dc"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Stop enemy initiation and help teammates recover from crowd control.",
+          "source_id": "mobalytics:combat:Milio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/milio/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "208ed93a9a9425abcf5fafea30094a479956c72bd70e88b465592ffaaf4d6132"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use Q and attacks to harass opponents during lane openings.",
+          "source_id": "mobalytics:combat:Milio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/milio/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "9ddc9b71a2e4d6586c274e8bdc0632798198b81c3864d3305cc117da1c5b44f4"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

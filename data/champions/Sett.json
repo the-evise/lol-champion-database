@@ -246,6 +246,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "short_trades",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Stay close and maintain Q-enhanced pressure through a prolonged exchange.",
+          "source_id": "mobalytics:combat:Sett",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sett/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "27877d0c86cd185040daf5d2603d8d514efa8c6ea816da695b4f52c09f459cca"
+        },
+        {
+          "tag": "short_trades",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Take a brief damage exchange, then use regeneration between attempts.",
+          "source_id": "mobalytics:combat:Sett",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sett/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "5fc66fb24aef053589b96e7f168e75e90440b03da41e660334bfa5a685cd5ea4"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use the ultimate to remove an enemy tank from allied carries.",
+          "source_id": "mobalytics:combat:Sett",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sett/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "b81d86ba14d7b1cbec289acc24520a0efab1caa6db268aeb3c3c924c226db413"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -260,6 +260,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep circling a target to apply repeated passive and attack damage.",
+          "source_id": "mobalytics:combat:Urgot",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/urgot/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a53cc1762e76f93fdb52bdb97ca9f1814dcc97f0c698f4d88123070ecfc996fb"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Commit when his basic abilities let him keep an enemy in attack range.",
+          "source_id": "mobalytics:combat:Urgot",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/urgot/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 1",
+          "source_evidence_sha256": "055c06341ebf9d74b6c2be950896f2837eabc7bd55514a62958ff75941a395a6"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -259,6 +259,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "engage",
+      "tags": [
+        "engage",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "engage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Approach unseen and apply crowd control so teammates can follow the initiation.",
+          "source_id": "mobalytics:combat:MonkeyKing",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/monkeyking/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "d510ed0983ed14b53ff127a4f36be9274b9fac3008f2c80c7d355b9af0465e8f"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Stay in range and use repeated attacks and spells to win a longer exchange.",
+          "source_id": "mobalytics:combat:MonkeyKing",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/monkeyking/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "a214437f8448441152d37f75162237a4f0620cf23b8d863b70144c635c73b2ae"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

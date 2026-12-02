@@ -266,6 +266,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "poke",
+      "tags": [
+        "poke",
+        "engage"
+      ],
+      "patterns": [
+        {
+          "tag": "poke",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": "Mini Gnar form.",
+          "evidence": "Use ranged attacks and boomerangs to chip opponents down.",
+          "source_id": "mobalytics:combat:Gnar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gnar/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "55a6622656b9b6dc76b229a0fae7558009c3b71fa5083a32d712ff269de1dd4b"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": "Mega Gnar form, with Rage managed before the fight.",
+          "evidence": "Time a transformation to jump into grouped opponents with area crowd control.",
+          "source_id": "mobalytics:combat:Gnar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gnar/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "262548714f77e7e47ec152fe6c69b45b096d134c5aea2d42ee3ae088aedbbb18"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

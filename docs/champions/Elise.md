@@ -29,6 +29,19 @@ Once a Noxian noblewoman, Elise became a spiderlike predator after encountering 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Pick | primary | Land a ranged stun on an exposed opponent before following with damage. | — |
+| Burst | secondary | Follow a successful catch with concentrated damage against squishy enemies. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/elise/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

@@ -276,6 +276,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "all_in",
+      "tags": [
+        "all_in",
+        "burst"
+      ],
+      "patterns": [
+        {
+          "tag": "all_in",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Commit a mobile ability sequence when the enemy is vulnerable.",
+          "source_id": "mobalytics:combat:Riven",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/riven/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 3",
+          "source_evidence_sha256": "93a7e12b0b97d0d25a3cb064dd150cdb34f1459089005184168b3a7aebf1bfae"
+        },
+        {
+          "tag": "burst",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Combine damage and the ultimate execute during a brief finishing window.",
+          "source_id": "mobalytics:combat:Riven",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/riven/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "21660c89866ce4cfe80dd5102676d69528f5438f8c6ff010ba4bf3a39c341cbf"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

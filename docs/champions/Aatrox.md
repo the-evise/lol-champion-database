@@ -29,6 +29,19 @@ A former Shuriman defender became a darkin imprisoned inside a weapon. By taking
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Short trades | primary | Trade around Q sweet spots, then respect the window before another rotation. | — |
+| Extended fights | secondary | Passive and ultimate healing help him survive continuing skirmishes. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/aatrox/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: top. Potential is a guide assessment, not a measured win rate.

@@ -29,6 +29,19 @@ Soraka relinquished an immortal celestial form to help mortals. She heals and gu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Ally enabling | primary | Repeated healing keeps allies active through a longer engagement. | — |
+| Zone control | secondary | Use the silence area to disrupt grouped opponents and constrain their response. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/soraka/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

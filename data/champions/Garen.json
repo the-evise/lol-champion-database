@@ -283,6 +283,47 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "short_trades",
+      "tags": [
+        "short_trades",
+        "burst"
+      ],
+      "patterns": [
+        {
+          "tag": "short_trades",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Trade with an ability rotation and recover health between exchanges.",
+          "source_id": "mobalytics:combat:Garen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/garen/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5795b6a1d126962e98656b012b5d268db6536bf4affc272126bb20e9a5115e08"
+        },
+        {
+          "tag": "burst",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use a damage rotation and execute to punish a vulnerable target.",
+          "source_id": "mobalytics:combat:Garen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/garen/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "410c592a608bc20bb26d858d646000c9e1ee2d9abe8e8d276919cb659e7810f4"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The guide contains an isolated-target E claim; tags use rotation and recovery advice without that claim."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

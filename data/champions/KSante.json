@@ -254,6 +254,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate to remove an important enemy from their position.",
+          "source_id": "mobalytics:combat:KSante",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ksante/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "e7f68ca7817f67fc5f8724d5e1ddc611be03891d44b0ac9761044bfe5324dc98"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Chain attacks and crowd control to keep a target in a continuing fight.",
+          "source_id": "mobalytics:combat:KSante",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ksante/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "f3d52f63632c45285fc89c76f3d629708105c2cbf34a7ffd1bdab4fae1ebb43d"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

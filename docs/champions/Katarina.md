@@ -29,6 +29,19 @@ Katarina is a Noxian assassin who pursues demanding targets with aggressive conf
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Burst | primary | Use a damage rotation to remove squishy targets during a short opening. | — |
+| Pick | secondary | Catch an isolated opponent before turning attention to a larger fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/katarina/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

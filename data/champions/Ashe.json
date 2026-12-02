@@ -272,6 +272,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "poke",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Keep attacking and kiting while slows make it harder for enemies to close.",
+          "source_id": "mobalytics:combat:Ashe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ashe/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "b2da775b71e9d1f50988ee1de76615fab1868b84b26aaeefcd04aa50c7708af5"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use ranged attacks and volleys to reduce enemy health before committing.",
+          "source_id": "mobalytics:combat:Ashe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ashe/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "2b740b623795729ffe12817735088029f1b9bc5780384ebe37421843d22388ab"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the arrow to catch an opponent before an objective fight.",
+          "source_id": "mobalytics:combat:Ashe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ashe/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6ea8c26e0bab356e3c3379c651898ac396c2b59fb6ff08fc6d720e5d383a8af9"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

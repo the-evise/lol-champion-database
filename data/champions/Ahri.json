@@ -295,6 +295,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "burst"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Catch exposed enemies with Charm and use mobility to reach them.",
+          "source_id": "mobalytics:combat:Ahri",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ahri/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "24f0fa7a7f1fa43cf83dffd7bd244fa2b6f9502a50f8359f42297aec438d3ef0"
+        },
+        {
+          "tag": "burst",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Ambush a vulnerable target and follow Charm with concentrated damage.",
+          "source_id": "mobalytics:combat:Ahri",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ahri/guide",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "602ee7f6b8227c289f87a1cf4d7270b27b81bd5704489ca8a0ae149e18c42abb"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

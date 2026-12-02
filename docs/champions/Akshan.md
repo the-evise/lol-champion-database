@@ -29,6 +29,19 @@ Akshan is a vigilante whose fighting style combines stealth with conspicuous bra
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Short trades | primary | Use brief passive-enhanced attack exchanges before committing to a longer fight. | — |
+| Pick | secondary | Roam under camouflage and attack vulnerable opponents in other lanes. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/akshan/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

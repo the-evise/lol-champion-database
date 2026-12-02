@@ -306,6 +306,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use a gold-card catch and global positioning to set up a focused allied kill.",
+          "source_id": "mobalytics:combat:TwistedFate",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/twistedfate/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "be177a61253f7b04d96c0433bf81036d9ac05dc33c9de4c2e2f983d7238f390e"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use ranged Q pressure to damage opponents without a close commitment.",
+          "source_id": "mobalytics:combat:TwistedFate",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/twistedfate/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "225e1400079db46589ab908827d91ecc434a89dc186d92b23c672c02753c7bb0"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

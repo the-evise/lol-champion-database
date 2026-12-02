@@ -263,6 +263,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "ally_enabling"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Maintain repeated empowered attacks once her combat upgrades are available.",
+          "source_id": "mobalytics:combat:Kayle",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kayle/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 3",
+          "source_evidence_sha256": "2107f7aa30e7236e8826da9e4a2afc624d1ad1d0f8783d73f035566eea354a78"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate on an allied damage dealer when their survival matters most.",
+          "source_id": "mobalytics:combat:Kayle",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kayle/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7942e32ca8b40a29350c4d4e663040994832b158f56eaf4bdd7cb592aa1bf2ea"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

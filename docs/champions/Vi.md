@@ -29,6 +29,20 @@ Vi survived Zaun's streets and a long imprisonment before joining Piltover's Enf
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Commit targeted lockdown to reach an important carry and enable allied damage. | — |
+| Pick | secondary | Catch an exposed opponent with Q and ultimate pressure. | — |
+| Peel | secondary | Use the ultimate defensively to remove a threat from allied carries. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/vi/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

@@ -29,6 +29,20 @@ Shuriman legends describe a bandaged wanderer seeking companionship while a curs
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Lock several grouped enemies down so teammates can follow the initiation. | — |
+| Pick | secondary | Catch an exposed opponent with Bandage Toss before taking an objective. | — |
+| Peel | secondary | Return to the carries when enemy divers threaten them after the ultimate. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/amumu/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

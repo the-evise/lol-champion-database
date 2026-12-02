@@ -29,6 +29,19 @@ Universe describes Shaco as an enchanted royal plaything corrupted by magic and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Pick | primary | Exploit vision gaps to catch an exposed opponent before an objective. | — |
+| Zone control | secondary | Use boxes and the clone to punish enemy approaches and reckless pursuit. | More prominent with an AP-oriented trap setup. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/shaco/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

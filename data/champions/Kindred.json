@@ -292,6 +292,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "ally_enabling"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep moving and attacking while maintaining distance from melee threats.",
+          "source_id": "mobalytics:combat:Kindred",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kindred/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5e49431f6c7034fe31768c1433a1f1379412f13308178350200afee95e20a753"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate to buy allies time against an assassination attempt.",
+          "source_id": "mobalytics:combat:Kindred",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kindred/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "3096c09b18606ebf254f97be656241e5e27275120623e684ab55f7570caf7c28"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

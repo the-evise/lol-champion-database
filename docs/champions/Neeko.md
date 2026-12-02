@@ -29,6 +29,20 @@ Neeko survived the loss of her vastayan tribe and can borrow other people's appe
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Use area crowd control and the ultimate to create a teamfight opening. | — |
+| Poke | secondary | Harass opponents repeatedly with Q and E in lane. | — |
+| Pick | secondary | Turn a landed root into a focused kill with the ultimate. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/neeko/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

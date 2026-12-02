@@ -243,6 +243,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "engage",
+      "tags": [
+        "engage",
+        "pick",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "engage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Lock several grouped enemies down so teammates can follow the initiation.",
+          "source_id": "mobalytics:combat:Amumu",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/amumu/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "696a9ca78836aba6e608e9dfb6bfba61c47e611b26bf16f7bc2018964e61500d"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Catch an exposed opponent with Bandage Toss before taking an objective.",
+          "source_id": "mobalytics:combat:Amumu",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/amumu/guide",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "18c72de22ed3c3ed6d1ab3dd431b1bf7a33417b153a94db8f81e08beba0241c4"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Return to the carries when enemy divers threaten them after the ultimate.",
+          "source_id": "mobalytics:combat:Amumu",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/amumu/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "c36b210a0480d33a859bb09aaeb16e438be0ea749feda2154b22a15624bdc9fc"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

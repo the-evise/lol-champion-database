@@ -280,6 +280,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "peel",
+      "tags": [
+        "peel",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "peel",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Interrupt divers and block damage to keep carries operating safely.",
+          "source_id": "mobalytics:combat:Braum",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/braum/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "90d21cd8b6e2f61f69f2e89cb1e728b23f41d3d32a70f380592098494bc47c67"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate to catch an exposed opponent for allied follow-up.",
+          "source_id": "mobalytics:combat:Braum",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/braum/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e860534dccc2f2350c87f92a81b263bc3c0330cc3a6f5248781c3a10b16ef7cf"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -29,6 +29,19 @@ After the Void consumed his village, Kassadin assembled dangerous artifacts and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Burst | primary | Use a mobility window to concentrate damage on a mispositioned enemy. | — |
+| Pick | secondary | Use the ultimate to catch exposed opponents before a larger fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kassadin/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

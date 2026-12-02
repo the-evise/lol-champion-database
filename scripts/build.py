@@ -4,6 +4,7 @@ import argparse, collections, csv, datetime, hashlib, html, json, pathlib, re, s
 from urllib.parse import quote
 from lua_table import parse
 from game_phases import load_profiles, attach_profile, phase_markdown
+from combat_patterns import load_profiles as load_combat_profiles, attach_profile as attach_combat_profile, combat_markdown, flat_features
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DATA=ROOT/'data';CACHE=ROOT/'.cache'
 POSITIONS={'Top':'top','Jungle':'jungle','Middle':'mid','Bottom':'bottom','Support':'support'}
@@ -22,7 +23,7 @@ def build_sqlite(path,records,sources):
     con.executescript((ROOT/'schema.sql').read_text())
     con.executescript((ROOT/'skin_schema.sql').read_text())
     with con:
-        for table in ['champion_phases','skin_vibe_tags','skin_chromas','skin_line_memberships','skin_universe_memberships','skins','skin_lines','skin_universes','champion_roles','champion_themes','related_champions','champion_resources','abilities','sources','champions']:con.execute('DELETE FROM '+table)
+        for table in ['champion_combat_patterns','champion_phases','skin_vibe_tags','skin_chromas','skin_line_memberships','skin_universe_memberships','skins','skin_lines','skin_universes','champion_roles','champion_themes','related_champions','champion_resources','abilities','sources','champions']:con.execute('DELETE FROM '+table)
         for c in records:
             g=c['gameplay'];l=c['lore'];a=c['analysis'];r=g['ratings']
             con.execute('INSERT INTO champions VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(c['id'],c['riot_id'],c['name'],c['title'],l['region'],l['summary'],a['central_motivation'],g['range_type'],r.get('difficulty'),r.get('damage'),r.get('toughness'),r.get('control'),r.get('mobility'),r.get('utility'),json.dumps(c,ensure_ascii=False)))
@@ -36,6 +37,10 @@ def build_sqlite(path,records,sources):
             if profile:
                 for phase,value in profile['phases'].items():
                     con.execute('INSERT INTO champion_phases VALUES (?,?,?,?,?,?,?)',(c['id'],profile['role'],phase,value['potential'],value['summary'],profile['source_url'],profile['reviewed_at']))
+            combat=g.get('combat_patterns')
+            if combat:
+                for pattern in combat['patterns']:
+                    con.execute('INSERT INTO champion_combat_patterns VALUES (?,?,?,?,?,?,?,?,?,?,?)',(c['id'],combat['role'],pattern['tag'],pattern['prominence'],pattern['confidence'],pattern['condition'],pattern['evidence'],pattern['source_url'],pattern['source_locator'],pattern['source_evidence_sha256'],combat['reviewed_at']))
         for s in sources:con.execute('INSERT INTO sources VALUES (?,?,?,?)',(s['id'],s['kind'],s['url'],json.dumps(s,ensure_ascii=False)))
         if (DATA/'skins.json').exists():
             for line in load(DATA/'skinlines.json'):con.execute('INSERT INTO skin_lines VALUES (?,?,?)',(line['id'],line['name'],json.dumps(line,ensure_ascii=False)))
@@ -58,7 +63,7 @@ def main():
     editorial={r['id']:r for r in csv.DictReader((DATA/'editorial.tsv').open(encoding='utf-8'),delimiter='\t')}
     pinned_path=DATA/'editorial_source_hashes.json';pins=load(pinned_path) if pinned_path.exists() else {}
     sources=[source('roster','riot_data_dragon',f'https://ddragon.leagueoflegends.com/cdn/{version}/data/en_US/champion.json',CACHE/'roster.json',version=version),source('universe_index','riot_universe','https://universe-meeps.leagueoflegends.com/v1/en_us/champion-browse/index.json',CACHE/'universe_index.json'),source('wiki_champion_data','league_wiki','https://wiki.leagueoflegends.com/en-us/Module:ChampionData/data',CACHE/'wiki.json',revision_id=rev['revid'],revision_timestamp=rev['timestamp'],permalink=f'https://wiki.leagueoflegends.com/en-us/index.php?title=Module:ChampionData/data&oldid={rev["revid"]}',history_url='https://wiki.leagueoflegends.com/en-us/Module:ChampionData/data?action=history',license=load(CACHE/'wiki_rights.json')['query']['rightsinfo'])]
-    records=[];gaps=[];phase_profiles=load_profiles()
+    records=[];gaps=[];phase_profiles=load_profiles();combat_profiles=load_combat_profiles()
     for id,b in roster['data'].items():
         up=CACHE/'universe'/(id+'.json');dp=CACHE/'ddragon'/(id+'.json')
         ud=load(up) if up.exists() else {};dd=load(dp) if dp.exists() else {};uc=ud.get('champion',{});d=dd.get('data',{}).get(id,{});w=byid.get(b['key'],{})
@@ -104,6 +109,7 @@ def main():
            'provenance':{'lore':universe_id,'gameplay_api':game_id,'gameplay_wiki':'wiki_champion_data','editorial':'data/editorial.tsv','field_exceptions':['candidate themes and motivation are interpretations, not Riot labels','specific relationship types and unlisted species are unknown']},
            'coverage':{'universe_available':bool(uc),'full_biography_available':bool(full),'short_bio_editorial_review':reviewed,'full_biography_editorial_review':False,'linked_story_editorial_review':False,'wiki_available':bool(w),'game_data_available':bool(d),'continuity_reconciled':False}}
         attach_profile(c,phase_profiles)
+        attach_combat_profile(c,combat_profiles)
         records.append(c);write(DATA/'champions'/(id+'.json'),c)
     records.sort(key=lambda c:c['name'].casefold())
     expected={c['id'] for c in records}
@@ -114,11 +120,11 @@ def main():
     playable={normalize(c['name']) for c in records}
     report={'snapshot_version':version,'champion_count':len(records),'coverage_counts':{k:sum(c['coverage'][k] for c in records) for k in records[0]['coverage']},'story_links':sum(sum(r['type']=='story' for r in c['lore']['resources']) for c in records),'unique_story_urls':len({r['url'] for c in records for r in c['lore']['resources'] if r['type']=='story'}),'universe_entries_outside_playable_roster':[{'name':c['name'],'slug':c['slug']} for c in index['champions'] if normalize(c['name']) not in playable],'wiki_forms_outside_roster':[n for n,v in wiki.items() if str(v['id']) not in {str(c['riot_id']) for c in records}],'gaps':gaps,'deep_research_complete':False}
     write(DATA/'coverage.json',report)
-    csvfields=['id','name','region','positions_client','positions_external','subclasses','range_type','difficulty','damage','toughness','control','mobility','utility','style','candidate_themes','motivation','summary']
+    csvfields=['id','name','region','positions_client','positions_external','subclasses','range_type','difficulty','damage','toughness','control','mobility','utility','style','candidate_themes','motivation','summary','combat_primary','combat_tags']
     with (DATA/'champions.csv').open('w',newline='',encoding='utf-8') as f:
-        out=csv.DictWriter(f,fieldnames=csvfields);out.writeheader()
+        out=csv.DictWriter(f,fieldnames=csvfields,lineterminator='\n');out.writeheader()
         for c in records:
-            g=c['gameplay'];out.writerow({'id':c['id'],'name':c['name'],'region':c['lore']['region'],'positions_client':'|'.join(g['positions']['client']),'positions_external':'|'.join(g['positions']['external']),'subclasses':'|'.join(g['subclasses_wiki']),'range_type':g['range_type'],**g['ratings'],'candidate_themes':'|'.join(t['theme'] for t in c['analysis']['candidate_themes']),'motivation':c['analysis']['central_motivation'],'summary':c['lore']['summary']})
+            g=c['gameplay'];out.writerow({'id':c['id'],'name':c['name'],'region':c['lore']['region'],'positions_client':'|'.join(g['positions']['client']),'positions_external':'|'.join(g['positions']['external']),'subclasses':'|'.join(g['subclasses_wiki']),'range_type':g['range_type'],**g['ratings'],'candidate_themes':'|'.join(t['theme'] for t in c['analysis']['candidate_themes']),'motivation':c['analysis']['central_motivation'],'summary':c['lore']['summary'],**flat_features(g.get('combat_patterns'))})
     dossiers=ROOT/'docs/champions';dossiers.mkdir(parents=True,exist_ok=True)
     for c in records:
         g=c['gameplay'];l=c['lore'];a=c['analysis']
@@ -129,7 +135,7 @@ def main():
         text+='## Gameplay snapshot\n\n| Field | Value |\n|---|---|\n'
         for k,v in [('Client positions',', '.join(g['positions']['client'])),('External positions',', '.join(g['positions']['external'])),('Wiki subclasses',', '.join(g['subclasses_wiki'])),('Range type',g['range_type']),('Resource',g['resource']),*g['ratings'].items()]:text+=f'| {k} | {v} |\n'
         text+='\nDifficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.\n\n'
-        text+=phase_markdown(g.get('game_phases'))+'\n## Linked stories and media\n\n'
+        text+=combat_markdown(g.get('combat_patterns'))+phase_markdown(g.get('game_phases'))+'\n## Linked stories and media\n\n'
         text+='\n'.join(f'- [{r["title"]}]({r["url"]}) ({r["type"]}; catalogued, not read)' for r in l['resources']) or 'No linked resource in the retrieved profile.'
         text+='\n\n## Research status\n\n'+'\n'.join('- '+n for n in l['notes'])+'\n\nSee [source manifest](../../data/sources.json) for retrieval timestamps, hashes, and Wiki revision.\n'
         (dossiers/(c['id']+'.md')).write_text(text,encoding='utf-8')

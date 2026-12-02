@@ -269,6 +269,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "all_in",
+      "tags": [
+        "all_in",
+        "engage",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "all_in",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Commit a dash and tether to a target and continue through the skirmish.",
+          "source_id": "mobalytics:combat:Kled",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kled/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3c71123b6de2e3476d5d19d7e85d166cf843b4510dd1b8dbf991f9a1edd298e4"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate charge to start a coordinated team fight.",
+          "source_id": "mobalytics:combat:Kled",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kled/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "6ebee28e3422f9798e9fecc41d1fa6d25f1c91ca028f42de8f8b6a4f0b83b7e3"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Stay in the fight long enough to regain the mount after dismounting.",
+          "source_id": "mobalytics:combat:Kled",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kled/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "be76cf44a0860357e128273f180cbded558de9c033d127b316c586386ebbd456"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

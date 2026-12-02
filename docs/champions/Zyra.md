@@ -29,6 +29,19 @@ Zyra arose from a magical catastrophe as a union of plant and human form. She sp
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Poke | primary | Use repeated spell and plant pressure to wear opponents down in lane. | — |
+| Zone control | secondary | Make brush approaches and lane space dangerous without standing close to enemies. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zyra/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

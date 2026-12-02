@@ -272,6 +272,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "poke",
+        "ally_enabling"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Keep kiting and attacking the nearest target through a grouped fight.",
+          "source_id": "mobalytics:combat:Sivir",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sivir/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "90707a64f7ad72799e2a74dfa502c04600a391a227aa874be951746150bd1878"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use repeated ability pressure to lower enemy health before committing.",
+          "source_id": "mobalytics:combat:Sivir",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sivir/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "7bad1046eac35206a81823a5be3434bb4772c8c2010051013c51611d97f84e41"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use team movement speed to help allies start or reposition within a fight.",
+          "source_id": "mobalytics:combat:Sivir",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sivir/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "333e905659daedeebb447f08ebe3eced306c6702078e96014efc1d451f99c223"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

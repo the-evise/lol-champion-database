@@ -29,6 +29,20 @@ Janna is an ancient wind spirit who protects people with little power in Zaun. A
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Peel | primary | Prioritise keeping enemy threats away from the allied carry. | — |
+| Ally enabling | secondary | Provide healing and shielding so teammates can continue fighting. | — |
+| Poke | secondary | Harass enemies repeatedly during the laning phase. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/janna/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

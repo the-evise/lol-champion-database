@@ -43,6 +43,14 @@ Each champion now has brief early, mid and late plans plus **Low / Medium / High
 
 Skin matching is on hold; archived skin data is not used for these gameplay profiles.
 
+## Combat patterns
+
+All **173 champions** now have a primary combat pattern and up to two secondary patterns: poke, short trades, burst, extended fights, all-in, engage, pick, peel, ally enabling and zone control. The **373 assignments** are editorial interpretations of Mobalytics descriptions, supplemented by selected Riot ability explanations. Each tag has a brief reason, source, confidence and any form/build condition. Coverage applies to one reviewed guide role per champion.
+
+[Browse every champion's tags](docs/COMBAT_INDEX.md) · [JSON](data/champion_combat_patterns.json) · [CSV](data/champion_combat_patterns.csv) · [Method and definitions](docs/COMBAT_PATTERNS.md)
+
+The visual browser supports combat-pattern filtering and source-linked explanations. These tags support future preference matching; they are not validated quiz scores or strength rankings.
+
 ## What is included
 
 | Layer | Coverage | Contents |

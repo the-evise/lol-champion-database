@@ -264,6 +264,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate to catch an exposed opponent from outside vision.",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/warwick/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "c38016382465689e8851a9492dbbe2d911e6f4edda37e28c98c07e7cda3546a7"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Flank and commit to the backline while the ultimate is available.",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/warwick/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "a148139a3b5a5c8124578d5ab8915f4c14d6b98042b46c95e4701274e658fe62"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

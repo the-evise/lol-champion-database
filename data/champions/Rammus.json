@@ -231,6 +231,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "engage"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Catch an exposed target with a gank and reliable crowd control.",
+          "source_id": "mobalytics:combat:Rammus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rammus/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e0cff33d8590f8a0a7f2b77bb61ec8dff2f8a48038bdfaf337711ef0deeb9b28"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Commit to the fight as the frontline when teammates can follow.",
+          "source_id": "mobalytics:combat:Rammus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rammus/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "696d266e8a5f0c50a0dc943fd4ccd1d650374cfda624bdbb555b59ed77fede58"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

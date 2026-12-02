@@ -251,6 +251,47 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "burst",
+      "tags": [
+        "burst",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "burst",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": "Damage-oriented build; profile does not certify every build variant.",
+          "evidence": "Use a damage-oriented ultimate window to concentrate spell damage on carries.",
+          "source_id": "mobalytics:combat:Shyvana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shyvana/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 1",
+          "source_evidence_sha256": "301ce61b4084d5ae2037f774f5b2fd412de011773bb4ecb1b75cc4ac8a5d1a8e"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Approach from a flank and commit onto the backline during the ultimate window.",
+          "source_id": "mobalytics:combat:Shyvana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shyvana/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "a148139a3b5a5c8124578d5ab8915f4c14d6b98042b46c95e4701274e658fe62"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The guide has missing ability-slot labels; broad all-in and damage patterns are retained without assigning a verified patch."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -263,6 +263,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep attacking through a duel while the ultimate extends the survival window.",
+          "source_id": "mobalytics:combat:Tryndamere",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/tryndamere/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e08a5d1ea29e5e5792d812836fcae03be559e5327232e9429301bebb6a19977b"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Commit during an ultimate window when he can keep fighting without dying.",
+          "source_id": "mobalytics:combat:Tryndamere",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/tryndamere/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "ba035d85db8a23d1d8102bb8bbd0d284315138cb6fdd7258bdb2b126cb1868c1"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

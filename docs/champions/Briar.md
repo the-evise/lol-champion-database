@@ -29,6 +29,19 @@ Created as a weapon by the Black Rose, Briar spent years confined because her hu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| All-in | primary | Commit to a target with crowd control and sustain through the ensuing fight. | — |
+| Pick | secondary | Use the long-range ultimate to threaten exposed enemies around the map. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/briar/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

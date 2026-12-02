@@ -29,6 +29,19 @@ Karma embodies a recurring Ionian soul and inherits memories from previous lives
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Poke | primary | Use repeated Q pressure to create a health advantage before a fight. | — |
+| Ally enabling | secondary | Shield and speed allies so they can survive and reposition. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/karma/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

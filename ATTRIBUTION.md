@@ -43,3 +43,7 @@ The catalog redistributes source references and hashes rather than the complete 
 ## Champion game-phase guides
 
 Early/mid/late potential labels and brief original summaries draw on individually linked [Mobalytics champion guides](https://mobalytics.gg/lol/champions). Mobalytics owns its guide text; full guide bodies are not redistributed. See [game-phase methodology](docs/GAME_PHASES.md) and [per-guide metadata](data/phase_guide_metadata.json) for roles, review dates, fingerprints and source-quality notes. Guide labels are editorial assessments, not independently measured win rates.
+
+## Combat pattern annotations
+
+Combat patterns are original editorial interpretations of Mobalytics guide descriptions, with selected Mobalytics combo/counterplay pages and Riot Games ability explanations as supplements. They are not standardized labels supplied by Mobalytics or Riot. Brief original evidence paraphrases and paragraph fingerprints accompany the assignments; original page text and video content are not redistributed. Exact source URLs and roles are recorded in [combat source metadata](data/combat_source_metadata.json); definitions and scope are in [the methodology](docs/COMBAT_PATTERNS.md).

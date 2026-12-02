@@ -263,6 +263,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Maintain healing and shields across a continuing team fight.",
+          "source_id": "mobalytics:combat:Sona",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sona/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "d741271c3f9531bb938544a3ee6d90a7bf8419918425932592bef060972d63c8"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Repeated Q pressure reduces enemy health across the laning phase.",
+          "source_id": "mobalytics:combat:Sona",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sona/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "6de7a33b49adfe7c656a4be3e72ccc7f80ede8a1cc22b0f5660b5656ca463f33"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

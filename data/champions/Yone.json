@@ -261,6 +261,47 @@
         "The early-game section includes lane-rotation advice; that later-phase instruction is omitted from the early summary."
       ],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "short_trades",
+      "tags": [
+        "short_trades",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "short_trades",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Take a brief ability exchange before looking for a finishing commitment.",
+          "source_id": "mobalytics:combat:Yone",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yone/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "617d97f6f05024dd2027e19e9c03ef2bdf7eea15ae789902583034a1f49c7719"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use a flank and return option to commit onto an exposed backline target.",
+          "source_id": "mobalytics:combat:Yone",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yone/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7a36978c11212f6d28f904950cd9f52c989c711fb5e47fd4352e348c9d392c8d"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The early-game section includes lane-rotation advice; that later-phase instruction is omitted from the early summary."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

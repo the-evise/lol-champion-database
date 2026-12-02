@@ -259,6 +259,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "burst"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Land a ranged stun on an exposed opponent before following with damage.",
+          "source_id": "mobalytics:combat:Elise",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/elise/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7a15c5c98a3f67002ab3cdf081283f87c789cada47b372081ab05941520cf1fb"
+        },
+        {
+          "tag": "burst",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Follow a successful catch with concentrated damage against squishy enemies.",
+          "source_id": "mobalytics:combat:Elise",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/elise/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "62a3d909766505fbabbadad1534ebce85a5a7b2e1d68383cd5ce89980fc87da7"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

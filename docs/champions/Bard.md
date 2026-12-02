@@ -29,6 +29,19 @@ Bard moves through the world pursuing a cosmic balance that mortals do not alway
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Pick | primary | Use crowd control from unexpected routes to catch an exposed opponent. | — |
+| Engage | secondary | Set up an allied initiation by following an ultimate with crowd control. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/bard/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

@@ -236,6 +236,32 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "poke",
+      "tags": [
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "poke",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Delay a committed fight while repeatedly harassing with ranged abilities.",
+          "source_id": "mobalytics:combat:Corki",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/corki/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "d3ac29ef1a55b86491583b76e6a0ca0414c885564a1e40270708f9ddeb941568"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

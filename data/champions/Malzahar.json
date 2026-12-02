@@ -234,6 +234,32 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "pick",
+      "tags": [
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate to lock down an important exposed target.",
+          "source_id": "mobalytics:combat:Malzahar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/malzahar/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5d641e07618ad07ebc037480d749ca17e2dc7c4ea9ac15d51555943c335f2ad9"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

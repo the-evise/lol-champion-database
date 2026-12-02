@@ -29,6 +29,19 @@ Udyr experiences and channels the spirits of the Freljord. He works to retain hi
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Stay close to an opponent and maintain pressure through a sustained duel. | — |
+| Pick | secondary | Use movement and a stun to catch an exposed priority target. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/udyr/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

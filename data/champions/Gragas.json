@@ -262,6 +262,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "short_trades",
+      "tags": [
+        "short_trades",
+        "engage",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "short_trades",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Take ability exchanges and recover health before the next trading window.",
+          "source_id": "mobalytics:combat:Gragas",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gragas/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "0b3aeffcbc549c69281dc5c85c6510d63b4879d3577adcd045ee3ec3e11baf18"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use an unexpected dash and displacement to create an allied opening.",
+          "source_id": "mobalytics:combat:Gragas",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gragas/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4b1030f9c1a025a8bad0eaade9d9a6995ff29ca17393a96d7eb6763f1be53034"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Interrupt enemy movement and dashes before they reach allies.",
+          "source_id": "mobalytics:combat:Gragas",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gragas/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4b1030f9c1a025a8bad0eaade9d9a6995ff29ca17393a96d7eb6763f1be53034"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -245,6 +245,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "poke",
+      "tags": [
+        "poke",
+        "burst",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "poke",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Harass repeatedly during lane while maintaining ranged threat.",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zoe/guide",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "8814187a5b799d9fedfbc4059b421456b4f9ce8b190f04d41bbaf8909037a268"
+        },
+        {
+          "tag": "burst",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Convert a sleep opening into concentrated damage against a vulnerable target.",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zoe/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7570670c8bdf54c7ead21d43b5a6677038a0019fd7129b8f70c7be340eda6967"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use terrain to land a long-range sleep on an exposed opponent.",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zoe/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "8147b2d9ee7b19e3b0df506a58523a6c2ffc7f20aff8c8128823fb9182519dae"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -29,6 +29,19 @@ Malphite emerged from the Ixtali Monolith and remains committed to elemental ord
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Start a fight by reaching and disrupting an immobile enemy carry. | — |
+| Burst | secondary | An AP-oriented build turns the ultimate opening into concentrated carry damage. | AP-oriented build. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/malphite/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: top. Potential is a guide assessment, not a measured win rate.

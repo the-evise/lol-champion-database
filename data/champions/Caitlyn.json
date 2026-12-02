@@ -255,6 +255,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "poke",
+      "tags": [
+        "poke",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "poke",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use superior range to harass opponents and establish lane pressure.",
+          "source_id": "mobalytics:combat:Caitlyn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/caitlyn/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "70351eb93d412bea9ce66325f01ef43f3db43eb31be473c582bf18119e95d89e"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep attacking the available target while kiting backwards from threats.",
+          "source_id": "mobalytics:combat:Caitlyn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/caitlyn/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "220935933d0873015f938073ea441b9cbebbbc1c842a18359f49786806872075"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

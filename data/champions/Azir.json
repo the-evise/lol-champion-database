@@ -314,6 +314,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "zone_control",
+        "engage"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Keep dealing repeated soldier damage while maintaining enough room to operate.",
+          "source_id": "mobalytics:combat:Azir",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/azir/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "1dac7b7535c55874fc4241a3a649c79b32743982b38ec695c700ed5fb4ad482c"
+        },
+        {
+          "tag": "zone_control",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use soldiers to control an area and make enemy approaches difficult.",
+          "source_id": "mobalytics:combat:Azir",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/azir/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "6c3588ad76a30b9917acb800dddff3230541eb2b72e1f39e8144a24d017c1dda"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate offensively to start a fight when the opportunity fits.",
+          "source_id": "mobalytics:combat:Azir",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/azir/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "9bec961ff05d2c3fb9cd0d1fcc0e16f996b5f97af50d9b34c5ef34399957b584"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -268,6 +268,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "poke",
+        "engage"
+      ],
+      "patterns": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Heal allies during fights so they can continue dealing damage.",
+          "source_id": "mobalytics:combat:Nami",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nami/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "16116900f469fd1e0ccc85eb83eeff2e9e70caf0ee76c2a1c263557a81c535f9"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use repeated spell and attack enhancements to create a lane health advantage.",
+          "source_id": "mobalytics:combat:Nami",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nami/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "cfb4a7edbf931dd7ea34b5f2fb3a8f30cef7fcb403825c9f4dc151a565e26342"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use a successful crowd-control opening to let allies commit.",
+          "source_id": "mobalytics:combat:Nami",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nami/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "cb3815f79228240beeb622ba2d1c92c98b790a86bffac81c54bf8db004e798d1"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

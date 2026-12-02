@@ -291,6 +291,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "poke",
+      "tags": [
+        "poke",
+        "burst"
+      ],
+      "patterns": [
+        {
+          "tag": "poke",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Repeat ranged spell pressure to reduce enemy health before a commitment.",
+          "source_id": "mobalytics:combat:Velkoz",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/velkoz/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "573a95189baa6bad85d561e7d8d870ccde1d519821f5f456a69f383c7233d15a"
+        },
+        {
+          "tag": "burst",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use a full spell and ultimate window against opponents caught in a choke.",
+          "source_id": "mobalytics:combat:Velkoz",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/velkoz/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "2b3efa1dbfc04f7097160b9a548a67aa6dd449ce8fc1024305438bf06ab12a19"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

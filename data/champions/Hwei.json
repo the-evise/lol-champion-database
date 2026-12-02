@@ -255,6 +255,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "zone_control",
+      "tags": [
+        "zone_control",
+        "poke",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "zone_control",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Cover routes and choke points with area effects to shape the fight.",
+          "source_id": "hwei:Hwei",
+          "source_name": "Riot Games",
+          "source_url": "https://www.leagueoflegends.com/en-us/event/hwei-abilities-rundown/",
+          "source_locator": "Team Fighting > paragraph 2",
+          "source_evidence_sha256": "830034ea676725732bf8e3fed88798dfce294771c8a6d0252e7de3a8767ef1c1"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use ranged spell pressure to whittle enemies down while maintaining distance.",
+          "source_id": "hwei:Hwei",
+          "source_name": "Riot Games",
+          "source_url": "https://www.leagueoflegends.com/en-us/event/hwei-abilities-rundown/",
+          "source_locator": "Team Fighting > paragraph 3",
+          "source_evidence_sha256": "c13abc3c762d507b6712919f5e7e829ac314f248f6d739ff9ae1291bf4e385f7"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Catch an exposed enemy with control spells and allied follow-up.",
+          "source_id": "mobalytics:combat:Hwei",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/hwei/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "c7d1b145b73f2d0bd348b5ac88309c6d86e4b2d67c50f8f0b6bbd5926db27838"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

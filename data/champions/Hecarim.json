@@ -293,6 +293,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "engage",
+      "tags": [
+        "engage",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "engage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use the ultimate to disrupt grouped opponents and expose important targets.",
+          "source_id": "mobalytics:combat:Hecarim",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/hecarim/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "0b36fccc9f81f1bba10c337ca5be94aecf63ba4cc41c62262af0cca30d432462"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Repeat Q casts while staying close enough to maintain damage and sustain.",
+          "source_id": "mobalytics:combat:Hecarim",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/hecarim/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "36a8cd465877ba7bd1de521c80a62b77c22368c30223193e9b791571faa103fc"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

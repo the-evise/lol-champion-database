@@ -29,6 +29,19 @@ Vel'Koz studies the physical world to discover weaknesses the Void can exploit. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Poke | primary | Repeat ranged spell pressure to reduce enemy health before a commitment. | — |
+| Burst | secondary | Use a full spell and ultimate window against opponents caught in a choke. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/velkoz/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

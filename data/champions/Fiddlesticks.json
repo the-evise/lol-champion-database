@@ -266,6 +266,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "engage",
+      "tags": [
+        "engage",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "engage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use an unseen flank and area crowd control to open a fight.",
+          "source_id": "mobalytics:combat:Fiddlesticks",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiddlesticks/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0ef25e8e0de5c6ac07d13ecdfab278614229697756f5fe2a93b46391ac1411ce"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Punish an opponent who moves too far forward with an ultimate ambush.",
+          "source_id": "mobalytics:combat:Fiddlesticks",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiddlesticks/guide",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "1183422691149f227b5f4d77dde1384563f40eb31a7e2da5f89d0f04680c8cbe"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

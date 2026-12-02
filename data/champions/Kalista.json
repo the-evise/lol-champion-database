@@ -302,6 +302,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "engage"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep moving and attacking to run opponents down without being caught.",
+          "source_id": "mobalytics:combat:Kalista",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kalista/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "331c8300bddcdac7173cdb6ea6d90ad42231bace860cd94380c422c4e391dfb0"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the bonded ally ultimate to start a coordinated fight.",
+          "source_id": "mobalytics:combat:Kalista",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kalista/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "d25e3f188915ebcc2f2a1fa825ef8c58b927b57c988fb9ba4502e46b996b8104"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

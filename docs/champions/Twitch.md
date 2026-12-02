@@ -29,6 +29,19 @@ Twitch is a mutated Zaunite rat who embraces the filth others reject. He scaveng
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Use the ultimate and repeated attacks to damage several grouped enemies. | — |
+| Pick | secondary | Work with allies to punish an exposed opponent before a major objective. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/twitch/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: bottom. Potential is a guide assessment, not a measured win rate.

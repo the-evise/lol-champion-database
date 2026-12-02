@@ -242,6 +242,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "engage"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Catch an exposed enemy with ranged crowd control before objectives.",
+          "source_id": "mobalytics:combat:Chogath",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/chogath/guide/top",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "08b5dbd719068821d0c98029bad2871ea827d2d78b551ee185e938163b2b8a7a"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use a ranged knockup to initiate a fight that allies can follow.",
+          "source_id": "mobalytics:combat:Chogath",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/chogath/guide/top",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "4c22ca48d39da75e1a4ea2636e19f7bc00df8ed63cb3249319d1dce1811a057a"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {
