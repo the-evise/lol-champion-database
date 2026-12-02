@@ -274,6 +274,48 @@
         "The guide mixes current stacking references with potentially older ability advice; the summary omits ability-specific claims."
       ],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "zone_control"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Stay alive through team fights to keep applying Q damage.",
+          "source_id": "mobalytics:combat:AurelionSol",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aurelionsol/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "61ae30f01aade480c4e21ee48f67fb30b5befdbe45088171110fb88956ff6958"
+        },
+        {
+          "tag": "zone_control",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate's area control to disrupt groups and restrict their approach.",
+          "source_id": "riot:AurelionSol",
+          "source_name": "Riot Games",
+          "source_url": "https://www.leagueoflegends.com/en-us/champions/aurelionsol/",
+          "source_locator": "Page text > paragraph 3",
+          "source_evidence_sha256": "253a017e30e12f55178a06955523784a5ae4bf548cf70f29a3de248433f3973d"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The guide mixes current stacking references with potentially older ability advice; the summary omits ability-specific claims.",
+        "Older E charge advice was excluded; area control is supported by Riot ability text."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

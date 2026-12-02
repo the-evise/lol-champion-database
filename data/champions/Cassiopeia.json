@@ -280,6 +280,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Land poison and repeatedly apply E damage through a longer exchange.",
+          "source_id": "mobalytics:combat:Cassiopeia",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/cassiopeia/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "54c0094a277b233a9b9ea265c4a6e6fd2d3ad1d89d2fc35ff1265ab085c64f7b"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use the ultimate to stop an approach or deny a gank.",
+          "source_id": "mobalytics:combat:Cassiopeia",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/cassiopeia/guide",
+          "source_locator": "Game plan > Early game > paragraph 3",
+          "source_evidence_sha256": "519664723716504d3c174afae864be0a5e9c7eb2384eb12901fea73caefb085d"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

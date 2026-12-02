@@ -29,6 +29,19 @@ The Black Rose subjected Rell to experiments intended to weaponize her control o
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Catch several grouped opponents with an area crowd-control initiation. | — |
+| Peel | secondary | After the ultimate, return to allies and stop the closest enemy threat. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/rell/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

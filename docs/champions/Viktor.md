@@ -29,6 +29,19 @@ Viktor embraced a transformed existence under the belief that removing emotion w
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Poke | primary | Use ranged spell pressure to force enemies away before a larger fight. | — |
+| Zone control | secondary | Make confined fights dangerous through W and ultimate placement. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/viktor/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

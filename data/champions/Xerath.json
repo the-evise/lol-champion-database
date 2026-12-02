@@ -293,6 +293,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "poke",
+      "tags": [
+        "poke",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "poke",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Maintain distance and use repeated long-range spells to reduce enemy health.",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xerath/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "45cbad88cec45c2bc7bae3404a16b954e43f4facc5e8c606bb903d769866e864"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Land a stun on an exposed important target to enable allied damage.",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xerath/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "2702aee1e9fc003bdbfa5ca3c47974f38fb5ef1401e7986bd66a2bb5e082d207"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

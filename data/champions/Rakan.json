@@ -277,6 +277,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "engage",
+      "tags": [
+        "engage",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "engage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use mobility and area charm to create an allied damage window.",
+          "source_id": "mobalytics:combat:Rakan",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rakan/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6c78a2f7ff202a444dab4b2b32d6485f88fddb58d96005b6484ed266d42a1d24"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Return to allies and disrupt threats when the fight turns toward the carries.",
+          "source_id": "mobalytics:combat:Rakan",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rakan/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "b9372877ec811a4fd7805588ad998380d6128fc4dfb29c6d0b5d56aa33c3902e"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -283,6 +283,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "all_in",
+      "tags": [
+        "all_in",
+        "burst",
+        "engage"
+      ],
+      "patterns": [
+        {
+          "tag": "all_in",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Commit with the dash and ultimate when a favourable opening appears.",
+          "source_id": "mobalytics:combat:Diana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/diana/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3054084c7c3790bb4a90a83d31073acf29fff98c3712ec8deda2b1c976417165"
+        },
+        {
+          "tag": "burst",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Concentrate damage onto a vulnerable target after landing Q.",
+          "source_id": "mobalytics:combat:Diana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/diana/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3054084c7c3790bb4a90a83d31073acf29fff98c3712ec8deda2b1c976417165"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Flank into a clustered enemy group to give teammates a fight opening.",
+          "source_id": "mobalytics:combat:Diana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/diana/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e2affe4bb0db442193b941262e270a33b1bec11dfbdaa6070d9f1a6d5ad65b0b"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -315,6 +315,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "burst",
+      "tags": [
+        "burst",
+        "pick",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "burst",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use a concentrated spell combination to heavily damage an exposed target.",
+          "source_id": "mobalytics:combat:Zed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zed/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a2d4bb8c67caa6c1d08d390baa494b1e6b66d9ba78d5113ef68711b8082393f0"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Ambush isolated opponents from an unexpected approach.",
+          "source_id": "mobalytics:combat:Zed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zed/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "0d2e20edab583244aaf42f76f4195697b01fefee28d00420b39165842959ec04"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use shadow-enabled ranged pressure to lower health before committing.",
+          "source_id": "mobalytics:combat:Zed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zed/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "511909b70eb3cca43c35edd0bbc42f22b0a661f52359853d132e917bc0be01a6"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

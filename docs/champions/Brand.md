@@ -29,6 +29,19 @@ Kegan Rodhe became Brand after betraying his companions to seize a World Rune. T
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Poke | primary | Harass from range with repeated spells before enemies can commit. | — |
+| Burst | secondary | Combine spells to heavily damage a target during a short opening. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/brand/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

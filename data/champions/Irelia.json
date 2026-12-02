@@ -258,6 +258,47 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Fight with the passive stacked and keep attacking through the skirmish.",
+          "source_id": "mobalytics:combat:Irelia",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/irelia/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 1",
+          "source_evidence_sha256": "ee42a0edba2120e5256b18ad931b6234199b2a14f9966a634a671e02c89303a7"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Commit dashes and crowd control to keep a vulnerable opponent in range.",
+          "source_id": "mobalytics:combat:Irelia",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/irelia/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "92c8fc5292843ee4f2cc18f68e5f6cf651874bba533cb5c328f29e14392a6dba"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The guide mentions an outdated anti-shield mechanic; that claim was excluded."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

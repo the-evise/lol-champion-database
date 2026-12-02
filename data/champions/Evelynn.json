@@ -249,6 +249,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "burst",
+      "tags": [
+        "burst",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "burst",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Commit concentrated assassination damage to a vulnerable enemy carry.",
+          "source_id": "mobalytics:combat:Evelynn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/evelynn/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "1c5da1d29919a597d3ebd34781023aaafb0162db4a6e8cff6f328e2668e7a8e7"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Approach unseen and punish enemies travelling alone.",
+          "source_id": "mobalytics:combat:Evelynn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/evelynn/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "81f65af8c42d5cc02f625d8d461f3c199afe31d1a3056c119205a4a470dab08a"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

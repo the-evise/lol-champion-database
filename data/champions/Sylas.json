@@ -268,6 +268,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "short_trades",
+      "tags": [
+        "short_trades",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "short_trades",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Trade through a damage and healing window before the next ability rotation.",
+          "source_id": "mobalytics:combat:Sylas",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sylas/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "43acb374a2735831677e70b1c7754871f19845083b3c8253692f4ddc4c37f8e4"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use the dash and catch to commit onto an exposed carry.",
+          "source_id": "mobalytics:combat:Sylas",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sylas/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "d3861cc2047a65ace1f487233b896bd603a661eac713ff6c2e7b2c155e1c2986"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

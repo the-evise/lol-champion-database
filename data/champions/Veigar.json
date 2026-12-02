@@ -256,6 +256,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "burst",
+      "tags": [
+        "burst",
+        "zone_control",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "burst",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use accumulated damage and a spell combination to remove a vulnerable target.",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/veigar/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "8a877f5dd31fd4e2235ad9a85dd121fcc776ce88f360b4847c6131c2bc255422"
+        },
+        {
+          "tag": "zone_control",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Threaten clustered enemies and choke points with the cage.",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/veigar/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "dab3d4ebd08b17861e8e00e74a7921aa876731ab21cbeb6f63c38a9edf627834"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the cage to catch an opponent before a larger objective fight.",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/veigar/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "c72121de1a6d4f05c38d13b9262dae5d852edfb194195d25afbf98457d8dfcda"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

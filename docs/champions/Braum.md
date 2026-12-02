@@ -29,6 +29,19 @@ Braum is a wandering Freljordian protector whose extraordinary strength is match
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Peel | primary | Interrupt divers and block damage to keep carries operating safely. | — |
+| Pick | secondary | Use the ultimate to catch an exposed opponent for allied follow-up. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/braum/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

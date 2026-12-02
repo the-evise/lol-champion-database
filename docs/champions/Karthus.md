@@ -29,6 +29,19 @@ Karthus embraces undeath as a beautiful resolution rather than a horror. His tra
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Continue applying repeated spells during a fight, including his passive window. | — |
+| Pick | secondary | Use the global ultimate to finish an exposed, low-health opponent. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/karthus/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

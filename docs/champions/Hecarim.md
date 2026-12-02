@@ -29,6 +29,19 @@ The Ruination fused a violent cavalry leader with his mount and bound him to the
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Use the ultimate to disrupt grouped opponents and expose important targets. | — |
+| Extended fights | secondary | Repeat Q casts while staying close enough to maintain damage and sustain. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/hecarim/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

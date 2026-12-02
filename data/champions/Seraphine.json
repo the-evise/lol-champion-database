@@ -242,6 +242,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "engage",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use healing and shielding to keep several teammates active in a fight.",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/seraphine/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "9e4e5dd5aa97d08b6f80758d43b20836e4a5cdebb093d66305af975805718dd3"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use an extending area ultimate to open a fight on a grouped enemy team.",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/seraphine/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7ddd328ff9e2f3fb32ba29608e16afb681a27a8549c047a02f685aa7d00119c8"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use lane spell pressure to lower enemy health before a committed fight.",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/seraphine/guide",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "53a2fc160e698de7a476baa5e68b3c0e43cab50a1efcb0a7101956faf13c1fff"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

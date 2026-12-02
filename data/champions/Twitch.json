@@ -240,6 +240,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate and repeated attacks to damage several grouped enemies.",
+          "source_id": "mobalytics:combat:Twitch",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/twitch/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "b246a4faa629ba13421378983d0d9dc0c23af913ed81faa8546dd0b37c720dfd"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Work with allies to punish an exposed opponent before a major objective.",
+          "source_id": "mobalytics:combat:Twitch",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/twitch/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "c4d614cb70d0bfcc425603dac2e4603e271d411d454f6a85b91ff1c650643837"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

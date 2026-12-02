@@ -287,6 +287,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "zone_control"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Keep attacking and repositioning through a sustained team fight.",
+          "source_id": "mobalytics:combat:Xayah",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xayah/guide",
+          "source_locator": "Game plan > Early game > paragraph 3",
+          "source_evidence_sha256": "2576be611c57b9b944cc04a9c19f4b3f365b6fff462f51453cceb4a312d9ba43"
+        },
+        {
+          "tag": "zone_control",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use feather placement and recall pressure to threaten clustered enemies.",
+          "source_id": "mobalytics:combat:Xayah",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xayah/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ed93fbf74272b47cc1a22956944b704f46d1b8231a77e2a461e9409173bdf448"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

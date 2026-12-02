@@ -29,6 +29,19 @@ Viego's attempt to resurrect his wife caused the Ruination. In undeath he remain
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Use damage and sustain to remain in combat and reach further takedown opportunities. | — |
+| Pick | secondary | Catch an exposed enemy with W while approaching through concealment. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/viego/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

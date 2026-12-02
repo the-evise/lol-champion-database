@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate shipped content and cross-file consistency; no network required."""
 import collections,csv,json,pathlib,sqlite3,sys
+from combat_patterns import build_profiles as build_combat_profiles
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 records=json.loads((ROOT/'data/champions.json').read_text());report=json.loads((ROOT/'data/coverage.json').read_text());sources=json.loads((ROOT/'data/sources.json').read_text())['sources'];source_ids={s['id'] for s in sources}
 errors=[]
@@ -8,8 +9,12 @@ def check(ok,message):
  if not ok:errors.append(message)
 ids=[c['id'] for c in records];check(len(ids)==len(set(ids)),'Duplicate champion IDs');check(len(records)==report['champion_count'],'Coverage count differs');check(len({c['riot_id'] for c in records})==len(records),'Duplicate Riot IDs')
 role_counts=collections.Counter()
+combat_profiles=build_combat_profiles()['champions']
+check(set(combat_profiles)==set(ids),'Combat profile coverage differs from roster')
+check(json.loads((ROOT/'data/champion_combat_patterns.json').read_text())['champions']==combat_profiles,'Combat domain export is stale')
 for c in records:
  id=c['id'];g=c['gameplay'];l=c['lore'];a=c['analysis']
+ check(g.get('combat_patterns')==combat_profiles.get(id),f'{id}: combat profile missing or stale')
  check(json.loads((ROOT/f'data/champions/{id}.json').read_text())==c,f'{id}: individual/aggregate mismatch')
  check((ROOT/f'docs/champions/{id}.md').exists(),f'{id}: missing dossier')
  for key in ['lore','gameplay_api','gameplay_wiki']:check(c['provenance'][key] in source_ids,f'{id}: unresolved source {key}')

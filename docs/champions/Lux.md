@@ -29,6 +29,20 @@ Lux concealed her light magic within a Demacian noble family because discovery c
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Burst | primary | Follow a successful root with concentrated spell damage. | — |
+| Pick | secondary | Threaten a root from unwarded space to catch a priority enemy. | — |
+| Poke | secondary | Repeatedly harass opponents in lane before an allied all-in. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/lux/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

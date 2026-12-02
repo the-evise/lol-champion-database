@@ -29,6 +29,19 @@ After Noxus destroyed his clan and enslaved him as an arena fighter, Alistar sur
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Start close-range fights with his knockup combo and frontline for teammates. | — |
+| Peel | secondary | After committing, return to the carries and disrupt enemies threatening them. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/alistar/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

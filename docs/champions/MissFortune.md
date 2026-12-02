@@ -29,6 +29,19 @@ Sarah Fortune became a feared Bilgewater captain after Gangplank murdered her fa
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Poke | primary | Use Q and E to lower enemy health before committing. | — |
+| Burst | secondary | Land a protected ultimate channel to concentrate damage into a short fight window. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/missfortune/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: bottom. Potential is a guide assessment, not a measured win rate.

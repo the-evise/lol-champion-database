@@ -10,6 +10,8 @@ Themes and motivations are interpretations. They must never be shown as Riot-aut
 
 ## Next annotation passes
 
+Combat patterns now have a first sourced annotation pass for all 173 champions, covering one guide role each. See [the pattern guide](COMBAT_PATTERNS.md) for definitions, conditional forms/builds and source limitations. This does not complete mechanics verification, playstyle-demand annotation, alternate-role coverage or quiz evaluation.
+
 | Pass | Proposed fields | Evidence requirement |
 |---|---|---|
 | Full biography | Major life events, formative experiences, choices, competing goals | Original paraphrases with exact source URLs and paragraph anchors/locators |

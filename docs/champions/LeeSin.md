@@ -29,6 +29,19 @@ Lee Sin is a blind Ionian martial artist who channels a dragon spirit. His disci
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Pick | primary | Use mobility and displacement to catch an exposed priority target. | — |
+| Peel | secondary | Save the ultimate displacement to remove a threat from allied carries. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/leesin/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

@@ -29,6 +29,19 @@ Irelia transformed traditional Ionian dance into a method of fighting Noxian inv
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Fight with the passive stacked and keep attacking through the skirmish. | — |
+| All-in | secondary | Commit dashes and crowd control to keep a vulnerable opponent in range. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/irelia/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: top. Potential is a guide assessment, not a measured win rate.

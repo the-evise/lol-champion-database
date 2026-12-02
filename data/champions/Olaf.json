@@ -260,6 +260,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Chase an opponent and keep fighting through a sustained close-range duel.",
+          "source_id": "mobalytics:combat:Olaf",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/olaf/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e4253b78f780dba0ec0f1c3a7a2d1f6a38f1eb8f407c94fc266ceb9594df5ef6"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Commit onto the backline while the ultimate protects him from crowd control.",
+          "source_id": "mobalytics:combat:Olaf",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/olaf/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "0893096f0b3108c18c4457709c53416f9d19b9f49e25de82b15de084f3186835"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -257,6 +257,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "poke",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use targeted crowd control and a roaming ultimate to catch an exposed opponent.",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pantheon/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "612ef52c4741db2e36ec0ea6fbcddb7db7e2d956c7baba3898a9a01463bef412"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use ranged Q pressure to weaken an enemy before a committed attack.",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pantheon/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "61b5cec066bfe2d17f7c835d81a761b9102f93c56733e8ca5fe1ce6e03ea77fe"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Commit to a target while using directional protection to reduce the return damage.",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pantheon/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "9af8479f34928dd898f14cba758f35e79bb4720f0db9347bc826ad9df1673335"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

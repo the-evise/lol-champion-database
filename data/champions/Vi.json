@@ -273,6 +273,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "engage",
+      "tags": [
+        "engage",
+        "pick",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "engage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Commit targeted lockdown to reach an important carry and enable allied damage.",
+          "source_id": "mobalytics:combat:Vi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vi/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "96e5657674e0c7fc225f199728dd3d16ec48f7eea151e7065130e0747f7914d8"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Catch an exposed opponent with Q and ultimate pressure.",
+          "source_id": "mobalytics:combat:Vi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vi/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "ae4b53bd1cc6c076599e3a39742598cb53cf59f7ac7898d988fb18fc1f820d15"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate defensively to remove a threat from allied carries.",
+          "source_id": "mobalytics:combat:Vi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vi/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "96e5657674e0c7fc225f199728dd3d16ec48f7eea151e7065130e0747f7914d8"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

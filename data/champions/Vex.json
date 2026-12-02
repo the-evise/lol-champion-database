@@ -259,6 +259,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "burst"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use the ultimate to reach an exposed opponent and create a kill opportunity.",
+          "source_id": "mobalytics:combat:Vex",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vex/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "549143f0f42800f1797895fcbd06434c7fa8cbf5c63fff897ee045d7c16b4799"
+        },
+        {
+          "tag": "burst",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Follow a successful roaming catch with concentrated spell damage.",
+          "source_id": "mobalytics:combat:Vex",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vex/guide",
+          "source_locator": "Game plan > Early game > paragraph 3",
+          "source_evidence_sha256": "ffb66e8e23546c5970fcc91e2015da074e4feffac11ccd4ae44fac42ea4dac23"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

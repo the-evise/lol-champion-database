@@ -251,6 +251,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep absorbing damage and regenerating while disrupting the enemy frontline.",
+          "source_id": "mobalytics:combat:DrMundo",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/drmundo/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d8f9ba0554ed7f8c800ff0f5f39d3feb592a3ca4c7270bef62981b1fd4fd4eaa"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Soften the opponent with repeated Q hits before committing.",
+          "source_id": "mobalytics:combat:DrMundo",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/drmundo/guide",
+          "source_locator": "Game plan > Early game > paragraph 3",
+          "source_evidence_sha256": "3db00fa0987ebf85cf0f6e92fc5c273dcab73a13abcee3b1f7cd1e7468aff1af"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

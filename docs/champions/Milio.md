@@ -29,6 +29,20 @@ Milio discovered a form of fire magic that comforts rather than burns. He travel
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Ally enabling | primary | Use healing, shielding and the ultimate to keep allies active in a fight. | — |
+| Peel | secondary | Stop enemy initiation and help teammates recover from crowd control. | — |
+| Poke | secondary | Use Q and attacks to harass opponents during lane openings. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/milio/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

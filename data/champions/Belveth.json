@@ -259,6 +259,32 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Follow allied initiation and maintain attack-speed-driven damage through the fight.",
+          "source_id": "mobalytics:combat:Belveth",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/belveth/guide",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "906f2f764b74249b657b09e6aca480c453081221fdc914b07b3d3d55615c5f90"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

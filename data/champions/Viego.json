@@ -284,6 +284,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use damage and sustain to remain in combat and reach further takedown opportunities.",
+          "source_id": "mobalytics:combat:Viego",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viego/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 2",
+          "source_evidence_sha256": "adca92fdaec96dd6c67055377d6d778f30370bdf7c327db5b58e9fb759ee0985"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Catch an exposed enemy with W while approaching through concealment.",
+          "source_id": "mobalytics:combat:Viego",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viego/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 3",
+          "source_evidence_sha256": "0b193a4e45c2ef23152c6c28e69890e9bed251256bd743d88e3d3cc4f70e8f09"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

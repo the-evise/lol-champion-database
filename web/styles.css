@@ -20,6 +20,7 @@
 .skin-vibe-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}.skin-vibe-tags>span{font-size:.8125rem;line-height:1.5;border:1px solid #8fa66b55;background:#233c2b88;color:#d1d7b5;border-radius:3px;padding:4px 9px;text-transform:capitalize}.skin-vibe-profile{margin:24px 0}.skin-vibe-tags.large{margin-top:13px}.skin-vibe-tags.large>span{font:500 1.5rem var(--serif);padding:10px 17px}.profile-skins .skin-vibe-tags{gap:5px}.profile-skins .skin-vibe-tags>span{font-size:.75rem;padding:3px 6px}
 /* Three compact, readable phase profiles; no disclosure required. */
 .phase-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.25rem 0}
+.combat-cards{display:grid;gap:.8rem;margin:1.25rem 0}.combat-card{padding:1rem;border:1px solid var(--line);border-radius:8px;background:var(--panel)}.combat-card-heading{display:flex;justify-content:space-between;align-items:center;gap:1rem}.combat-card h3{font-size:1rem}.combat-card-heading>span{font-size:.75rem;color:var(--gold)}.combat-card>p{font-size:.9375rem;line-height:1.65;margin-top:.6rem}.combat-card .combat-condition{color:var(--gold);font-size:.8125rem}.combat-section .data-details{margin-top:1rem}.select-filters{flex-wrap:wrap}#combat-filter-note{margin-top:1rem}@media(max-width:650px){.combat-section{order:2}.select-filters label{min-width:100px}}
 .phase-card{padding:1.1rem;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
 .phase-card-heading{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.8rem}
 .phase-card h3{font-size:1.05rem;margin:0}

@@ -29,6 +29,20 @@ Aurora can cross between the physical and spirit worlds. Her research becomes a 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Short trades | primary | A brief Q, attack, E and recast sequence concentrates a trade into one rotation. | — |
+| Pick | secondary | Roam to attack isolated opponents and turn a catch into an objective. | — |
+| Zone control | secondary | Use the ultimate area to slow opponents and reposition around them. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/aurora/combos) · [Mobalytics](https://mobalytics.gg/lol/champions/aurora/guide) · [Riot Games](https://www.leagueoflegends.com/en-us/champions/aurora/) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

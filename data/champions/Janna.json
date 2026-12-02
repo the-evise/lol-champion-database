@@ -270,6 +270,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "peel",
+      "tags": [
+        "peel",
+        "ally_enabling",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "peel",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Prioritise keeping enemy threats away from the allied carry.",
+          "source_id": "mobalytics:combat:Janna",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/janna/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "bc6e079a0de633ee3b0d10ab5b63979015b98cc55a510b1dbbc7154867b092ee"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Provide healing and shielding so teammates can continue fighting.",
+          "source_id": "mobalytics:combat:Janna",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/janna/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "6bc2ea61bf52e34fbc35e3896e4cf7e848479f5682ecb1b6ce3c7d1e139e37be"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Harass enemies repeatedly during the laning phase.",
+          "source_id": "mobalytics:combat:Janna",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/janna/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "aad7c5e4d5639439ae1e7a77bf656da5c1b2d8adbcce12fd1a254715886b430d"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

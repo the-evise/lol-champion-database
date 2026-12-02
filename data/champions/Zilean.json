@@ -253,6 +253,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use revival and movement support to preserve an allied carry.",
+          "source_id": "mobalytics:combat:Zilean",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zilean/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7fc288f305c1d38c343e19855291ce07b4a6f8ff69de368a9cb73ff25d32e5d6"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Slow an exposed target to set up a double-bomb catch.",
+          "source_id": "mobalytics:combat:Zilean",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zilean/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "c2cb26ee61ec2609b9a9b158c9c877ecf9fb3ccf9bc8127670d801d9ccd9b2a9"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

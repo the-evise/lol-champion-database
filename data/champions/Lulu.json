@@ -266,6 +266,58 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "peel",
+        "poke"
+      ],
+      "patterns": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Keep allies alive with shields and the ultimate so they can keep dealing damage.",
+          "source_id": "mobalytics:combat:Lulu",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lulu/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a80b800d6d81177742a74bbc372f5a6ee2ecdcf340bfdaa6172b0a8d7543ce5c"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Prioritise protecting the carry when enemies try to commit onto them.",
+          "source_id": "mobalytics:combat:Lulu",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lulu/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "b9372877ec811a4fd7805588ad998380d6128fc4dfb29c6d0b5d56aa33c3902e"
+        },
+        {
+          "tag": "poke",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use Q and offensive E pressure to gain a lane health advantage.",
+          "source_id": "mobalytics:combat:Lulu",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lulu/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "801d4d62fd53341a76e0adb06e97405f52042be065406b29fecf20aec3c42caa"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

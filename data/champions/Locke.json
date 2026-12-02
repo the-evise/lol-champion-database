@@ -242,6 +242,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "all_in",
+      "tags": [
+        "all_in",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "all_in",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Commit to an exposed opponent and give passive and Q damage time to work.",
+          "source_id": "mobalytics:combat:Locke",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/locke/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "4016deb40fb5528d73ef51b71036a158192e2384bfee52a32a64fa62f9ea3169"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Hunt vulnerable enemies travelling without teammates.",
+          "source_id": "mobalytics:combat:Locke",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/locke/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5faaca02aaf0e441fff2cdc746f7ecf55216dd20e6367961413b203cfa614a85"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

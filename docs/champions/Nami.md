@@ -29,6 +29,20 @@ When an ancient pact failed, Nami left the sea to complete a ritual needed to pr
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Ally enabling | primary | Heal allies during fights so they can continue dealing damage. | — |
+| Poke | secondary | Use repeated spell and attack enhancements to create a lane health advantage. | — |
+| Engage | secondary | Use a successful crowd-control opening to let allies commit. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/nami/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

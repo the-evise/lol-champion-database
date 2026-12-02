@@ -249,6 +249,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "all_in",
+      "tags": [
+        "all_in",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "all_in",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Commit his basic abilities to an opponent when a favourable lane opening appears.",
+          "source_id": "mobalytics:combat:Zaahen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zaahen/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "52440f80379605219a443ea786a6dced5cb16ded9560601fd19595e112fc5f03"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Maintain passive stacks by continuing attacks and ability use through the fight.",
+          "source_id": "mobalytics:combat:Zaahen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zaahen/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "370ef749b843137194c8b690f78a0fb43e2c9bc258fe22411701f81ea6550564"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

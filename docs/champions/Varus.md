@@ -29,6 +29,19 @@ The darkin Varus escaped imprisonment by taking a body formed from two Ionian hu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Poke | primary | Use long-range Q pressure to soften enemies without committing to a fight. | — |
+| Pick | secondary | Use the ultimate to catch an exposed target for allied follow-up. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/varus/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: bottom. Potential is a guide assessment, not a measured win rate.

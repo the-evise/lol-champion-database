@@ -29,6 +29,19 @@ A Noxian noble seeking ancient power in Shurima was transformed by a tomb guardi
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Land poison and repeatedly apply E damage through a longer exchange. | — |
+| Peel | secondary | Use the ultimate to stop an approach or deny a gank. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/cassiopeia/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

@@ -254,6 +254,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "burst"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Continue attacking through longer exchanges while managing the available weapons.",
+          "source_id": "mobalytics:combat:Aphelios",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aphelios/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "b554d83a501e2a32bcc7e371d72122aebe8223f9d4c4c3ec8661171279eb4a8d"
+        },
+        {
+          "tag": "burst",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": "Weapon combination dependent, especially Infernum.",
+          "evidence": "Use an appropriate ultimate and weapon combination for concentrated damage.",
+          "source_id": "mobalytics:combat:Aphelios",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aphelios/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "9f69086f38a2a0eadc986df52619930584c02ca29ff7ea1adcd0bef799e2f8f6"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

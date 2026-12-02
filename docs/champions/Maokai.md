@@ -29,6 +29,20 @@ Maokai survived the catastrophe that transformed his homeland through life-givin
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Start a fight from range or outside vision with the ultimate. | — |
+| Peel | secondary | Use layered crowd control to keep enemies away from allied carries. | — |
+| Zone control | secondary | Use saplings to make brushes and enemy approach routes dangerous. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/maokai/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

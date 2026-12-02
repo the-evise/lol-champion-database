@@ -299,6 +299,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Lock a vulnerable carry into an ultimate and create a focused kill opportunity.",
+          "source_id": "mobalytics:combat:Camille",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/camille/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 1",
+          "source_evidence_sha256": "804f9f86a2542620fec7220784b5eff4e5d5bd0efedeb1cccbf166ac05e0f846"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Commit onto a key target from a flank when the opening appears.",
+          "source_id": "mobalytics:combat:Camille",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/camille/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "7edf2a366ec4b2a40619f93582b861861f582828a65d0720729969c515f3f308"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

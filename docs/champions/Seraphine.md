@@ -29,6 +29,20 @@ Seraphine hears other people's souls as music. After learning to work with that 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Ally enabling | primary | Use healing and shielding to keep several teammates active in a fight. | — |
+| Engage | secondary | Use an extending area ultimate to open a fight on a grouped enemy team. | — |
+| Poke | secondary | Use lane spell pressure to lower enemy health before a committed fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/seraphine/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: support. Potential is a guide assessment, not a measured win rate.

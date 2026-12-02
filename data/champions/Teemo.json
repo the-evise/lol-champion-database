@@ -244,6 +244,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "poke",
+      "tags": [
+        "poke",
+        "zone_control"
+      ],
+      "patterns": [
+        {
+          "tag": "poke",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use ranged attacks and Q harassment while moving in and out of concealment.",
+          "source_id": "mobalytics:combat:Teemo",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/teemo/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d7195cc8e525671961cd267228119f98bbea5fcce19d81700d63eef5b5c05e83"
+        },
+        {
+          "tag": "zone_control",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Place mushrooms on likely routes to punish enemy movement through the map.",
+          "source_id": "mobalytics:combat:Teemo",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/teemo/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 1",
+          "source_evidence_sha256": "b4f30076f31183177aee15b78d4d6143c29e16975ed9c2a74a7a6f322d04339f"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

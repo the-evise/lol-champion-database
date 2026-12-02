@@ -251,6 +251,47 @@
         "The guide includes questionable escape advice; the summary excludes that claim."
       ],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "all_in",
+      "tags": [
+        "all_in",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "all_in",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Commit to a target with crowd control and sustain through the ensuing fight.",
+          "source_id": "mobalytics:combat:Briar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/briar/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a5774a1da43eed0a5f14aadf7818c6c746692b23c9246e289752eb0844bc54fc"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use the long-range ultimate to threaten exposed enemies around the map.",
+          "source_id": "mobalytics:combat:Briar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/briar/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "65be56051a01ba9d94d70049829f58a36ddea66b607059bb8ae81378badb04fd"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The guide includes questionable escape advice; the summary excludes that claim."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

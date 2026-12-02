@@ -255,6 +255,47 @@
         "The guide describes a stacked passive combat window imprecisely; the summary omits the disputed mechanic."
       ],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "short_trades"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep attacking to build Q damage while healing helps her maintain a duel.",
+          "source_id": "mobalytics:combat:Gwen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gwen/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "71b6a794d465aa1d8daa5340cffe6e29c9c9a04dd26dc8cb583efbe3d2f8f80b"
+        },
+        {
+          "tag": "short_trades",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use a stacked Q exchange and retreat before a longer commitment.",
+          "source_id": "mobalytics:combat:Gwen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gwen/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 3",
+          "source_evidence_sha256": "2503ec0337606818eddd51627cf9e10534074ec0ef3c4d6026a07f24371b7c45"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The guide describes a stacked passive combat window imprecisely; the summary omits the disputed mechanic."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

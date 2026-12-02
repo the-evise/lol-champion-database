@@ -263,6 +263,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "engage"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep moving through a fight while applying continuing damage.",
+          "source_id": "mobalytics:combat:Singed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/singed/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "84360a4fb96c2f07c8905ee278c9f0deef80a47a1e1b8317445b1bea1d84fd20"
+        },
+        {
+          "tag": "engage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Run toward the backline to disrupt carries and create allied follow-up.",
+          "source_id": "mobalytics:combat:Singed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/singed/guide",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "737c24a3c3972258f7d33b5ac690df43b0cb0071812c1aa19f5e00acf8f7a696"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

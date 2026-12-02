@@ -29,6 +29,19 @@ Illaoi serves Nagakabouros as a prophet whose physical and spiritual tests chall
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Sustain through close fights when several opponents remain in her ultimate area. | — |
+| Zone control | secondary | Punish enemies who stay inside the tentacle and ultimate fighting area. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/illaoi/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: top. Potential is a guide assessment, not a measured win rate.

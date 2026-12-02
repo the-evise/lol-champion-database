@@ -321,6 +321,47 @@
         "The Jungle guide contains laning advice; the summary keeps only general pressure, movement and skirmishing concepts."
       ],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "burst",
+      "tags": [
+        "burst",
+        "zone_control"
+      ],
+      "patterns": [
+        {
+          "tag": "burst",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Combine displacement and damaging spells into a short, concentrated opening.",
+          "source_id": "mobalytics:combat:Taliyah",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/taliyah/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b18afcfe9a085ea81e406a06ebbe5caf5a5a96f75354c864de16437deb8216af"
+        },
+        {
+          "tag": "zone_control",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Make dash routes and choke points dangerous for the enemy.",
+          "source_id": "mobalytics:combat:Taliyah",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/taliyah/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "e9ad221338874a52c44b6d37f1eaf071d3c930ec8b66d0b0aa6feea7195a839b"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The Jungle guide contains laning advice; the summary keeps only general pressure, movement and skirmishing concepts."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

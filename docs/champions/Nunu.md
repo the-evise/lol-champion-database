@@ -29,6 +29,19 @@ Nunu set out to defeat a monster and instead befriended the magical yeti Willump
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Create an allied opening with a snowball gank and chained crowd control. | — |
+| Burst | secondary | Ambush enemies with a concealed ultimate around a contested objective. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/nunu/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

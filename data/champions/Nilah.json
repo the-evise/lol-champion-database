@@ -260,6 +260,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "all_in",
+      "tags": [
+        "all_in",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "all_in",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use dashes to enter a favourable close-range skirmish.",
+          "source_id": "mobalytics:combat:Nilah",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nilah/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "0a15e5c1eba27adff4892c770bf5a310b4ec5f35adb64de8db07d91a8e9718b1"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep kiting and dealing damage while adjusting position through the fight.",
+          "source_id": "mobalytics:combat:Nilah",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nilah/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "50278ac25af184a9fc0bfadec18a6d161bf04291b203e6c09c9ef8806654f4dd"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

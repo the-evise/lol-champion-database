@@ -261,6 +261,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "short_trades",
+      "tags": [
+        "short_trades",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "short_trades",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use brief passive-enhanced attack exchanges before committing to a longer fight.",
+          "source_id": "mobalytics:combat:Akshan",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/akshan/guide",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "e6b736f80519b175095b1d7361bbea9507e1d271568f92832fcef9f4ea344bc8"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Roam under camouflage and attack vulnerable opponents in other lanes.",
+          "source_id": "mobalytics:combat:Akshan",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/akshan/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "92beb14744954ddfd7977d1741db916b931e65a6651d6d2047172feb760221f5"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

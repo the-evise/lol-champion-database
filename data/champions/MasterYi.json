@@ -246,6 +246,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep attacking and using repeated Q access as takedowns extend the fight.",
+          "source_id": "mobalytics:combat:MasterYi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/masteryi/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "2cc8f43c8b011cca0c0e1a2555425fcbcb5bc8a4944f82ac9635b470ce96396c"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Commit to the enemy backline with allied frontline support.",
+          "source_id": "mobalytics:combat:MasterYi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/masteryi/guide",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "3275443d92523fc2643f3650ee7bfdca1021ef9cfaad72171d572c05018ec918"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

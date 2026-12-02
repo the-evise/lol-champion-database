@@ -251,6 +251,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "all_in",
+      "tags": [
+        "all_in",
+        "extended_fights"
+      ],
+      "patterns": [
+        {
+          "tag": "all_in",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Close onto a vulnerable opponent and commit to the close-range fight.",
+          "source_id": "mobalytics:combat:XinZhao",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xinzhao/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "9fe6c249d808d9b1e26c47e4d182f022a8a01c95741d180b0cf12ec2f41b57cd"
+        },
+        {
+          "tag": "extended_fights",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use repeated attacks and spells to pressure an opponent through a duel.",
+          "source_id": "mobalytics:combat:XinZhao",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xinzhao/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7ba07110c3c85b4dc4c05006b20b813aa95eb3c92941b7e8c958ac911373cbce"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

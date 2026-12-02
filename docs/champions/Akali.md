@@ -29,6 +29,19 @@ Akali left the Kinkou because she chose direct action over the order's approach 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Burst | primary | Use assassination windows to remove vulnerable carries before being controlled. | — |
+| Pick | secondary | Hunt squishy enemies travelling without their team. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/akali/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

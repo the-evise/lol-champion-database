@@ -244,6 +244,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "bottom",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "short_trades"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep applying upgraded Q damage while fighting the nearest safe target.",
+          "source_id": "mobalytics:combat:Smolder",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/smolder/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "e4f51aa3b392d18f6d1fda47b2d4b8573b0d5b87528b72021fff6ad2a811a1dd"
+        },
+        {
+          "tag": "short_trades",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Take an ability trading window when the enemy has spent a key cooldown.",
+          "source_id": "mobalytics:combat:Smolder",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/smolder/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "0d5be46bdc93d8ad5b0aa3747899abdc6ccb8f522d6d07b80470d1c74dfec3c6"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -29,6 +29,20 @@ Diana carries the power of a celestial Aspect associated with the moon. This tra
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| All-in | primary | Commit with the dash and ultimate when a favourable opening appears. | — |
+| Burst | secondary | Concentrate damage onto a vulnerable target after landing Q. | — |
+| Engage | secondary | Flank into a clustered enemy group to give teammates a fight opening. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/diana/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

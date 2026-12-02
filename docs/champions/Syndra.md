@@ -29,6 +29,20 @@ Syndra discovered that a mentor supposedly teaching control was instead suppress
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Burst | primary | Concentrate spells and the ultimate onto a vulnerable enemy carry. | — |
+| Pick | secondary | Use ranged crowd control to expose an important target. | — |
+| Poke | secondary | Harass repeatedly during lane before committing to a kill attempt. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/syndra/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

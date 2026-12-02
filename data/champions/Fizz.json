@@ -273,6 +273,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "mid",
+      "primary": "burst",
+      "tags": [
+        "burst",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "burst",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Commit an assassination combo onto a vulnerable carry.",
+          "source_id": "mobalytics:combat:Fizz",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fizz/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "150e0a60415bd4cef2cfc836471495a3641daa17b018f46f89e6bf71ca6f5e72"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Hunt exposed opponents during windows when he can secure a catch.",
+          "source_id": "mobalytics:combat:Fizz",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fizz/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "150e0a60415bd4cef2cfc836471495a3641daa17b018f46f89e6bf71ca6f5e72"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

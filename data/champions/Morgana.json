@@ -265,6 +265,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "pick",
+      "tags": [
+        "pick",
+        "ally_enabling"
+      ],
+      "patterns": [
+        {
+          "tag": "pick",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Land a root from an unseen position to set up allied damage.",
+          "source_id": "mobalytics:combat:Morgana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/morgana/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7fc020739c283b3a950eeeaa4155243e42389cc23c09d95a3525da2783beda92"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Shield an ally from crowd control so they can maintain their role in combat.",
+          "source_id": "mobalytics:combat:Morgana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/morgana/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "aa26cd25a3f9b442770f9117aee22f913317499854e48a926665fd605f86bd00"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

@@ -29,6 +29,19 @@ Rammus travels Shurima while observers invent competing accounts of what he is. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Pick | primary | Catch an exposed target with a gank and reliable crowd control. | — |
+| Engage | secondary | Commit to the fight as the frontline when teammates can follow. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/rammus/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

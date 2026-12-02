@@ -280,6 +280,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "top",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "all_in"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use durable, repeated Q pressure to keep fighting a nearby target.",
+          "source_id": "mobalytics:combat:Nasus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nasus/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 2",
+          "source_evidence_sha256": "2eeb2304c64ada469002696dc41f4096099beaf7fa8e114808970bc47e8c51f2"
+        },
+        {
+          "tag": "all_in",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Run an opponent down once stacks, items and the ultimate support committing.",
+          "source_id": "mobalytics:combat:Nasus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nasus/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 3",
+          "source_evidence_sha256": "196708bc19a521d9f8fd6c3018bebae457656ebd9505e7c53c008054dfded2ec"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

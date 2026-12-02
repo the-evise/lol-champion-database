@@ -29,6 +29,20 @@ Kayn hopes to lead the Order of Shadow and advance Ionian supremacy. He uses the
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Burst | primary | Use assassin form to concentrate damage onto a vulnerable backline target. | Shadow Assassin form. |
+| Extended fights | secondary | Use Darkin frontline durability to remain in a continuing close fight. | Darkin / Rhaast form. |
+| Peel | secondary | In Darkin form, protect allies by focusing the threat attacking them. | Darkin / Rhaast form. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kayn/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

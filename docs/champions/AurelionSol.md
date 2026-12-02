@@ -29,6 +29,19 @@ A celestial creator of stars, Aurelion Sol was deceived by Targon's Aspects and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Extended fights | primary | Stay alive through team fights to keep applying Q damage. | — |
+| Zone control | secondary | Use the ultimate's area control to disrupt groups and restrict their approach. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/aurelionsol/guide) · [Riot Games](https://www.leagueoflegends.com/en-us/champions/aurelionsol/) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: mid. Potential is a guide assessment, not a measured win rate.

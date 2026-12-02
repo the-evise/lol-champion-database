@@ -263,6 +263,47 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "peel"
+      ],
+      "patterns": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Keep the attached carry able to fight by supporting survival and movement.",
+          "source_id": "mobalytics:combat:Yuumi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yuumi/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "39e97ce083081ef6f39ebf8d51cae05faa7ae8455b8d978e1bc0f52a7d1333f6"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Use the ultimate to keep an enemy commitment away from the carry.",
+          "source_id": "mobalytics:combat:Yuumi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yuumi/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "435a27c9c8cb306858b2bab1757528ff81c6076436aff8e55ad01ee7762c549b"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [
+        "The guide has older body-blocking advice; tags use only carry support and anti-engage."
+      ],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

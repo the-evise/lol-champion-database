@@ -29,6 +29,19 @@ Taliyah traveled to understand her growing earth magic before returning toward h
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Burst | primary | Combine displacement and damaging spells into a short, concentrated opening. | — |
+| Zone control | secondary | Make dash routes and choke points dangerous for the enemy. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/taliyah/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.

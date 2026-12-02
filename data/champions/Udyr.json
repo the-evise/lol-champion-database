@@ -283,6 +283,45 @@
       "verified_patch": null,
       "source_quality_notes": [],
       "caveat": "Guide-based, role-specific snapshot; matchup, build and game state can change the plan. Guide freshness is not independently verified."
+    },
+    "combat_patterns": {
+      "role": "jungle",
+      "primary": "extended_fights",
+      "tags": [
+        "extended_fights",
+        "pick"
+      ],
+      "patterns": [
+        {
+          "tag": "extended_fights",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "evidence": "Stay close to an opponent and maintain pressure through a sustained duel.",
+          "source_id": "mobalytics:combat:Udyr",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/udyr/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3af41f854fa1ac70c6d862e3be4d644117650b7bca977492250a5bc3a761e23c"
+        },
+        {
+          "tag": "pick",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "evidence": "Use movement and a stun to catch an exposed priority target.",
+          "source_id": "mobalytics:combat:Udyr",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/udyr/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "cd098641334123bad9c087e56eb46c2bb8432dd95f7ac259795fe9e02f7f9f4b"
+        }
+      ],
+      "reviewed_at": "2026-12-02",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_combat_descriptions",
+      "source_quality_notes": [],
+      "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
     }
   },
   "analysis": {

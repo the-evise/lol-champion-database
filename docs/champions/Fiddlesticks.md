@@ -29,6 +29,19 @@ An ancient entity stalks frightened communities through a crude, almost human fo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Combat patterns
+
+Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.
+
+| Pattern | Emphasis | Why it fits | Condition |
+|---|---|---|---|
+| Engage | primary | Use an unseen flank and area crowd control to open a fight. | — |
+| Pick | secondary | Punish an opponent who moves too far forward with an ultimate ambush. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/fiddlesticks/guide) · Reviewed 2026-12-02.
+
+[Tag definitions, evidence and matching limits](../COMBAT_PATTERNS.md).
+
 ## Game phases
 
 Guide role: jungle. Potential is a guide assessment, not a measured win rate.
