@@ -29,6 +29,31 @@ After Norra vanished, Yuumi took responsibility for a magical book that opens po
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · high confidence.
+
+Her safety and main combat value are closely tied to an allied carry. Being separated from teammates is an explicit vulnerability, while her buffs need someone able to use them.
+
+Cooperation needs: Teammates supplying damage, Allied space or protection, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/yuumi/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Allied support | primary | Keep the attached carry able to fight by supporting survival and movement. | — |
+| Peel and disengage | secondary | Use the ultimate to keep an enemy commitment away from the carry. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/yuumi/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

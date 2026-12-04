@@ -29,6 +29,31 @@ Aurora can cross between the physical and spirit worlds. Her research becomes a 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · high confidence.
+
+Escape tools give her some independent trading and roaming freedom. Her deeper teamfight commitments specifically need allies to enter with her so she is not focused alone.
+
+Cooperation needs: Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/aurora/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Area control | primary | Use the ultimate area to slow opponents and reposition around them. | — |
+| Pick setup | secondary | Roam to attack isolated opponents and turn a catch into an objective. | — |
+
+[Riot Games](https://www.leagueoflegends.com/en-us/champions/aurora/) · [Mobalytics](https://mobalytics.gg/lol/champions/aurora/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

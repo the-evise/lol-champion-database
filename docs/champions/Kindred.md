@@ -29,6 +29,32 @@ Kindred represents death through two connected figures. Lamb offers a gentler en
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · medium confidence.
+
+Kiting and a personal survival ultimate provide autonomy. The same shared survival zone can lose an allied fight if its timing and positioning are poorly coordinated.
+
+Cooperation needs: Shared timing or positioning, Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kindred/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep moving and attacking while maintaining distance from melee threats. | — |
+| Allied support | secondary | Use the ultimate to buy allies time against an assassination attempt. | — |
+| Objective taking | secondary | Use repeated attack damage to threaten Dragon without requiring the whole team. | Requires sufficient marks and items, plus a safe objective window. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kindred/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

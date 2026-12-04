@@ -29,6 +29,31 @@ The darkin Varus escaped imprisonment by taking a body formed from two Ionian hu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · high confidence.
+
+His range and ultimate create useful windows, while a forced close fight exposes limited mobility. The guide explicitly warns that he can be removed when teammates fail to peel.
+
+Cooperation needs: Allied space or protection, Allied initiation or control.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/varus/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Ranged pressure | primary | Use long-range Q pressure to soften enemies without committing to a fight. | — |
+| Pick setup | secondary | Use the ultimate to catch an exposed target for allied follow-up. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/varus/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

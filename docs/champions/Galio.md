@@ -29,6 +29,32 @@ Galio is a magical stone defender who awakens in the presence of strong magic. H
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+He can clear waves and create his own crowd-control opening. Roaming reinforcement and larger engagements gain value when allies are positioned to act on that control.
+
+Cooperation needs: Allied response to a commitment or catch, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/galio/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Start an opening with a dash and follow it with area crowd control. | — |
+| Peel and disengage | secondary | Use allied follow-up and crowd control to protect carries in a fight. | — |
+| Allied support | secondary | Use the allied ultimate arrival to reinforce a teammate's skirmish. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/galio/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

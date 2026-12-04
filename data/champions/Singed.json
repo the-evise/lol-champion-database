@@ -302,6 +302,120 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "frontline",
+      "tags": [
+        "frontline",
+        "sustained_damage",
+        "side_lane_pressure",
+        "initiation"
+      ],
+      "contributions": [
+        {
+          "tag": "frontline",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate's defensive stats to occupy space ahead of the team.",
+          "source_id": "mobalytics:combat:Singed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/singed/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "19d5dab4ede10453d5cfeb7ec2ff54cd0aebd9f717d21818ab76c0841cbdc80e",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Keep moving through a fight while applying continuing damage.",
+          "source_id": "mobalytics:combat:Singed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/singed/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "84360a4fb96c2f07c8905ee278c9f0deef80a47a1e1b8317445b1bea1d84fd20",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Pressure a side objective between grouped fights.",
+          "source_id": "mobalytics:combat:Singed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/singed/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "ca241417397423decb22709dd92e59d0cd39891ec03b3bec3ed830e36d79b01c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Run toward the backline to disrupt carries and create allied follow-up.",
+          "source_id": "mobalytics:combat:Singed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/singed/guide",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "737c24a3c3972258f7d33b5ac690df43b0cb0071812c1aa19f5e00acf8f7a696",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "He can draw attention and keep moving on his own. The guide explicitly says that this pressure loses value when teammates do not capitalise elsewhere.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Singed",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "84360a4fb96c2f07c8905ee278c9f0deef80a47a1e1b8317445b1bea1d84fd20",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/singed/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Singed",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "3929dfe6ea0c9176cd2e3df8f70cc45370e4288e752a91991f54685ba803fef0",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/singed/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

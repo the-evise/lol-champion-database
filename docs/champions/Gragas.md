@@ -29,6 +29,34 @@ Gragas travels the Freljord searching for ingredients for an ideal brew. His ent
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · medium confidence.
+
+He has personal sustain, damage and displacement tools. The amount of allied damage he needs changes with whether his build emphasises durability or spell damage.
+
+Cooperation needs: Allied response to a commitment or catch.
+
+Tank-oriented play depends more on allied damage than a damage-oriented catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/gragas/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Use an unexpected dash and displacement to create an allied opening. | — |
+| Peel and disengage | secondary | Interrupt enemy movement and dashes before they reach allies. | — |
+| Frontline | secondary | Use a tank-oriented build to survive longer while occupying space for the team. | Tank-oriented build. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/gragas/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

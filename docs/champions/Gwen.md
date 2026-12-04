@@ -29,6 +29,31 @@ A doll brought to life, Gwen treats her new existence as a gift from her maker. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Her damage, healing and defensive mist support independent dueling and side pressure. Ranged opponents can still limit the openings she creates on her own.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/gwen/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep attacking to build Q damage while healing helps her maintain a duel. | — |
+| Side-lane pressure | secondary | Pressure a side lane between grouped fights while building the next item advantage. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/gwen/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

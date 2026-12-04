@@ -276,6 +276,108 @@
         "The guide includes older E-link instructions; tags use teamfight control and protective follow-up only."
       ],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "frontline",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch several grouped opponents with an area crowd-control initiation.",
+          "source_id": "mobalytics:combat:Rell",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rell/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "63e2f5a4af41be517f3b0de67d1c02a988a98c7cd809c6ff1de9e4b43f6d402d",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Absorb initial pressure while allies follow the crowd-control opening.",
+          "source_id": "mobalytics:combat:Rell",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rell/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 2",
+          "source_evidence_sha256": "90776ba0cdb0938a676516fc9c2abc1566aa9e9e232cc6be7ba8fddc020fb654",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "After the ultimate, return to allies and stop the closest enemy threat.",
+          "source_id": "mobalytics:combat:Rell",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rell/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "5654f54b025ddf6412e6f34ae49da598bb0d6c3892b5bf22c2ce0ec03221cea5",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [
+        "The guide includes older E-link instructions; tags use teamfight control and protective follow-up only."
+      ],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "Her main value is a committed crowd-control opening. The guide explicitly asks her not to enter without follow-up damage, particularly when vulnerable after the engagement.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide includes older E-link instructions; tags use teamfight control and protective follow-up only."
+      ],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rell",
+          "source_locator": "Power Spikes > Late game > paragraph 2",
+          "source_evidence_sha256": "90776ba0cdb0938a676516fc9c2abc1566aa9e9e232cc6be7ba8fddc020fb654",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rell/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rell",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "4c3c45bc23b36e0a90ef8d450d29f4220c274a52dd3c518913604ed22a4e0606",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rell/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

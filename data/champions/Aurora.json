@@ -306,6 +306,87 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "area_control",
+      "tags": [
+        "area_control",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "area_control",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate area to slow opponents and reposition around them.",
+          "source_id": "riot:Aurora",
+          "source_name": "Riot Games",
+          "source_url": "https://www.leagueoflegends.com/en-us/champions/aurora/",
+          "source_locator": "Page text > paragraph 3",
+          "source_evidence_sha256": "0ff0bcedf44b500021ee26ce77cb9015828dfa6f56c75a2737620b0fa902623d",
+          "source_reviewed_at": "2026-12-02",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Roam to attack isolated opponents and turn a catch into an objective.",
+          "source_id": "mobalytics:combat:Aurora",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aurora/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "ff22cc5afbae05934e4daa48b2f585b5b51f31236ff6e6a6b97c82c437e30cf4",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "Escape tools give her some independent trading and roaming freedom. Her deeper teamfight commitments specifically need allies to enter with her so she is not focused alone.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Aurora",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5429a0f1d14a5f70063fe392170f42d08731f9bb210ed635846f17dbb60ff2f7",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aurora/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Aurora",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "9f09a8f4262142f50997f961bf50aaf87cf9cd9b12727793d7f3d90488b6345d",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aurora/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

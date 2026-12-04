@@ -29,6 +29,31 @@ Nocturne arose from nightmares and became a force that feeds on terror. After es
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · jungle guide · medium confidence.
+
+He can choose and reach an isolated target with his own pick tool. Grouped enemies reduce that autonomy and make coordinated entries more valuable.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/nocturne/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Use a flank and ultimate commitment to reach an enemy carry. | — |
+| Pick setup | secondary | Use the ultimate to punish an opponent separated from their team. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/nocturne/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

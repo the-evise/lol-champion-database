@@ -29,6 +29,32 @@ The Ruination fused a violent cavalry leader with his mount and bound him to the
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · medium confidence.
+
+He can chase and supply continuing damage himself. A deep ultimate entry becomes more effective when allied pressure arrives before enemies can isolate and kite him.
+
+Cooperation needs: Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/hecarim/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Use the ultimate to disrupt grouped opponents and expose important targets. | — |
+| Backline access | secondary | Reach an immobile carry with a fast approach before their team can protect them. | — |
+| Sustained damage | secondary | Repeat Q casts while staying close enough to maintain damage and sustain. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/hecarim/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

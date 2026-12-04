@@ -29,6 +29,32 @@ Neeko survived the loss of her vastayan tribe and can borrow other people's appe
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · support guide · medium confidence.
+
+She can create her own root and ultimate opening. Committing a fragile support body into several enemies is more reliable when allies can immediately join the fight.
+
+Cooperation needs: Allied response to a commitment or catch, Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/neeko/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Use area crowd control and the ultimate to create a teamfight opening. | — |
+| Pick setup | secondary | Turn a landed root into a focused kill with the ultimate. | — |
+| Ranged pressure | secondary | Harass opponents repeatedly with Q and E in lane. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/neeko/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

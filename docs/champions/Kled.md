@@ -29,6 +29,32 @@ Kled is a combative Noxian yordle whose military legend is difficult to separate
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · high confidence.
+
+He can duel and pressure a side lane independently. His teamfight charge specifically needs allies to remain connected so the initial commitment is not isolated.
+
+Cooperation needs: Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kled/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Use the ultimate charge to start a coordinated team fight. | — |
+| Frontline | secondary | Take the initial combat pressure while allies follow the ultimate charge. | — |
+| Side-lane pressure | secondary | Draw defenders toward a side lane while allies act elsewhere. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kled/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

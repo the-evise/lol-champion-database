@@ -29,6 +29,31 @@ Lucian hunts the undead as a Sentinel of Light. Thresh's killing of Senna intens
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · bottom guide · medium confidence.
+
+His own burst and dash create fighting agency. Sustained grouped damage still needs safe positioning, especially when the dash is unavailable.
+
+Cooperation needs: Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/lucian/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Combine abilities and passive attacks for concentrated damage on one target. | — |
+| Sustained damage | secondary | Continue applying repeated damage while repositioning through a team fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/lucian/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

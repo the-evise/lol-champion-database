@@ -303,6 +303,112 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "objective_taking",
+        "backline_access"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to catch an exposed opponent from outside vision.",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/warwick/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "c38016382465689e8851a9492dbbe2d911e6f4edda37e28c98c07e7cda3546a7",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "objective_taking",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": "damage_speed",
+          "evidence": "Use Q-supported sustain and damage to take neutral objectives efficiently.",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/warwick/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 3",
+          "source_evidence_sha256": "7ed2d52869701dceff3f0f2af5f966aab84de5cacc182d9ac12151f0a1ddcd56",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a flank and ultimate window to threaten an enemy carry.",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/warwick/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "a148139a3b5a5c8124578d5ab8915f4c14d6b98042b46c95e4701274e658fe62",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Recovery, personal control and objective taking let him create actions without constant allied setup. Grouped backline dives still benefit from teammates arriving in time.",
+      "condition": null,
+      "context_notes": [
+        "The guide's restrictive early-gank timing claim is excluded."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_locator": "Power Spikes > Early game > paragraph 3",
+          "source_evidence_sha256": "7ed2d52869701dceff3f0f2af5f966aab84de5cacc182d9ac12151f0a1ddcd56",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/warwick/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5d280eaf74036abdb9d919f5e6dc1e8fef5fec6f1d9a9e2b126c386b250ffcfc",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/warwick/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "836febb97281c3021e443318ed377c11623b7c6a35715c0df8e7d93b297ccfcb",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/warwick/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

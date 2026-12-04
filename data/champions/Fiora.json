@@ -292,6 +292,110 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "side_lane_pressure",
+      "tags": [
+        "side_lane_pressure",
+        "sustained_damage",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Draw defenders to a side lane while teammates make a play elsewhere.",
+          "source_id": "mobalytics:combat:Fiora",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiora/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "282e5980b073cd5199ce3248ec1532e2ab2a5c5d2ec8bde34c135a47b88b5ff5",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Duel through repeated vital hits and sustain rather than relying on one catch.",
+          "source_id": "mobalytics:combat:Fiora",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiora/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "72e03276e60e217d6586ee0f18269657202d8a41de4bc5c68fe126916bf7c09e",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Punish an opponent separated from their team with an isolated duel.",
+          "source_id": "mobalytics:combat:Fiora",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiora/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "c91287680c5021ac125a6941413a3beb22cb3a0baedeb9aa049e00abd85993dd",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Dueling tools and a side-lane plan allow her to create pressure independently. Enemy control and healing reduction can still force her to abandon a fight.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Fiora",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "72e03276e60e217d6586ee0f18269657202d8a41de4bc5c68fe126916bf7c09e",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiora/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Fiora",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "282e5980b073cd5199ce3248ec1532e2ab2a5c5d2ec8bde34c135a47b88b5ff5",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiora/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Fiora",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "e9830c94a832cbba28d34a405ed5628b31a87b248c2457d0e569b495b2e4c31f",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiora/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

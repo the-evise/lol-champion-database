@@ -29,6 +29,32 @@ After losing control of Bilgewater, Gangplank continues to pursue his former pow
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Self-managed damage, recovery and side pressure allow him to advance a plan without constant allied initiation. Teammates can still help keep opponents within his damage areas.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/gangplank/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Land a concealed barrel sequence for concentrated damage on unsuspecting enemies. | — |
+| Ranged pressure | secondary | Delay a fight while threatening enemies with barrel damage. | — |
+| Side-lane pressure | secondary | Pressure a side lane so allies can make a play on the other side of the map. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/gangplank/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

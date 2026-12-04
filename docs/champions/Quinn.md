@@ -29,6 +29,33 @@ Quinn undertakes distant reconnaissance missions for Demacia with her eagle Valo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · high confidence.
+
+Roaming and side-lane catches let her avoid depending on a frontal teamfight plan. Independent picks still require an unprotected target and a safe approach.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/quinn/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Side-lane pressure | primary | Pressure side objectives and threaten isolated defenders instead of forcing a frontal fight. | — |
+| Pick setup | secondary | Roam to catch an isolated and vulnerable opponent. | — |
+| Burst damage | secondary | Concentrate damage on a squishy target caught without protection. | — |
+| Ranged pressure | secondary | Use a range advantage to wear melee opponents down during lane. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/quinn/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

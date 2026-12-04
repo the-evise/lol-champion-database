@@ -302,6 +302,104 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "frontline",
+      "tags": [
+        "frontline",
+        "initiation",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "frontline",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Absorb enemy pressure ahead of allies so carries can continue dealing damage.",
+          "source_id": "mobalytics:combat:Sion",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sion/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "204c67a45ae891b80e8b7591894b10d4e1629c81236a58af534450dcc7c224f3",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate approach and chained crowd control to create a fight.",
+          "source_id": "mobalytics:combat:Sion",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sion/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "79000d90f52a84b91edd5468a88e59c3ee99c91ad428999c9921aea505ddb1d4",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Absorb frontline pressure and protect allied carries from nearby threats.",
+          "source_id": "mobalytics:combat:Sion",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sion/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "204c67a45ae891b80e8b7591894b10d4e1629c81236a58af534450dcc7c224f3",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "Durability and a side-lane option let him create pressure himself. Grouped control has greater payoff when allies supply damage while enemies are occupied.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Sion",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "ca241417397423decb22709dd92e59d0cd39891ec03b3bec3ed830e36d79b01c",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sion/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Sion",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "204c67a45ae891b80e8b7591894b10d4e1629c81236a58af534450dcc7c224f3",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sion/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

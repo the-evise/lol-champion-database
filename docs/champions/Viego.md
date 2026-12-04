@@ -29,6 +29,32 @@ Viego's attempt to resurrect his wife caused the Ruination. In undeath he remain
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · medium confidence.
+
+His own catch and sustain create opportunities. Grouped fights become safer when allied pressure helps open the first takedown instead of leaving him to force it alone.
+
+Cooperation needs: Allied initiation or control, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/viego/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Use damage and sustain to remain in combat and reach further takedown opportunities. | — |
+| Pick setup | secondary | Catch an exposed enemy with W while approaching through concealment. | — |
+| Backline access | secondary | Approach through a flank and threaten a carry with a finishing window. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/viego/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

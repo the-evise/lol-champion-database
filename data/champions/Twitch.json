@@ -279,6 +279,88 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "bottom",
+      "primary": "sustained_damage",
+      "tags": [
+        "sustained_damage",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "sustained_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate and repeated attacks to damage several grouped enemies.",
+          "source_id": "mobalytics:combat:Twitch",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/twitch/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "b246a4faa629ba13421378983d0d9dc0c23af913ed81faa8546dd0b37c720dfd",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Work with allies to punish an exposed opponent before a major objective.",
+          "source_id": "mobalytics:combat:Twitch",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/twitch/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "c4d614cb70d0bfcc425603dac2e4603e271d411d454f6a85b91ff1c650643837",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "Concealment helps him choose an opening, while extended grouped damage needs a safe position. Once enemies can reach or control him, allied protection becomes central.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Twitch",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "40c0243893c9f83a4acdbcce6ec0bce822537e4d2e848714d9b92c6831fbb60e",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/twitch/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Twitch",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "a8b7e21f37c395b0508727d9ed85207d4472c958b0a88342097be266add7db01",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/twitch/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

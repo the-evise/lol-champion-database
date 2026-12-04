@@ -29,6 +29,32 @@ When an ancient pact failed, Nami left the sea to complete a ritual needed to pr
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · high confidence.
+
+Her support tools keep allied damage dealers active and create control windows. The guide directly identifies reliance on teammates to carry.
+
+Cooperation needs: Teammates supplying damage, Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/nami/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Allied support | primary | Heal allies during fights so they can continue dealing damage. | — |
+| Initiation | secondary | Use a successful crowd-control opening to let allies commit. | — |
+| Ranged pressure | secondary | Use repeated spell and attack enhancements to create a lane health advantage. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/nami/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

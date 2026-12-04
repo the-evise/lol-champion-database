@@ -29,6 +29,32 @@ Diana carries the power of a celestial Aspect associated with the moon. This tra
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+She can create her own burst opening after landing Q. A commitment into several opponents becomes safer when allied pressure accompanies the entry.
+
+Cooperation needs: Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/diana/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Use a flank and dash sequence to shut down an enemy carry. | — |
+| Burst damage | secondary | Concentrate damage onto a vulnerable target after landing Q. | — |
+| Initiation | secondary | Flank into a clustered enemy group to give teammates a fight opening. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/diana/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

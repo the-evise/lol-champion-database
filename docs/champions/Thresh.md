@@ -29,6 +29,31 @@ Thresh imprisons souls and studies ways to prolong their suffering. His former c
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+Hooks and defensive control create windows for allied carries. Nearby teammates need to exploit those catches and remain able to deal damage while he protects them.
+
+Cooperation needs: Teammates supplying damage, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/thresh/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Catch an exposed opponent with a hook before teammates follow. | — |
+| Peel and disengage | secondary | Interrupt enemy threats and prioritise allied survival in late fights. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/thresh/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

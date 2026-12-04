@@ -332,6 +332,103 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "ranged_pressure",
+      "tags": [
+        "ranged_pressure",
+        "siege_pressure",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "ranged_pressure",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Maintain distance and use repeated long-range spells to reduce enemy health.",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xerath/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "45cbad88cec45c2bc7bae3404a16b954e43f4facc5e8c606bb903d769866e864",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "siege_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Clear waves and harass defenders so allies can pressure or hold a structure.",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xerath/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "717e4a1687313fb8b7d2792e9e90c2a766face56806e428fdad139d474dd0b15",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Land a stun on an exposed important target to enable allied damage.",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xerath/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "2702aee1e9fc003bdbfa5ca3c47974f38fb5ef1401e7986bd66a2bb5e082d207",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Long-range harassment and a stun let him contribute without allied initiation. Safe channel and firing positions become more dependent on protection when enemies can force an approach.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "45cbad88cec45c2bc7bae3404a16b954e43f4facc5e8c606bb903d769866e864",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xerath/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "265103d0b8adbb45a59d8b7a190c3408cbb795d9f309f8b5af7f1f7672ec8cb0",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xerath/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

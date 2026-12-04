@@ -29,6 +29,32 @@ Annie is a young fire mage whose emotional outbursts can become dangerous magic.
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+She can create a stun-and-burst pick herself. Limited escape options make a failed commitment or a grouped initiation more dependent on nearby teammates.
+
+Cooperation needs: Allied space or protection, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/annie/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Combine the passive stun and ultimate to concentrate damage on vulnerable enemies. | — |
+| Initiation | secondary | Stun several clustered opponents with an area ultimate for allied follow-up. | — |
+| Pick setup | secondary | Ambush a low-health target before a larger fight starts. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/annie/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

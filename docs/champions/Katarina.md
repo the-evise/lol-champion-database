@@ -29,6 +29,32 @@ Katarina is a Noxian assassin who pursues demanding targets with aggressive conf
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+Mobility resets and solo catches provide independent opportunities. Grouped fights require an entry window in which enemy control will not immediately interrupt her ultimate.
+
+Cooperation needs: Allied initiation or control, Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/katarina/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Use a damage rotation to remove squishy targets during a short opening. | — |
+| Backline access | secondary | Enter from a flank to reach vulnerable targets after a fight has opened. | — |
+| Pick setup | secondary | Catch an isolated opponent before turning attention to a larger fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/katarina/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

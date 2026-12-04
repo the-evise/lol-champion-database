@@ -297,6 +297,103 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "burst_damage",
+        "ranged_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use terrain to land a long-range sleep on an exposed opponent.",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zoe/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "8147b2d9ee7b19e3b0df506a58523a6c2ffc7f20aff8c8128823fb9182519dae",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Convert a sleep opening into concentrated damage against a vulnerable target.",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zoe/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7570670c8bdf54c7ead21d43b5a6677038a0019fd7129b8f70c7be340eda6967",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Harass repeatedly during lane while maintaining ranged threat.",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zoe/guide",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "8814187a5b799d9fedfbc4059b421456b4f9ce8b190f04d41bbaf8909037a268",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Her own sleep-and-burst sequence can create picks. Limited escape from a committed return position makes allied space important when enemies can force an all-in.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7570670c8bdf54c7ead21d43b5a6677038a0019fd7129b8f70c7be340eda6967",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zoe/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "426e0e377869f450accc6f9e122948ebd3b9543b9f2b3b2b21cb0349af8b1ac5",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zoe/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

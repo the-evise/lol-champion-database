@@ -29,6 +29,32 @@ Malzahar followed visions to Icathia and interpreted the Void as salvation. He n
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · mid guide · medium confidence.
+
+A stationary suppression exposes both the target and Malzahar. The guide's limited dueling and channel vulnerability make allied follow-up and protection especially important.
+
+Cooperation needs: Allied response to a commitment or catch, Allied space or protection, Teammates supplying damage.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/malzahar/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Use the ultimate to lock down an important exposed target. | — |
+| Siege pressure | secondary | Use wave clear to hold pressure on the enemy tower. | — |
+| Sustained damage | secondary | Keep applying damage from repeated Q and E cycles as a fight continues. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/malzahar/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

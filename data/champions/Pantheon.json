@@ -309,6 +309,113 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "backline_access",
+        "ranged_pressure",
+        "frontline"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use targeted crowd control and a roaming ultimate to catch an exposed opponent.",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pantheon/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "612ef52c4741db2e36ec0ea6fbcddb7db7e2d956c7baba3898a9a01463bef412",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Approach from outside vision to threaten the enemy carries.",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pantheon/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "9c9d9448cb209b2ae9456c0b52ddd6d9e014e2fead9aabe7ffa0c776a9c5be2a",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use ranged Q pressure to weaken an enemy before a committed attack.",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pantheon/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "61b5cec066bfe2d17f7c835d81a761b9102f93c56733e8ca5fe1ce6e03ea77fe",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": "Tank-oriented build.",
+          "mechanism": null,
+          "evidence": "Use a tank-oriented build when the team needs a damage-absorbing frontline.",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pantheon/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "9c9d9448cb209b2ae9456c0b52ddd6d9e014e2fead9aabe7ffa0c776a9c5be2a",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "The reviewed support plan creates roaming catches and committed entry windows. The guide explicitly warns that an unsupported ultimate entry can leave him isolated and killed.",
+      "condition": "Support catch-and-engage plan.",
+      "context_notes": [
+        "Jungle-camp advice in this support guide is excluded from the rating."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "0323ffec9cb578fc10fcf93ec2f8cceb250f224fe25f5c086540e415a0c2063a",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pantheon/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

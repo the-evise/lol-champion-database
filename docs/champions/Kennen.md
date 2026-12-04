@@ -29,6 +29,31 @@ Kennen has spent centuries serving the Kinkou's responsibility for Ionian balanc
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · medium confidence.
+
+Ranged pressure and mobility give him lane agency. A flank ultimate needs allies to act during the control window to convert it into a larger fight win.
+
+Cooperation needs: Allied response to a commitment or catch, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kennen/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Flank into several opponents and apply area crowd control for allied follow-up. | — |
+| Ranged pressure | secondary | Use ranged Q pressure to wear down opponents before committing. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kennen/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

@@ -310,6 +310,104 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "peel",
+        "ally_enabling"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Start an opening with a dash and follow it with area crowd control.",
+          "source_id": "mobalytics:combat:Galio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/galio/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0e1f2154f3d40bf6d397f71941833e98fe96f2bf371d3d4c72f139db8c4bc3da",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use allied follow-up and crowd control to protect carries in a fight.",
+          "source_id": "mobalytics:combat:Galio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/galio/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "0bf69cefafc5d6de343f598135c50e58a27e1e33437debe7432758b37759fb9b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the allied ultimate arrival to reinforce a teammate's skirmish.",
+          "source_id": "mobalytics:combat:Galio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/galio/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "d3d736226aca424073b8f763511fa2af4122e34267faaea2f3ae17184be3b249",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "He can clear waves and create his own crowd-control opening. Roaming reinforcement and larger engagements gain value when allies are positioned to act on that control.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Galio",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "d3d736226aca424073b8f763511fa2af4122e34267faaea2f3ae17184be3b249",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/galio/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Galio",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0e1f2154f3d40bf6d397f71941833e98fe96f2bf371d3d4c72f139db8c4bc3da",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/galio/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

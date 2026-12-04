@@ -29,6 +29,33 @@ Demacia first used Sylas's ability to detect magic and later imprisoned him. Aft
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · medium confidence.
+
+A personal catch, mobility and self-healing give him independent combat options. Useful stolen ultimates depend on the enemy composition, which is a different issue from teammate dependence.
+
+Cooperation needs: Comparatively independent default plan.
+
+Enemy ultimate availability is not counted as an allied requirement.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/sylas/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Use a flank and mobility to threaten an exposed enemy carry. | — |
+| Side-lane pressure | secondary | Pressure side objectives between ultimate-supported teamfight windows. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/sylas/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

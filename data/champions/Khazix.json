@@ -318,6 +318,110 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "burst_damage",
+        "objective_taking"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Seek isolated targets rather than starting into a grouped enemy team.",
+          "source_id": "mobalytics:combat:Khazix",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/khazix/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "4b57ec930d4bb9665a65cb43f9671efa3c981562f6f4572991960a8f27e1faff",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use an assassination opening to remove a vulnerable enemy before help arrives.",
+          "source_id": "mobalytics:combat:Khazix",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/khazix/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "0d2e20edab583244aaf42f76f4195697b01fefee28d00420b39165842959ec04",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "objective_taking",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": "Especially with evolved Q.",
+          "mechanism": "damage_speed",
+          "evidence": "Use an evolved Q setup to help take a neutral objective quickly.",
+          "source_id": "mobalytics:combat:Khazix",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/khazix/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "42774db7eeb0a7911e83e4b7c896ebf82d51323dcb3db52eeee8052e093c47a8",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Isolation damage and evasive tools let him hunt targets on his own terms. Vision and grouping can remove those opportunities without making allied initiation his only route to impact.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Khazix",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "4b57ec930d4bb9665a65cb43f9671efa3c981562f6f4572991960a8f27e1faff",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/khazix/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Khazix",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "95e6b6bf9483d6034479247467fe6d9a849e8fca98e5899d72da1a5ef243b883",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/khazix/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Khazix",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "6ed0d6bec95f5b40537f9aeb84ca0a14fbb923ac91dae4d20416bc0e57bab9a7",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/khazix/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

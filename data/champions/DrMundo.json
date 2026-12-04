@@ -290,6 +290,85 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "frontline",
+      "tags": [
+        "frontline",
+        "backline_access"
+      ],
+      "contributions": [
+        {
+          "tag": "frontline",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Stand ahead of allies and absorb pressure with durability and regeneration.",
+          "source_id": "mobalytics:combat:DrMundo",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/drmundo/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "ec1bc89654190db91053b8261d649b172c2f6addc2fb921f3ff1a37376174e05",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Walk past the initial fight to disrupt an enemy backline that cannot stop him.",
+          "source_id": "mobalytics:combat:DrMundo",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/drmundo/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d8f9ba0554ed7f8c800ff0f5f39d3feb592a3ca4c7270bef62981b1fd4fd4eaa",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Regeneration and durable frontline pressure let him keep acting without constant allied setup. Ranged opponents and healing reduction can narrow that independence.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:DrMundo",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d8f9ba0554ed7f8c800ff0f5f39d3feb592a3ca4c7270bef62981b1fd4fd4eaa",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/drmundo/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:DrMundo",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "758b818895457e93482b983f730e3d86bfccc6755974a2d7e2eb811390eae683",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/drmundo/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

@@ -29,6 +29,34 @@ Zac emerged from toxic material in Zaun and developed into a self-aware being. R
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · jungle guide · medium confidence.
+
+The tank initiation plan commits his position and supplies extended control. Allies need to follow before the entry becomes an isolated fight with no immediate escape.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+Scope: Tank-oriented initiation plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zac/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Start fights with a long-range arrival and chained crowd control for allies. | — |
+| Frontline | secondary | Use repeated combat healing to continue occupying enemy attention in a close fight. | — |
+| Area control | secondary | Displace and zone part of the enemy team away from the important fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zac/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

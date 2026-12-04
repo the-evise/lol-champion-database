@@ -29,6 +29,32 @@ The Black Rose subjected Rell to experiments intended to weaponize her control o
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+Her main value is a committed crowd-control opening. The guide explicitly asks her not to enter without follow-up damage, particularly when vulnerable after the engagement.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/rell/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Catch several grouped opponents with an area crowd-control initiation. | — |
+| Frontline | secondary | Absorb initial pressure while allies follow the crowd-control opening. | — |
+| Peel and disengage | secondary | After the ultimate, return to allies and stop the closest enemy threat. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/rell/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

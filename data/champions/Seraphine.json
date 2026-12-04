@@ -294,6 +294,105 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "initiation",
+        "ranged_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use healing and shielding to keep several teammates active in a fight.",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/seraphine/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "9e4e5dd5aa97d08b6f80758d43b20836e4a5cdebb093d66305af975805718dd3",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use an extending area ultimate to open a fight on a grouped enemy team.",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/seraphine/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7ddd328ff9e2f3fb32ba29608e16afb681a27a8549c047a02f685aa7d00119c8",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use lane spell pressure to lower enemy health before a committed fight.",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/seraphine/guide",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "53a2fc160e698de7a476baa5e68b3c0e43cab50a1efcb0a7101956faf13c1fff",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "follow_up",
+        "protection"
+      ],
+      "rationale": "Her support utility and broad ultimate opening gain most value through allies acting together. Lack of an escape makes their protection important during that response.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "9e4e5dd5aa97d08b6f80758d43b20836e4a5cdebb093d66305af975805718dd3",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/seraphine/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "74ee25a893fd6f8eb13478bcc4471285d90def1eab3438e537b75446d2ee4d4a",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/seraphine/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

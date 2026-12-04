@@ -362,6 +362,92 @@
         "The Jungle guide contains laning advice; the summary keeps only general pressure, movement and skirmishing concepts."
       ],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "area_control",
+      "tags": [
+        "area_control",
+        "burst_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "area_control",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Make dash routes and choke points dangerous for the enemy.",
+          "source_id": "mobalytics:combat:Taliyah",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/taliyah/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "e9ad221338874a52c44b6d37f1eaf071d3c930ec8b66d0b0aa6feea7195a839b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Combine displacement and damaging spells into a short, concentrated opening.",
+          "source_id": "mobalytics:combat:Taliyah",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/taliyah/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b18afcfe9a085ea81e406a06ebbe5caf5a5a96f75354c864de16437deb8216af",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [
+        "The Jungle guide contains laning advice; the summary keeps only general pressure, movement and skirmishing concepts."
+      ],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "coordination"
+      ],
+      "rationale": "She can create her own damaging catch. Fragility and the shared consequences of wall placement make allied space and coordinated movement important in larger fights.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The Jungle guide contains laning advice; the summary keeps only general pressure, movement and skirmishing concepts."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Taliyah",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b18afcfe9a085ea81e406a06ebbe5caf5a5a96f75354c864de16437deb8216af",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/taliyah/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Taliyah",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "761bdcd249126a484a6b856138e5632648a765dc6fc8b72e141aac5bdc2f633a",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/taliyah/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

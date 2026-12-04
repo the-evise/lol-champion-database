@@ -330,6 +330,103 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "side_lane_pressure",
+      "tags": [
+        "side_lane_pressure",
+        "sustained_damage",
+        "initiation"
+      ],
+      "contributions": [
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Draw defenders away from a grouped fight by persistently threatening a side lane.",
+          "source_id": "mobalytics:combat:Jax",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jax/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "f9fed8bfa3f0673ac8dc9b8692241dff96222eed31d1c2c6b1eba25a1e3ed486",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Stay on a target long enough to build passive attack pressure.",
+          "source_id": "mobalytics:combat:Jax",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jax/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 1",
+          "source_evidence_sha256": "f844d2664decff6a80013f73ae3882ace7fc603d7af4ef30df1732af314b72db",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a stun opening to let teammates commit onto the caught enemies.",
+          "source_id": "mobalytics:combat:Jax",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jax/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "3f65b15c96737365481046aca9e5bc32a12c03893063f822bef308d6f88b8ece",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Dueling strength, side pressure and an escape route support an independent game plan. Allied coordination matters more when he chooses to leave that plan for a grouped fight.",
+      "condition": null,
+      "context_notes": [
+        "Crowd control and coordinated collapses can still shut down a side-lane attempt."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Jax",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a96bb5e1653583955edd03d903d84e261f832b07795c30e20ecdf27e136ec7c4",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jax/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Jax",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "f9fed8bfa3f0673ac8dc9b8692241dff96222eed31d1c2c6b1eba25a1e3ed486",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jax/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

@@ -29,6 +29,32 @@ Fiora took control of House Laurent after a scandal threatened its standing. A f
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · high confidence.
+
+Dueling tools and a side-lane plan allow her to create pressure independently. Enemy control and healing reduction can still force her to abandon a fight.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/fiora/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Side-lane pressure | primary | Draw defenders to a side lane while teammates make a play elsewhere. | — |
+| Sustained damage | secondary | Duel through repeated vital hits and sustain rather than relying on one catch. | — |
+| Pick setup | secondary | Punish an opponent separated from their team with an isolated duel. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/fiora/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

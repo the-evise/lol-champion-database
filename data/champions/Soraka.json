@@ -292,6 +292,88 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "area_control"
+      ],
+      "contributions": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Repeated healing keeps allies active through a longer engagement.",
+          "source_id": "mobalytics:combat:Soraka",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/soraka/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "330823eb202bc0c0cb258062031f8e42f9c19fb6d069d33769b12b0dc3323910",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "area_control",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the silence area to disrupt grouped opponents and constrain their response.",
+          "source_id": "mobalytics:combat:Soraka",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/soraka/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "70c289cb3d72504537748c7b47a9951b2079a79ff8324e3d61d32b615a3768e4",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "protection"
+      ],
+      "rationale": "Healing keeps other champions active rather than replacing their output. Her own fragility makes teammates' damage and ability to protect her especially important.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Soraka",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "330823eb202bc0c0cb258062031f8e42f9c19fb6d069d33769b12b0dc3323910",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/soraka/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Soraka",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "eee52299a07b5930598f3315185fdbd0bb3cb939551006b6cf32f0382d44bc8d",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/soraka/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

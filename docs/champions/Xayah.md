@@ -29,6 +29,31 @@ Xayah fights to protect the vastaya and restore the magic she sees as their birt
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · bottom guide · high confidence.
+
+Her ultimate and feather control provide personal defensive agency. The guide still describes strong late-fight output as dependent on teammates helping keep her safe.
+
+Cooperation needs: Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/xayah/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep attacking and repositioning through a sustained team fight. | — |
+| Area control | secondary | Use feather placement and recall pressure to threaten clustered enemies. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/xayah/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

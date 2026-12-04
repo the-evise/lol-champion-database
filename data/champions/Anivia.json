@@ -308,6 +308,105 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "area_control",
+      "tags": [
+        "area_control",
+        "siege_pressure",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "area_control",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use her wall and storm to deny routes and prevent enemy sieges.",
+          "source_id": "mobalytics:combat:Anivia",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/anivia/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "faa2ced136cb48c82b4e08c02181edf67bc58055b87084a45408b3577635e010",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "siege_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use repeated wave clear to pressure a tower or prevent an enemy siege.",
+          "source_id": "mobalytics:combat:Anivia",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/anivia/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "15bf968ff193dec5eb86a3e2a20b54460f7046e58db33e6e074dbbefd2b9e04b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Keep the wall available to interrupt an enemy approach.",
+          "source_id": "mobalytics:combat:Anivia",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/anivia/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "a5342f7c64b7d70aea43506f43f3871c80eff72d473fc18778c13675031d44ee",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Her wall and wave control offer independent defensive tools. Sustained grouped damage is safer when teammates stop opponents from reaching her during vulnerable windows.",
+      "condition": null,
+      "context_notes": [
+        "A passive or wall cooldown reduces her margin for independent play."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Anivia",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "faa2ced136cb48c82b4e08c02181edf67bc58055b87084a45408b3577635e010",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/anivia/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Anivia",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "087cf0b3927ae702e2422e81d03bbaed2abac1712a6166c9096c7864a2f19ad7",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/anivia/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

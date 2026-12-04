@@ -301,6 +301,94 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "initiation"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Concentrate a spell combo onto a vulnerable enemy carry.",
+          "source_id": "mobalytics:combat:Qiyana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/qiyana/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ce62e8b3d9f9186075f445a57e56ea3cddb5a81d1335ef8ad80ca16e516d8da0",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use terrain and a multi-target ultimate to turn a grouped fight.",
+          "source_id": "mobalytics:combat:Qiyana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/qiyana/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e61c607eb85fffdf7dd10d0eb8f386132011c8fbd454aeea96870d38558ed0c3",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Her own burst, control and mobility can create an isolated kill opportunity. A grouped ultimate is stronger when the team uses the opening, without being her only route to impact.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Qiyana",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ce62e8b3d9f9186075f445a57e56ea3cddb5a81d1335ef8ad80ca16e516d8da0",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/qiyana/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Qiyana",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "14a9c8c944562ce3195cefc5a188ccf51dea97f061bc995e1927bb44d49570d9",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/qiyana/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Qiyana",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e61c607eb85fffdf7dd10d0eb8f386132011c8fbd454aeea96870d38558ed0c3",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/qiyana/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

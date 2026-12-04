@@ -1,0 +1,4677 @@
+{
+  "schema_version": "1.0.0",
+  "reviewed_at": "2026-12-04",
+  "champions": {
+    "Aatrox": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Sustain and side-lane pressure provide an independent route to impact. Reaching protected carries becomes easier when allies create an opening.",
+      "condition": null,
+      "context_notes": [
+        "Grouped fights against ranged targets need more coordinated access."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Aatrox",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "aa636ad20452815d2651c7e158b5d79031b10df4f84fe6de373ab7de5908023d"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Aatrox",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "fe449f72005c75c5f24c73a7a900a0c1997cc29f613707d4fc0a423f92ac9a09"
+        }
+      ]
+    },
+    "Ahri": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Charm creates her own pick opportunities, and the ultimate helps her disengage after an attempt. She does not need constant allied initiation to act.",
+      "condition": null,
+      "context_notes": [
+        "Ultimate availability changes how safely she can play."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ahri",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "24f0fa7a7f1fa43cf83dffd7bd244fa2b6f9502a50f8359f42297aec438d3ef0"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ahri",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "644c0f0a848acbd95005e440ecaf9192897f0aee0e3adf0f34c81673c11ced28"
+        }
+      ]
+    },
+    "Akali": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "She can hunt isolated targets and use her own mobility to escape. Grouped fights require careful entry timing rather than guaranteed allied setup.",
+      "condition": null,
+      "context_notes": [
+        "Heavy crowd control makes independent entry less reliable."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Akali",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "c30620616b6ae047fcffba9e71c6bcaecee9fcaf60191680d0da6c5046f1708c"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Akali",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "21ea840d9418e4932d28dcf00762a2eaba7c18e0b831dacf30ff235a793773e6"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Akali",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "0381e43ae6150489a2d8f9d3616c6aabfa1589b95bded4165a0f78e4476437f9"
+        }
+      ]
+    },
+    "Akshan": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Camouflage, mobility and brief attack exchanges let him choose his own roaming opportunities. Allied crowd control can improve the follow-up without defining the whole plan.",
+      "condition": null,
+      "context_notes": [
+        "Grouped enemy teams reduce the opportunities available to him."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Akshan",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "6406f9c724e61dbcfa7099cac2928f22065c5ed8e5fb22b569949bd3d1aa11e9"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Akshan",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "0adcdc9edf44223dba66d12a7eed5472fa212117e0a4d76b37835017148d5257"
+        }
+      ]
+    },
+    "Alistar": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "His committed crowd-control combo needs nearby allies to supply damage and follow through. The guide explicitly warns against entering before teammates are ready.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Alistar",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "a2465c12bc2d0bcf12fd20ed6da9e9ae932dcda71e01ed5cd8fe3c4f2f3e9c3c"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Alistar",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "ec7b3f00a04371b8e471414feaecbc7169006d0e38b6ce4e7134f791b6640349"
+        }
+      ]
+    },
+    "Ambessa": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "She has independent kill pressure and side-lane options. An ultimate commitment into a grouped team still needs allies ready to join before she is focused down.",
+      "condition": null,
+      "context_notes": [
+        "The guide contains generic or inconsistent passages; the rating uses only the broad commitment requirement."
+      ],
+      "source_quality_notes": [
+        "Some guide wording appears generic or inconsistent with ability mechanics; only broad positioning and coordination advice is summarized."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ambessa",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "f635cc93a2238ca7095300f4c447466c08ebf8e21d71e35124a04fe989346798"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ambessa",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "8b58cb60a8781c11958e6f2c15b09e999f5b868e8725360bf4e4582bcf5c3e94"
+        }
+      ]
+    },
+    "Amumu": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "The tank engagement plan creates a large crowd-control window that teammates must convert into damage. Damage-focused builds can require less allied damage to finish a target.",
+      "condition": "Tank-oriented engagement plan.",
+      "context_notes": [
+        "An AP-oriented build changes the balance between setup and personal damage."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Amumu",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "696a9ca78836aba6e608e9dfb6bfba61c47e611b26bf16f7bc2018964e61500d"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Amumu",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "067eeab4a831eff7e2f23f2ff2f16bb235a9f87c5909515b4522a0298fb0edce"
+        }
+      ]
+    },
+    "Anivia": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Her wall and wave control offer independent defensive tools. Sustained grouped damage is safer when teammates stop opponents from reaching her during vulnerable windows.",
+      "condition": null,
+      "context_notes": [
+        "A passive or wall cooldown reduces her margin for independent play."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Anivia",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "faa2ced136cb48c82b4e08c02181edf67bc58055b87084a45408b3577635e010"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Anivia",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "087cf0b3927ae702e2422e81d03bbaed2abac1712a6166c9096c7864a2f19ad7"
+        }
+      ]
+    },
+    "Annie": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "She can create a stun-and-burst pick herself. Limited escape options make a failed commitment or a grouped initiation more dependent on nearby teammates.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Annie",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7c45febc86b42a1e985d153a6d70e79c2d767127188d6794899abd9176a2ec0e"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Annie",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "33298908b88e98cb7ddfc0e391711f58e3844388c4f27e986a62ef73d885fb6c"
+        }
+      ]
+    },
+    "Aphelios": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "His extended damage windows are difficult to maintain when enemies can reach him freely. Allied initiation and protection help him use the available weapons without being removed first.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Aphelios",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "a646c48f5b5632006ac2dc234003bd53da5970f7e5f634d1279ae8910de99114"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Aphelios",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "dd22ab737768d95b52027b85ed68714cd17802a08077f7577c891f12c2ef73af"
+        }
+      ]
+    },
+    "Ashe": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "Her arrow creates opportunities, while sustained damage needs a safe firing position. The guide explicitly describes relying on the frontline because she has no dash.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ashe",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "a9462fac11ed9d29c4028567f81b7a5e27eb08ab7b23fd6c7ba7c4ce393a4fb9"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ashe",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6ea8c26e0bab356e3c3379c651898ac396c2b59fb6ff08fc6d720e5d383a8af9"
+        }
+      ]
+    },
+    "AurelionSol": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "low",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "He supplies sustained damage and area utility from a grouped position. Allies occupying the front of the fight help him remain alive long enough to keep casting.",
+      "condition": null,
+      "context_notes": [
+        "Provisional: the guide mixes current stacking references with older ability advice."
+      ],
+      "source_quality_notes": [
+        "The guide mixes current stacking references with potentially older ability advice; the summary omits ability-specific claims.",
+        "Older E charge advice was excluded; area control is supported by Riot ability text."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:AurelionSol",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "81b35b2fcf2e4be5db180514f28ad0cc0ce10b7ccb4f654692ef52991cdc04a5"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:AurelionSol",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "61ae30f01aade480c4e21ee48f67fb30b5befdbe45088171110fb88956ff6958"
+        }
+      ]
+    },
+    "Aurora": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "Escape tools give her some independent trading and roaming freedom. Her deeper teamfight commitments specifically need allies to enter with her so she is not focused alone.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Aurora",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5429a0f1d14a5f70063fe392170f42d08731f9bb210ed635846f17dbb60ff2f7"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Aurora",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "9f09a8f4262142f50997f961bf50aaf87cf9cd9b12727793d7f3d90488b6345d"
+        }
+      ]
+    },
+    "Azir": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "Soldiers and the ultimate provide personal control and disengage. Extended teamfight damage still benefits from allies holding space while he maintains a useful position.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Azir",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "9bec961ff05d2c3fb9cd0d1fcc0e16f996b5f97af50d9b34c5ef34399957b584"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Azir",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "1dac7b7535c55874fc4241a3a649c79b32743982b38ec695c700ed5fb4ad482c"
+        }
+      ]
+    },
+    "Bard": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "His catches, recovery tools and ultimate primarily create opportunities for teammates. Correct timing and allied follow-up determine whether those openings become a winning fight.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Bard",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "b85975d604ac07ee596a4913c7eb00fd5056e3648aa891cab5c0fff31f197fc9"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Bard",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "d2011cb77d62aab180730ec5504e65ae1cb630a83126e60e1d3921fcd8355bb7"
+        }
+      ]
+    },
+    "Belveth": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "setup",
+        "protection"
+      ],
+      "rationale": "Her mobility and attack damage support independent combat and objective taking. The guide explicitly recommends following a teammate's initiation rather than opening the fight herself.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Belveth",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "906f2f764b74249b657b09e6aca480c453081221fdc914b07b3d3d55615c5f90"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Belveth",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "906f2f764b74249b657b09e6aca480c453081221fdc914b07b3d3d55615c5f90"
+        }
+      ]
+    },
+    "Blitzcrank": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "A hook creates a strong opportunity that nearby allies need to convert. His main team job is delivering a target into concentrated allied damage.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Blitzcrank",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5860ad815afc4f11353cc0e9847dd55518ef5ec31d0b5dada8a9f6830827ff0e"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Blitzcrank",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "97d508861fb1cfd98bc7c1b9e01768c32241b1c628013f8f07d4347e4105b550"
+        }
+      ]
+    },
+    "Brand": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "He supplies his own ranged pressure and area damage. Immobility makes that output less dependable when divers can reach him without allied protection.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Brand",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "fce516b587b9d3d8ab6bc2193bc6da42c585d4ca8e06abc6cb4789e34f9f9629"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Brand",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "66b93488a4767ac2b67bf64519abc17d803a992eb4d2c5ec964d600cb9ff1258"
+        }
+      ]
+    },
+    "Braum": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "Most of his impact comes from protecting carries and extending their fight windows. The guide explicitly notes greater team reliance and limited independent engagement.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Braum",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "9aa6f70b6f7da67fe2369a9c15a308bb5822dfc8237b81d0c14769b68fb2a04f"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Braum",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "90d21cd8b6e2f61f69f2e89cb1e728b23f41d3d32a70f380592098494bc47c67"
+        }
+      ]
+    },
+    "Briar": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "Combat sustain supports her own skirmishes. Grouped commitments are much less reliable without teammates joining before she is focused down.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide includes questionable escape advice; the summary excludes that claim."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Briar",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a5774a1da43eed0a5f14aadf7818c6c746692b23c9246e289752eb0844bc54fc"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Briar",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "8b68be1225dbb0239480eea8e11ae8632adb36b92272c8cc92a4eb2b724a18fa"
+        }
+      ]
+    },
+    "Caitlyn": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Range and a personal escape tool let her pressure a lane herself. Grouped fights still require protection and disciplined kiting, especially after that escape has been spent.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Caitlyn",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "70351eb93d412bea9ce66325f01ef43f3db43eb31be473c582bf18119e95d89e"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Caitlyn",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "220935933d0873015f938073ea441b9cbebbbc1c842a18359f49786806872075"
+        }
+      ]
+    },
+    "Camille": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Dueling strength and mobility let her threaten a side lane or create a catch independently. She still needs a sensible team position before committing into several enemies.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Camille",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "f6a9f77d7ac70404d8ca18ce00c3031e403e122b005d23ed56bceb8283eec132"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Camille",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "73e1482492a3fdb75cdf5ecfaba97bc9d2c6b5fabae5b517f218830b18ff170a"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Camille",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "7655882f96ae30e33922ca397ccc0de48bb4ed10493941c8ec6e2b992cbb393f"
+        }
+      ]
+    },
+    "Cassiopeia": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Her own poison-driven damage and defensive ultimate provide fighting agency. Limited mobility makes allied protection more valuable against coordinated dives and fast opponents.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Cassiopeia",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "96e725dede4d1e2b1c1105acfdf69411c711c42cd4ddc1d777baa0d5d2161a71"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Cassiopeia",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "d41b0985deef7de2a29ccb13928e4b09a0f4cd0c66a24e03591a06c84958c8d6"
+        }
+      ]
+    },
+    "Chogath": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "setup",
+        "follow_up"
+      ],
+      "rationale": "He can create catches and finish a target with Feast. Mobile opponents can kite him, increasing the value of allied control and follow-up in grouped fights.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Chogath",
+          "source_locator": "Power Spikes > Early game > paragraph 3",
+          "source_evidence_sha256": "6eedba910bdbd1c873e9b361a8f1096b5a1ffbe95ef0f59009a6b5ff2620424f"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Chogath",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "58e2008a5bb9c0b3dbcd960b6036f3f979c92624256465b545a683624d879a75"
+        }
+      ]
+    },
+    "Corki": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Ranged harassment gives him a way to contribute without waiting for allied initiation. His escape cooldown and low durability make protection important when opponents commit.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Corki",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "2cbf010534291aaa67980c16843a0ea1e2a72f8078b4138963daa93d60a72246"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Corki",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "4e58e5f6b62317d572493be8e715fcf4b60f990b47888c3a8bf6e7c718aff864"
+        }
+      ]
+    },
+    "Darius": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Strong dueling and side-lane pressure provide an independent plan. Against grouped ranged opponents, allied control becomes more useful for keeping targets within reach.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Darius",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "925673697ab865c94350ee0d94e813eed4bd7e89f710bca74d82623e24082efe"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Darius",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "cabd9abdbf5dca08c09ad8728fc47d5aa6d9d958a6e5a614ece0241ada0ef8b4"
+        }
+      ]
+    },
+    "Diana": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "She can create her own burst opening after landing Q. A commitment into several opponents becomes safer when allied pressure accompanies the entry.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Diana",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3054084c7c3790bb4a90a83d31073acf29fff98c3712ec8deda2b1c976417165"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Diana",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e2affe4bb0db442193b941262e270a33b1bec11dfbdaa6070d9f1a6d5ad65b0b"
+        }
+      ]
+    },
+    "DrMundo": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Regeneration and durable frontline pressure let him keep acting without constant allied setup. Ranged opponents and healing reduction can narrow that independence.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:DrMundo",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d8f9ba0554ed7f8c800ff0f5f39d3feb592a3ca4c7270bef62981b1fd4fd4eaa"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:DrMundo",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "758b818895457e93482b983f730e3d86bfccc6755974a2d7e2eb811390eae683"
+        }
+      ]
+    },
+    "Draven": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "setup",
+        "protection"
+      ],
+      "rationale": "He has substantial independent dueling damage. In grouped fights, the guide asks him to let teammates engage while he maintains attacks and axe positioning.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Draven",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ca8ff3dfefe05079ebaca41d6b8f0c9af5ff57d6c95ce0482800085d49dbc803"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Draven",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "9c9eb34e86b868706dff75a9415bbdda9556c6093743937fb6f52b1c2d2b1de4"
+        }
+      ]
+    },
+    "Ekko": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "A self-created stun, burst damage and the ultimate's retreat option give him independent pick and escape tools. Coordinated crowd control can still prevent that retreat.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide mislabels an ability in one early-game instruction; the summary omits that instruction."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "335928546a78ed6acfef7e3ceee4866f55c4fe960b204a84362c85edc70794a7"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "8c13306de4f20634d7e2b6150145b837cb5327f1c15fb89f392aaab1e16222d7"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "862a1e23dde72aa29143e1d192a4f9c1c6857736fa7618c45283779cc7498b0e"
+        }
+      ]
+    },
+    "Elise": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Her own ranged catch, burst follow-up and evasive spider tool let her create early opportunities. Allied damage helps conversions, but her setup is not supplied solely by teammates.",
+      "condition": null,
+      "context_notes": [
+        "Careless use of the escape tool can remove that independence."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Elise",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7a15c5c98a3f67002ab3cdf081283f87c789cada47b372081ab05941520cf1fb"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Elise",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "20de16612886b220b3ff6a0a9e07f22928a66a0aab5ace13ffacb079fb7c3832"
+        }
+      ]
+    },
+    "Evelynn": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "An unseen approach, concentrated damage and an ultimate exit let her hunt isolated carries independently. Grouped targets and vision denial reduce those opportunities.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Evelynn",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "1c5da1d29919a597d3ebd34781023aaafb0162db4a6e8cff6f328e2668e7a8e7"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Evelynn",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "fc397f94731d211900c97dcec807d96826d1a758f029184a392e5165ca509bfe"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Evelynn",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "7c6defe135dce3f6ef38dc597422c87f1e124b3505acb071af2a88c594c47643"
+        }
+      ]
+    },
+    "Ezreal": {
+      "role": "bottom",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Long-range harassment and a personal blink allow comparatively independent positioning and damage. He still becomes vulnerable when the escape is unavailable.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ezreal",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7a24789ac528d809b6659d858850af12018167b55486b633578b731c87bcc6db"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ezreal",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "b4833931c6d48c46680c60bb75743c146a9af80c6383ee8e2000ddcb028dd72f"
+        }
+      ]
+    },
+    "Fiddlesticks": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "coordination",
+        "follow_up"
+      ],
+      "rationale": "He can create an ambush and supply substantial damage himself. Good team pressure and vision control make the channel and unseen entry much more reliable.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Fiddlesticks",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "0edb64a0a2179135378ffbd7a88b47eea272636e41bd4965431fa93c480c9a65"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Fiddlesticks",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "949f1c019df6a015a7a432c1ca66da40f310be5f503edc3ad2dbf873e934833e"
+        }
+      ]
+    },
+    "Fiora": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Dueling tools and a side-lane plan allow her to create pressure independently. Enemy control and healing reduction can still force her to abandon a fight.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Fiora",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "72e03276e60e217d6586ee0f18269657202d8a41de4bc5c68fe126916bf7c09e"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Fiora",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "282e5980b073cd5199ce3248ec1532e2ab2a5c5d2ec8bde34c135a47b88b5ff5"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Fiora",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "e9830c94a832cbba28d34a405ed5628b31a87b248c2457d0e569b495b2e4c31f"
+        }
+      ]
+    },
+    "Fizz": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "His own assassination damage and evasive mobility let him create and leave pick attempts. That autonomy drops when the defensive ability is on cooldown.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Fizz",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "150e0a60415bd4cef2cfc836471495a3641daa17b018f46f89e6bf71ca6f5e72"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Fizz",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "4506e96e4ddce5074b16afdfc1a2169fef36e997fd9da0a5ee9150c098ba5dde"
+        }
+      ]
+    },
+    "Galio": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "He can clear waves and create his own crowd-control opening. Roaming reinforcement and larger engagements gain value when allies are positioned to act on that control.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Galio",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "d3d736226aca424073b8f763511fa2af4122e34267faaea2f3ae17184be3b249"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Galio",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0e1f2154f3d40bf6d397f71941833e98fe96f2bf371d3d4c72f139db8c4bc3da"
+        }
+      ]
+    },
+    "Gangplank": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Self-managed damage, recovery and side pressure allow him to advance a plan without constant allied initiation. Teammates can still help keep opponents within his damage areas.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Gangplank",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5df95e2b54df93522c011469ae8dbcbaf2c6ac92fac00c9fae656a4c08558e20"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Gangplank",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "282e5980b073cd5199ce3248ec1532e2ab2a5c5d2ec8bde34c135a47b88b5ff5"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Gangplank",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "63a30e3ae1c58fcdaec196b42263d65b9cf471f110b367ba04c8c4d269a9a57b"
+        }
+      ]
+    },
+    "Garen": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Regeneration, a full damage rotation and side-lane pressure give him an independent route to impact. Allied setup becomes more helpful against opponents who can repeatedly kite him.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide contains an isolated-target E claim; tags use rotation and recovery advice without that claim."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Garen",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5795b6a1d126962e98656b012b5d268db6536bf4affc272126bb20e9a5115e08"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Garen",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "8f1c295f2413274a50f63cbcca2484419d1b399a6d0a9d01b03c0ad0bdeb0b33"
+        }
+      ]
+    },
+    "Gnar": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "Ranged pressure and an escape option support independent lane play. Turning the large-form ultimate into a teamfight win requires teammates to act during the transformation window.",
+      "condition": null,
+      "context_notes": [
+        "Mini-form pressure and Mega-form initiation have different cooperation needs."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Gnar",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "b02faf49c98a58e73e6657f7722d2160f7731988d054b347da39590d1f7fbf0b"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Gnar",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "a379cb816e7233d9bbd5e04f31a25bfe529431c89df3ad6f34d93582156edc89"
+        }
+      ]
+    },
+    "Gragas": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "He has personal sustain, damage and displacement tools. The amount of allied damage he needs changes with whether his build emphasises durability or spell damage.",
+      "condition": null,
+      "context_notes": [
+        "Tank-oriented play depends more on allied damage than a damage-oriented catch."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Gragas",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "0b3aeffcbc549c69281dc5c85c6510d63b4879d3577adcd045ee3ec3e11baf18"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Gragas",
+          "source_locator": "Power Spikes > Early game > paragraph 3",
+          "source_evidence_sha256": "57e59144a6ca63bc915d9ff14870641ada886fb1bcd1b72b9ea5d8d41edeb87c"
+        }
+      ]
+    },
+    "Graves": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Damage, repositioning and terrain-based skirmishing give him independent fighting options. He remains vulnerable if he spends the escape or is locked down.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Graves",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e20799be9481d32f348c0d611fd69e23d80b6782c1145d6d2a72e2ab228a7a43"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Graves",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "dd6f85297bdd5adf2c4e4910860e0ea1123b38d944820a1bf481f4687008723e"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Graves",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "861ddd5338487af21dd3a9ff2ffb7c18e710406ac2f5c4a093b16269b24fa9f3"
+        }
+      ]
+    },
+    "Gwen": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Her damage, healing and defensive mist support independent dueling and side pressure. Ranged opponents can still limit the openings she creates on her own.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide describes a stacked passive combat window imprecisely; the summary omits the disputed mechanic."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Gwen",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "2e6d085e32a826a37654667a015768bffd364d3c563fb4b37e8428a5e2225c72"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Gwen",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "685cadbcf9bdb0790c54a1ab3a6207db679a4c39291c603b5aa93cca990dd816"
+        }
+      ]
+    },
+    "Hecarim": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "He can chase and supply continuing damage himself. A deep ultimate entry becomes more effective when allied pressure arrives before enemies can isolate and kite him.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Hecarim",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "36a8cd465877ba7bd1de521c80a62b77c22368c30223193e9b791571faa103fc"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Hecarim",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "7e6101dbb433fa2482b50e149721ed21830475b5ceae26d84eafcb120cb55373"
+        }
+      ]
+    },
+    "Heimerdinger": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Prepared turret coverage and his own control can turn a gank into a personal kill opportunity. Removing that setup sharply reduces how safely he can act alone.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Heimerdinger",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "19eee78d6aa2454ea63d18a2b15d1cb8054a3687697557af2eab797a6aa3edec"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Heimerdinger",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "2541f4ffcf770a8e8338bf7910a6589a0fe6b2d6137d77be69163e0623a6634a"
+        }
+      ]
+    },
+    "Hwei": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "His control spells and ranged damage can create their own openings. Fragile positioning and fighting around objectives make allied space and protection valuable.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Hwei",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "c7d1b145b73f2d0bd348b5ac88309c6d86e4b2d67c50f8f0b6bbd5926db27838"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Hwei",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "b47fe3ef2fbb0c7e58cbfce9caa012fd809fad2fa3e091205c5b3a2f36a56dc2"
+        }
+      ]
+    },
+    "Illaoi": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Tentacle sustain and a strong side-lane threat let her absorb attention without constant help. Ranged opponents and disruption can force a different approach.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Illaoi",
+          "source_locator": "Power Spikes > Mid game > paragraph 1",
+          "source_evidence_sha256": "a6a1c8b7398d06fcf2acb35060f9c604fa9a3cefde25c9e58b5cd26228a1b669"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Illaoi",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "c4b9823eca67bf633fa39071d66ef15fd6a737b86d3ed6cea88dcca31e4e656c"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Illaoi",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "f13199e49ca55a2c26c96489ac7bfeea9caa1ff1d246011689841f8be1af0cf8"
+        }
+      ]
+    },
+    "Irelia": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "She can duel a side-lane defender independently. Diving too far into a grouped team is explicitly dangerous when her teammates cannot follow the commitment.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide mentions an outdated anti-shield mechanic; that claim was excluded."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Irelia",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "f44382e0a4361940762b5772e30fc514dfa027683429eb3e638d11480cc61651"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Irelia",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "35730f39414ee315c19099f93b6cb26bb7b447aa653513660a87e999ef2c75a4"
+        }
+      ]
+    },
+    "Ivern": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "His shields and utility are designed to enable another damage dealer. The guide explicitly describes unusually strong reliance on teammates and low independent carry potential.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide mislabels the shield ability; the summary avoids repeating the ability-slot claim."
+      ],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ivern",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "c1ad490baddf8654db850a8c2b7f2a873e4591b02c79c7ebc7ab8cb48d8c5dc2"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ivern",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "4f2bd8df849a8675fda628ad989c4b3303038d3b0c7b640176b8f8f8b0b80139"
+        }
+      ]
+    },
+    "Janna": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "protection"
+      ],
+      "rationale": "Her strongest contribution is preserving allied carries rather than replacing their damage. The guide directly identifies a high reliance on the team's ability to convert that protection.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Janna",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "44fe8a148da01c4d7e031313013256cdc1445b97edf6bafa89d32f783ae7cf3f"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Janna",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "6bc2ea61bf52e34fbc35e3896e4cf7e848479f5682ecb1b6ce3c7d1e139e37be"
+        }
+      ]
+    },
+    "JarvanIV": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "His engagement plan commits him to a fight that allies must be ready to join. The guide explicitly warns that entering without their response can get him killed.",
+      "condition": "Engage-oriented jungle game plan.",
+      "context_notes": [
+        "Damage-focused builds alter his own output and durability."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:JarvanIV",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "ed9764c5bea9b7efe0b413229cc6c8708989448f0d4912e58a0054d44e526b34"
+        }
+      ]
+    },
+    "Jax": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Dueling strength, side pressure and an escape route support an independent game plan. Allied coordination matters more when he chooses to leave that plan for a grouped fight.",
+      "condition": null,
+      "context_notes": [
+        "Crowd control and coordinated collapses can still shut down a side-lane attempt."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Jax",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a96bb5e1653583955edd03d903d84e261f832b07795c30e20ecdf27e136ec7c4"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Jax",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "f9fed8bfa3f0673ac8dc9b8692241dff96222eed31d1c2c6b1eba25a1e3ed486"
+        }
+      ]
+    },
+    "Jayce": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Ranged harassment, dueling pressure and disengage tools let him create value before allies commit. Falling behind limits his damage without itself proving teammate dependence.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Jayce",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7ce49691e6ecec32ec5f5eb93990447987354813d91169834d056a5a300c52e1"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Jayce",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "cff87331e424844d2fe5d93f69a3406ab2a9019bbf42a1f25752ac6f3424f5a6"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Jayce",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "9892a839a51c61d041c7c650b800be1108d05ff89351c7aec8a02188196efa2c"
+        }
+      ]
+    },
+    "Jhin": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "His limited mobility and stationary ultimate make safe damage windows dependent on allied space. Teammates also help keep durable threats away from him.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Jhin",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "854987d910bb2f28e4f6fc46045fd17f4ee719c5ca1cb1897fc355aea3c53c3a"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Jhin",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "5551aa9d13e9266689e371b60dc09f4ac51e277516058fd5829a569f715552c8"
+        }
+      ]
+    },
+    "Jinx": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "Repeated damage and takedown bonuses need time to operate. Without a reliable escape, she relies heavily on teammates to stop threats reaching her before those windows develop.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Jinx",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "ed343545ca9b4d81f6373c6888c1a633d5965e367d861b06fb50524f0f53ca51"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Jinx",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "7d4349b0b5a80f824b7944e2800b6e2970d482019497cf5d8804e5a69e5f1a2b"
+        }
+      ]
+    },
+    "KSante": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "His own trading and control provide some agency. Frontline duties and catches become more valuable when teammates can supply damage to the targets he exposes.",
+      "condition": null,
+      "context_notes": [
+        "Some guide ability labels are missing, so this is a broad interpretation."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:KSante",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "f3d52f63632c45285fc89c76f3d629708105c2cbf34a7ffd1bdab4fae1ebb43d"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:KSante",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "03d78432224d0517c9578878717a1f2e2c752de281ee5a1b4b90b9d4bfd0248d"
+        }
+      ]
+    },
+    "Kaisa": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "Her mobility can let her operate independently while the support roams. That freedom narrows when she falls behind or commits into enemies without safe protection.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kaisa",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4e0787d3e453c161bacafa66ec463af26f8f71c1b6f7750b8f72ca77ca671276"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kaisa",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "83f5fed5a98ed1f745b1b805a6ab0a34758bb50686ffa173f94bf3ee20b30a0f"
+        }
+      ]
+    },
+    "Kalista": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "coordination",
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "She supplies her own kiting damage, while the bonded-ally ultimate and vulnerable close exchanges reward active cooperation. A coordinated partner and protection make her main plan more reliable.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kalista",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "d25e3f188915ebcc2f2a1fa825ef8c58b927b57c988fb9ba4502e46b996b8104"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kalista",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "8344df0b88d666daf88d46f05e1d3182cb73035c95cafef9d39bd59958e24a49"
+        }
+      ]
+    },
+    "Karma": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "Her support game plan increasingly centres on shielding and speeding teammates. The guide prioritises using the empowered defensive tool on allies during team fights.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Karma",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "b45b7d0c79c29dd7deea3ff6e1fce138381e2051fcfbb5be6354e3d7a6b3ca7c"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Karma",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "8e7d91c669dc91c51b70bd66112e57ebff66f90e80a53076b6e58b58219879c1"
+        }
+      ]
+    },
+    "Karthus": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "He can farm, damage objectives and contribute with his own spells. Early invasion pressure is an explicit situation where the guide says he may need team help.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Karthus",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "f59c95413ec2abe1050143a2a40463c47afd34a3d360dad462cc74d9ce267fa2"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Karthus",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "2d2118a4b6eb3c0dc972b02122268b34caa486a643a51bfcd2ca386d6cba0c3d"
+        }
+      ]
+    },
+    "Kassadin": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "After unlocking mobility, he can create burst picks and leave danger himself. Early vulnerability changes the timing of that independence rather than making allied setup permanently necessary.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kassadin",
+          "source_locator": "Power Spikes > Late game > paragraph 3",
+          "source_evidence_sha256": "d564696a2af5663ad339cd49f289537cdec64765797536d63e8c0fab420bb594"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kassadin",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "4eebc4fcfa99a4aefcd528b0a049b2994cd2c7b78923c7b595542a9799ff4fbb"
+        }
+      ]
+    },
+    "Katarina": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "setup",
+        "protection"
+      ],
+      "rationale": "Mobility resets and solo catches provide independent opportunities. Grouped fights require an entry window in which enemy control will not immediately interrupt her ultimate.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Katarina",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "c1d0ac1c90339bc51a39517f59672b3e95de0315c8e1109ec63ee8f4f77fc850"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Katarina",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "86dff04ebae0a67e4c9f31eb857b3a25afa0015cb2c9cfefb2ca5e01e40170b5"
+        }
+      ]
+    },
+    "Kayle": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "She can farm a side lane and use her ultimate defensively on herself. Maintaining repeated damage in a grouped fight becomes easier when allies create space around her.",
+      "condition": null,
+      "context_notes": [
+        "The amount of help needed changes substantially before and after her level and item upgrades."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kayle",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7942e32ca8b40a29350c4d4e663040994832b158f56eaf4bdd7cb592aa1bf2ea"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kayle",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "dd3c401b14d63b9765b3338d95cf16f461e6b832427991053eaf71e7db57f1a8"
+        }
+      ]
+    },
+    "Kayn": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "Assassin form can create independent burst picks, while Darkin contributes as a frontline and peeler. One overall rating therefore represents a mixed cooperation profile.",
+      "condition": null,
+      "context_notes": [
+        "Form choice matters; do not treat this as an identical rating for every Kayn build."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kayn",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "b1481d9d375b77413db807ca9794654c606be8155cbd09547eb97ec8bd41bd80"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kayn",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "765928b4841b6d4bfeb571f295645959bf76c042b5a7d4e285677e62fd78beb0"
+        }
+      ]
+    },
+    "Kennen": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "Ranged pressure and mobility give him lane agency. A flank ultimate needs allies to act during the control window to convert it into a larger fight win.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kennen",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d001c88abb1603551307d91bdfe4adefd89f2e116f3e97fd4779108bc919660b"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kennen",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "6c7dc0519755d46d66eaa38d8445ee0d63301e0dd78adaa2fd539e9e8db435e2"
+        }
+      ]
+    },
+    "Khazix": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Isolation damage and evasive tools let him hunt targets on his own terms. Vision and grouping can remove those opportunities without making allied initiation his only route to impact.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Khazix",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "4b57ec930d4bb9665a65cb43f9671efa3c981562f6f4572991960a8f27e1faff"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Khazix",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "95e6b6bf9483d6034479247467fe6d9a849e8fca98e5899d72da1a5ef243b883"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Khazix",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "6ed0d6bec95f5b40537f9aeb84ca0a14fbb923ac91dae4d20416bc0e57bab9a7"
+        }
+      ]
+    },
+    "Kindred": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "coordination",
+        "protection"
+      ],
+      "rationale": "Kiting and a personal survival ultimate provide autonomy. The same shared survival zone can lose an allied fight if its timing and positioning are poorly coordinated.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kindred",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5e49431f6c7034fe31768c1433a1f1379412f13308178350200afee95e20a753"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kindred",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "996817e7bc2c00cf45a8efc6632c8c232579e0a7eff49bf17141b78fe39d42ed"
+        }
+      ]
+    },
+    "Kled": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "He can duel and pressure a side lane independently. His teamfight charge specifically needs allies to remain connected so the initial commitment is not isolated.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kled",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "2fe14c74617cc2181bb7a54f2ed529dab07a2bba79961ca51a51aeb2669dd4c1"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kled",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "d4de0b5afcbe6480c28d4d42593361a5446e3da98f0d2bf050cccee77d5baf53"
+        }
+      ]
+    },
+    "KogMaw": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "His sustained-attack plan needs allies to keep divers away long enough for damage to accumulate. The guide explicitly says that an engagement can leave him needing teammate help.",
+      "condition": "AD-oriented sustained-damage plan.",
+      "context_notes": [
+        "A long-range AP-oriented plan changes how that dependence is expressed."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:KogMaw",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "3447e00420666545d617235c443bd110387a93c7506f5adb5446e68148cd8cfe"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:KogMaw",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ed1280ec25038140e60faa68c66aad025026c2adb66930c934143cacb19bcabb"
+        }
+      ]
+    },
+    "Leblanc": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "A personal gap closer, return option and burst trades let her create picks independently. She still needs a viable damage lead and cannot ignore coordinated control.",
+      "condition": null,
+      "context_notes": [
+        "Mechanical difficulty is assessed separately from this rating."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Leblanc",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "31b1f4ad1c00071ab641b97e5d8a7ee6f2115ccba23a61fb6c3fd8608ea99add"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Leblanc",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "ce73ec2c30bffce03352b01b3ed4fd27b331aa8411c74ffe4afdf925d7931de9"
+        }
+      ]
+    },
+    "LeeSin": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "His kit supports independent duels and escapes. In grouped fights, the guide gives him a team-facing job: delivering a priority opponent into allied damage.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:LeeSin",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "d55a330de96cb4ef3c29562fc47f3e2dcfed67f4af3f1f95f4df9b87745362f8"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:LeeSin",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "cecf0835141ac5c38bb1b971f83b7cdb167cfbb6970a5bc6388f019be5857304"
+        }
+      ]
+    },
+    "Leona": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "Her all-in commits her position before the target is finished. The guide explicitly requires nearby allies ready to follow that engagement.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Leona",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "eb930a29082b569b9768553003270f1c0768f0d6ede7df0e78ceacd1e201f830"
+        }
+      ]
+    },
+    "Lillia": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "coordination",
+        "follow_up"
+      ],
+      "rationale": "Speed and ongoing damage let her operate independently around a fight. The sleep sequence needs coordinated timing because allied damage can disturb the intended window.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Lillia",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "f8944f40f7ae3d6d0f083454a4d911897d38d0a10be441645b6f9e437ef595eb"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Lillia",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "4790400c8c7f84a24da2f82baf25c35328dc0801139dab0ac708bc7a33ee386a"
+        }
+      ]
+    },
+    "Lissandra": {
+      "role": "mid",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "Her utility-focused ultimate and committed entry need teammates ready to use the lockdown. The guide explicitly warns about entering when the team is not on the same page.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Lissandra",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "ef8ee48f3d8344cf9fb5813c13dc5719e26cb1856267060237f915e36094693b"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Lissandra",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "1fa30f169759d0dbe0a70ef045a8d4c2a4fc2caa61fd6b4b517576e8f72f5ba4"
+        }
+      ]
+    },
+    "Locke": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "low",
+      "needs": [],
+      "rationale": "The available guide emphasises solo duels and catching exposed targets. That supports an independent baseline, while broader teamfight dependence remains less clearly documented.",
+      "condition": null,
+      "context_notes": [
+        "Provisional: the guide provides limited explicit detail about cooperation demands."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Locke",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "4016deb40fb5528d73ef51b71036a158192e2384bfee52a32a64fa62f9ea3169"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Locke",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5faaca02aaf0e441fff2cdc746f7ecf55216dd20e6367961413b203cfa614a85"
+        }
+      ]
+    },
+    "Lucian": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "His own burst and dash create fighting agency. Sustained grouped damage still needs safe positioning, especially when the dash is unavailable.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Lucian",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "a426c13d344388d77de5abb06518a0860f31c8dd0db44e4cdca38ef5e01a006b"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Lucian",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "e8c871f5ce73d751bd4cbbea7f9869cbd27df1841f0ce5145351b3bb4d695c27"
+        }
+      ]
+    },
+    "Lulu": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "protection"
+      ],
+      "rationale": "Her shields and defensive ultimate primarily preserve another champion's output. The guide directly states that she relies on teammates to carry.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Lulu",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "8fd8eae6071c40561156445f9dfd8e626c85278548eea2480081d84b31d6e4aa"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Lulu",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a80b800d6d81177742a74bbc372f5a6ee2ecdcf340bfdaa6172b0a8d7543ce5c"
+        }
+      ]
+    },
+    "Lux": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "She can set up and finish a burst catch herself. Missing the root or being separated from allies leaves few defensive options against a coordinated all-in.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Lux",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b7a0bf1c18c00e63d6ab23e9fefa1e31763fa22729843d2203aa82839f761605"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Lux",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "059c2dcb1a25368c6b5124c0b215cf4a1ad801c389b185232a4c00bccb11f286"
+        }
+      ]
+    },
+    "Malphite": {
+      "role": "top",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "The tank-oriented plan creates a fight opening and absorbs pressure for teammates. Allied damage must use that window; an AP burst build changes that balance.",
+      "condition": "Tank-oriented teamfight plan.",
+      "context_notes": [
+        "The rating is not an unconditional claim about an AP assassination build."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Malphite",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "f18337e347f84b9391807c4b61a1815efa4322bc3adb70e6c6321926a6b44fee"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Malphite",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ba712c350972c9b2f26c17f3f04cc9b4a69b177c3d3fbc0f7761f5ff3bfa6492"
+        }
+      ]
+    },
+    "Malzahar": {
+      "role": "mid",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "protection",
+        "allied_damage"
+      ],
+      "rationale": "A stationary suppression exposes both the target and Malzahar. The guide's limited dueling and channel vulnerability make allied follow-up and protection especially important.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Malzahar",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "2cb145a6880a73c4da9dfe51a57530c5402e5ccc1b0e7f396817234ef94d20a1"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Malzahar",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "b3d83a658743950ea48fc1f72910881179a37519f46dda7ca20b95a88c762471"
+        }
+      ]
+    },
+    "Maokai": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "In the reviewed support role, his control and frontline mainly create time for allied carries. Their damage and response convert the catch into an advantage.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Maokai",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "28eb041f071bd06e67f39faf494682f38e66ab753a9cabd89a5e291bf558badd"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Maokai",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4d6810006778ad0b5a503db37ccdb6daae31b9123ceb789954cf32b9758da009"
+        }
+      ]
+    },
+    "MasterYi": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "setup",
+        "protection"
+      ],
+      "rationale": "He has independent damage, evasive tools and objective-taking options. Against grouped opponents, he benefits from allies drawing control before he commits to the cleanup.",
+      "condition": null,
+      "context_notes": [
+        "Solo-objective claims require an appropriate lead and a safe window."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:MasterYi",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "ac03a811b9cabc567a72aea79d0aa404a88f3025ad3eb83c40d2b0a001cb5137"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:MasterYi",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "72e7721aeb3cef0f3699eca3d68281c08ae5df3b232aeb46a343634102e13451"
+        }
+      ]
+    },
+    "Mel": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Her own ranged damage and reflected-damage window provide some autonomy. Limited mobility makes allied protection valuable when opponents can force a close engagement.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Mel",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d81a1ddfea7c7deb353512723fee8cafd8da305049081f87a05ea1fe6d5dff9b"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Mel",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "487048ebf1d7b97de49f4d582d1878e819e2d105e1e4852ba7c89a36f1faa1c4"
+        }
+      ]
+    },
+    "Milio": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "protection"
+      ],
+      "rationale": "His main tools preserve and enhance teammates during a fight. Those teammates need to supply the damage and positioning that turn his protection into a win.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Milio",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7e555a98250ab0717bfa6cd6e470efecee2276a8890939209afe1bbd39aa65dc"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Milio",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "208ed93a9a9425abcf5fafea30094a479956c72bd70e88b465592ffaaf4d6132"
+        }
+      ]
+    },
+    "MissFortune": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "setup",
+        "protection"
+      ],
+      "rationale": "Her damage channel needs a safe position and targets held in its area. Limited escape and weak dueling make allied control and protection central to the grouped plan.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:MissFortune",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "44d9badb072898f45ea567871386c119a62e826084394c88a42b003869227434"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:MissFortune",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "0dba28ed57fd54c3802d25823e3ec7ea001e08a15f05229598821403d02b5018"
+        }
+      ]
+    },
+    "Mordekaiser": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Shielding, recovery and a forced isolated duel let him create a fighting plan without constant allied setup. He can also apply pressure away from the main group.",
+      "condition": null,
+      "context_notes": [
+        "The guide's inaccurate reference to healing reduction changing W damage is excluded."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Mordekaiser",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "fbe5d57ecc3504d85d0b13e195222d12e9dbce4b9e911bc1bb5115e63ee58eae"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Mordekaiser",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e900d45fb64075e07ffb9453f160c2b133b2216ad7074ed7b139b3078e610da3"
+        }
+      ]
+    },
+    "Morgana": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "Her support plan creates long root windows and protects an allied carry from control. Teammates are the main beneficiaries who convert that utility into continuing damage.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Morgana",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7fc020739c283b3a950eeeaa4155243e42389cc23c09d95a3525da2783beda92"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Morgana",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "aa26cd25a3f9b442770f9117aee22f913317499854e48a926665fd605f86bd00"
+        }
+      ]
+    },
+    "Naafiri": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "She can create kills on isolated targets. The guide explicitly says that entering a grouped enemy team alone is risky and requires allies to join her.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Naafiri",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "fd2bdeaa6e3ae5778fc486c408814afbf1cc8671a4abf0b500830c14d73b0abe"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Naafiri",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "4c975606540bf60c408d163cc9b18aba1fbf3a6d9a889ab944ac5e0beca72e3a"
+        }
+      ]
+    },
+    "Nami": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "protection"
+      ],
+      "rationale": "Her support tools keep allied damage dealers active and create control windows. The guide directly identifies reliance on teammates to carry.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Nami",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "cf49b9ef73050d0d9cea5be7c462ba3983541a60464f63cab04935474c0378e9"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Nami",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "16116900f469fd1e0ccc85eb83eeff2e9e70caf0ee76c2a1c263557a81c535f9"
+        }
+      ]
+    },
+    "Nasus": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Stacked dueling pressure and a side-lane plan give him an independent route to objectives. Grouped ranged opponents can require more assistance to reach and keep a target nearby.",
+      "condition": null,
+      "context_notes": [
+        "Early weakness is not by itself the reason for this rating."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Nasus",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "710058d11933a18036169a8259a3877d78256f63d4da470178a958e75f6765e8"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Nasus",
+          "source_locator": "Power Spikes > Mid game > paragraph 2",
+          "source_evidence_sha256": "8e0f6299f7f87677a075f0bae816506345d4a4dd52af1d5c586b145f6432f954"
+        }
+      ]
+    },
+    "Nautilus": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "His committed control is designed to give allies time to act. The guide explicitly restricts engagements to situations where teammates can follow.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Nautilus",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "eb930a29082b569b9768553003270f1c0768f0d6ede7df0e78ceacd1e201f830"
+        }
+      ]
+    },
+    "Neeko": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "protection"
+      ],
+      "rationale": "She can create her own root and ultimate opening. Committing a fragile support body into several enemies is more reliable when allies can immediately join the fight.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Neeko",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7c817f2f549517293b83091fe8055232c796239aba150a762bb434cf7af2a44a"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Neeko",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "c945e2eb742d5091fe1fc1d630b534157cf9e1120285d11cc51d289b5acdd053"
+        }
+      ]
+    },
+    "Nidalee": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Mobility, dueling and independent objective damage give her ways to act without constant allied initiation. An allied control spell can still improve a difficult gank window.",
+      "condition": null,
+      "context_notes": [
+        "Difficulty and the need to earn an early lead are not teammate-dependence scores."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Nidalee",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "1cafcc914addb9248a9785f6474e6f52e739724023af5448c35885f327ce00fe"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Nidalee",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "60746ec0c11785c4eec5cdb3d10147faf1d762320c1bf68849e957e0aa48dd16"
+        }
+      ]
+    },
+    "Nilah": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "setup",
+        "follow_up"
+      ],
+      "rationale": "Her close-range ultimate plan depends on teammates entering or following at the same time. The guide explicitly ties its full value to that coordinated response.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Nilah",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "f43a8ae46ee45d16bcb4f5c0793adbf12829aa6545110612e59d15b8263114f8"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Nilah",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "aa46494f59c3c6e006122785b642ccef62ff4129ac7758c130410047c9acf46c"
+        }
+      ]
+    },
+    "Nocturne": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "He can choose and reach an isolated target with his own pick tool. Grouped enemies reduce that autonomy and make coordinated entries more valuable.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Nocturne",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b74dca6caeb8ead98a90810c6cdf0a9fc7ddf4972297824e2e318c95c76b1707"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Nocturne",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "40865430b762dac3b99f98607cfa2d1c033784afcd84c4235dcfac154de5b340"
+        }
+      ]
+    },
+    "Nunu": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "Consume gives him an independent objective-taking tool and recovery. His ganks and grouped control still need nearby allies to turn the opening into damage.",
+      "condition": null,
+      "context_notes": [
+        "The guide's guarantees about never losing an objective are not retained."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Nunu",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3466d1e458f27729a8ce2046f92ac5137a5b5a47d6074ae000c5f0776ae010d8"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Nunu",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6fdd8d8e769084af0452949532463677aeb950c535cfc29ecf09c72cb65c9557"
+        }
+      ]
+    },
+    "Olaf": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Strong dueling and a control-resistant commitment window let him fight without constant allied initiation. Ranged kiting can still make target access harder.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Olaf",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e4253b78f780dba0ec0f1c3a7a2d1f6a38f1eb8f407c94fc266ceb9594df5ef6"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Olaf",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "2d32c60b3feca4eaa82b80690b632f1d400c009b97c8ac9f0042d472132c5e5b"
+        }
+      ]
+    },
+    "Orianna": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "coordination"
+      ],
+      "rationale": "The ball supplies her own pressure and control. Allied space and coordinated positioning improve ultimate openings while limiting the all-in threats her mobility cannot solve.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Orianna",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "ae26f27b89e511bcbb05af8115d5ace4f7f771069633ad37daff9b748e5a6151"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Orianna",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "9276c816872271b221dade5930f675f18f5ee79967a63395668199c75aaf8045"
+        }
+      ]
+    },
+    "Ornn": {
+      "role": "top",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "His control and upgrades strengthen the team's fight rather than replace its damage. The guide explicitly says that allies must survive and deal follow-up damage.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ornn",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "b3eb6dc3fa9124970bcccaa65495b36297e980c9d4da0ebef68c255c915a90b0"
+        }
+      ]
+    },
+    "Pantheon": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "The reviewed support plan creates roaming catches and committed entry windows. The guide explicitly warns that an unsupported ultimate entry can leave him isolated and killed.",
+      "condition": "Support catch-and-engage plan.",
+      "context_notes": [
+        "Jungle-camp advice in this support guide is excluded from the rating."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "0323ffec9cb578fc10fcf93ec2f8cceb250f224fe25f5c086540e415a0c2063a"
+        }
+      ]
+    },
+    "Poppy": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "Her anti-dash and disengage tools can protect her own position. Converting frontline control into kills against mobile carries still benefits from allied damage and timing.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Poppy",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "b73fc90c7722def025fbbfe11a4efad209bc362cea069d3101b864ca18484b75"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Poppy",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "c60c8910a5ec4316f810a874de0b0159f0e7123fe3f91d88c83d30bd85d3ff79"
+        }
+      ]
+    },
+    "Pyke": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "Mobility and a burst finishing sequence provide independent opportunities. In broader fights, allied damage and timely response make catches and execute chains more reliable.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Pyke",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "a873f26987961f1df2daf22d248ce5cc031716f8c789e7a18e3a41f9e8a67818"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Pyke",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "93d1fc0ec960ce3c3ce45bf5607c7746c774fbc995726fd610068da0c3441994"
+        }
+      ]
+    },
+    "Qiyana": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Her own burst, control and mobility can create an isolated kill opportunity. A grouped ultimate is stronger when the team uses the opening, without being her only route to impact.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Qiyana",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ce62e8b3d9f9186075f445a57e56ea3cddb5a81d1335ef8ad80ca16e516d8da0"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Qiyana",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "14a9c8c944562ce3195cefc5a188ccf51dea97f061bc995e1927bb44d49570d9"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Qiyana",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e61c607eb85fffdf7dd10d0eb8f386132011c8fbd454aeea96870d38558ed0c3"
+        }
+      ]
+    },
+    "Quinn": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Roaming and side-lane catches let her avoid depending on a frontal teamfight plan. Independent picks still require an unprotected target and a safe approach.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Quinn",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "227aa994f855dbd7ca2705a76e69061f948b94f6c6e48192056c7cc44c9f24cc"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Quinn",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "1c16f00b628b37b148cbf0d709ca77aa91fa1db75706b79bd7dec89f76fce177"
+        }
+      ]
+    },
+    "Rakan": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "His movement and area control primarily create time for teammates to deal damage. Coordinated follow-up determines whether the entry produces value before he is focused.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rakan",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6c78a2f7ff202a444dab4b2b32d6485f88fddb58d96005b6484ed266d42a1d24"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rakan",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "40e5685e9c0637f87c3d1317929be65ae663f3ecdc2fc4a98ef8b08131996bd8"
+        }
+      ]
+    },
+    "Rammus": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "The guide explicitly describes limited personal damage and reliance on allies to finish targets. Durability cannot replace that missing follow-up.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rammus",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "591b84b9c51f7b6985bb2196a88ee2158c346ffa2691f044bb9a9463a80eb843"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rammus",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "fcefd06e2bc5aca619779029845851aaf9b371970fd16bcef8a993f94b636cb7"
+        }
+      ]
+    },
+    "RekSai": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "setup"
+      ],
+      "rationale": "She can create an unexpected gank and supply finishing damage. Limited range and the risk of a fragile damage build make grouped entries more dependent on allied pressure.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:RekSai",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b8d62fbb58b98a94bca3635abf0f6790a400937c8601ae2f64dd096644aa7d5b"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:RekSai",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "33282bcbb4652540ab933c12da2c7abbe7727e7670508b09f7cbcf195b21056e"
+        }
+      ]
+    },
+    "Rell": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "Her main value is a committed crowd-control opening. The guide explicitly asks her not to enter without follow-up damage, particularly when vulnerable after the engagement.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide includes older E-link instructions; tags use teamfight control and protective follow-up only."
+      ],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rell",
+          "source_locator": "Power Spikes > Late game > paragraph 2",
+          "source_evidence_sha256": "90776ba0cdb0938a676516fc9c2abc1566aa9e9e232cc6be7ba8fddc020fb654"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rell",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "4c3c45bc23b36e0a90ef8d450d29f4220c274a52dd3c518913604ed22a4e0606"
+        }
+      ]
+    },
+    "Renata": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "Shielding, Bailout and the ultimate primarily improve teammates' fight windows. Choosing the right allied carry and coordinating the response are central to her value.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Renata",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "1038c382c828836e03cdd27a5163800ffcd279ae4418f210ae5a10829e54b15f"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Renata",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "da71d7a71aff824d6019bc21e7474026f207aa5a1a2bb7b50827004986a83c8f"
+        }
+      ]
+    },
+    "Renekton": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Early sustain, trading damage and side-lane dueling provide an independent plan. Later grouped fights can demand more help reaching valuable targets.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Renekton",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "168428d2e18e5df0f4a7278b3eacde2eee1730624a09f1302a0b9c6ecdd9dc46"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Renekton",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "f954c105d742bea4214292f27e3b7aac1845f0cb04c764c026fb340aa9b2e446"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Renekton",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "88134cea16ff9ed3a8b97ed8979f79c033073dff06f3271d99b86a61cf355886"
+        }
+      ]
+    },
+    "Rengar": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "His own ambush damage and defensive cleanse support independent picks. Grouping and reserved enemy control can close those windows.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Rengar",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "611e1511ece17488b2e76e064fc33cb799be07339969df24caea95e73d361be9"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rengar",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "719eed4b9805dc4d3f94bf9dfdf5d908ce64fa8497abe9a98ee1e265378a71c6"
+        }
+      ]
+    },
+    "Riven": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Mobility, personal control and a finishing ultimate give her independent dueling and pick options. Being locked down can still prevent any escape sequence.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Riven",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "8ffb6803b6b9237b9d6aac5e52ee2fd2bbea918b9d1fe733562d37b15ca99cf8"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Riven",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "21660c89866ce4cfe80dd5102676d69528f5438f8c6ff010ba4bf3a39c341cbf"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Riven",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "b917edc03316599b74230f24e4c1499e2ded5d04f4c5da0bdd06ca9d9773a0cc"
+        }
+      ]
+    },
+    "Rumble": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "He supplies his own area damage and can shape an approach with the ultimate. Limited mobility makes team space valuable when enemies can force a close engagement.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Rumble",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "5c0e1370491797dd979f38fdb58edf42d8b070e77c5e7c76a616a8897177879e"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rumble",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "d9ad2d47cefa52db3d32c2fe48c67834723d7c82e3ebb00d33dc6d84214839c6"
+        }
+      ]
+    },
+    "Ryze": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "coordination"
+      ],
+      "rationale": "He has his own damage rotation and targeted control. Grouped damage and team transport become safer when allies hold space and coordinate the destination.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ryze",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "2f16a0fdfb5b4ce98c319db5b713fab61759c5edc6085b1afc865a4d77106630"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ryze",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3276982daafec872aaa40cf6d1b247a6699faa81c48dffdf4d7d279c908e49ab"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ryze",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "77c3622fdf625f34e63d2f7a21c4303ef4acbeaf2a17754ae51c22c5371a8483"
+        }
+      ]
+    },
+    "Samira": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "setup",
+        "follow_up",
+        "protection"
+      ],
+      "rationale": "Her committed damage plan needs an engagement that teammates can support. The guide explicitly says that going in alone leaves her focused by the enemy team.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Samira",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "43fb432375e5f890741afe44b067bc93a526847b2e7852fec7d76a7bba1cc132"
+        }
+      ]
+    },
+    "Sejuani": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "The tank control plan creates time for allied damage rather than finishing every target herself. Teammates need to follow the initiation or the extended control.",
+      "condition": "Tank-oriented control plan.",
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Sejuani",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "29b4d3b85ee8fc295d690c0c59dc8bbfe3017028b3dc880a215b221b763f4f44"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Sejuani",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "0ee503b783f47e391054abb9049056813ecc0012d66b851572d8c28987884673"
+        }
+      ]
+    },
+    "Senna": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "Long-range damage and a personal root provide some agency. Her support role and limited mobility still make allied space important when enemies force an all-in.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Senna",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e46e1b8bcd7211681eb94d42f06435c80a36033a709271f1c2d20d64499d7b69"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Senna",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "4a5220f6bb54aa04eaebaa05d9c00a1ef5c9ce8748e6d0ed0ae04aa2454531cc"
+        }
+      ]
+    },
+    "Seraphine": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "follow_up",
+        "protection"
+      ],
+      "rationale": "Her support utility and broad ultimate opening gain most value through allies acting together. Lack of an escape makes their protection important during that response.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "9e4e5dd5aa97d08b6f80758d43b20836e4a5cdebb093d66305af975805718dd3"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Seraphine",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "74ee25a893fd6f8eb13478bcc4471285d90def1eab3438e537b75446d2ee4d4a"
+        }
+      ]
+    },
+    "Sett": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Dueling damage, regeneration and a defensive damage window allow independent side pressure. Allied access tools become more valuable when ranged opponents refuse close combat.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Sett",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "27877d0c86cd185040daf5d2603d8d514efa8c6ea816da695b4f52c09f459cca"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Sett",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "5fc66fb24aef053589b96e7f168e75e90440b03da41e660334bfa5a685cd5ea4"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Sett",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "ec9344585dd98b2bdcca66195aeb5c0cab41ffb7454452e9ffbf063d849c33f7"
+        }
+      ]
+    },
+    "Shaco": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "An evasive approach, traps and an isolated-pick plan let him create opportunities independently. Enemy control and durable targets can limit that plan.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Shaco",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "84b8a2fe2a3baa3b968df5f3c05e6f0727c2c46fb26863a07d5e922d03680f0c"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Shaco",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "0e8465aae9f79197e80655c538ff1b194bc811e611c1f6e695518be7ea53288c"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Shaco",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "aa0f7160b2c54ea0828512bd7290dafb3be05a9186839d3008a5721b1146c5fb"
+        }
+      ]
+    },
+    "Shen": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "Personal defensive tools and side pressure provide autonomy. His global protection plan gains value when a teammate is positioned to use the rescue and continue fighting.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Shen",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "ff8278adcac26ad4ddda0af22a2b41431c66b396a96a4fa398f2753bf38f639f"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Shen",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "3c5a8be97ad9b292d6c851deb0dc6a474b31997aaef7998460dea85e6a5ec548"
+        }
+      ]
+    },
+    "Shyvana": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "protection"
+      ],
+      "rationale": "She can farm and take objectives without constant allied setup. A damage-oriented commitment into the enemy team becomes safer when allied pressure accompanies it.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide has missing ability-slot labels; broad all-in and damage patterns are retained without assigning a verified patch."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Shyvana",
+          "source_locator": "Power Spikes > Early game > paragraph 3",
+          "source_evidence_sha256": "041fb1857eff14372f8847359770753a97e4af5ce2702e92c7dff3be0b28a1e3"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Shyvana",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "bb5634215a3c6d5a5952650af96e9573d980dc8a5b648209b7fe029bb7174702"
+        }
+      ]
+    },
+    "Singed": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "He can draw attention and keep moving on his own. The guide explicitly says that this pressure loses value when teammates do not capitalise elsewhere.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Singed",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "84360a4fb96c2f07c8905ee278c9f0deef80a47a1e1b8317445b1bea1d84fd20"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Singed",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "3929dfe6ea0c9176cd2e3df8f70cc45370e4288e752a91991f54685ba803fef0"
+        }
+      ]
+    },
+    "Sion": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "Durability and a side-lane option let him create pressure himself. Grouped control has greater payoff when allies supply damage while enemies are occupied.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Sion",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "ca241417397423decb22709dd92e59d0cd39891ec03b3bec3ed830e36d79b01c"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Sion",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "204c67a45ae891b80e8b7591894b10d4e1629c81236a58af534450dcc7c224f3"
+        }
+      ]
+    },
+    "Sivir": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "Her grouped damage and team movement tool need a safe firing position and an allied response. Spell protection helps, while limited mobility still leaves her exposed to layered threats.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Sivir",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "3c9f42821706c6318ce2ab094b2b748d71f1e9546bbe3fb70af1f2e27f75071b"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Sivir",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "333e905659daedeebb447f08ebe3eced306c6702078e96014efc1d451f99c223"
+        }
+      ]
+    },
+    "Skarner": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "His central pick tool delivers an important enemy into a vulnerable position. Allied damage and immediate response are what convert that control into a decisive advantage.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Skarner",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0ae799b25fcf204d9ee7c45673c735b65090cb85fa2216970bc610ec31330df6"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Skarner",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "df4a83ef6dbf7f0eb450b7e87fdb014fb1c75ee714f97a649049f07cccb6d670"
+        }
+      ]
+    },
+    "Smolder": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "He needs room to maintain his damage plan and preserve his escape. The guide explicitly describes reliance on allies and the support's lane cooperation.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Smolder",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "8f7c47bc95194cd8c02cf09c8a2d25640fbbfca581f8cba934b0b7538cb1a0f9"
+        }
+      ]
+    },
+    "Sona": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "protection"
+      ],
+      "rationale": "Her repeated healing, shielding and teamfight control primarily amplify allied carries. Their damage and protection turn that utility into a winning extended fight.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Sona",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "d741271c3f9531bb938544a3ee6d90a7bf8419918425932592bef060972d63c8"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Sona",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4e9fd6553f12babedd4fd50c42fa70af5bef12e744d89e071afcdd6670759b78"
+        }
+      ]
+    },
+    "Soraka": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "protection"
+      ],
+      "rationale": "Healing keeps other champions active rather than replacing their output. Her own fragility makes teammates' damage and ability to protect her especially important.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Soraka",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "330823eb202bc0c0cb258062031f8e42f9c19fb6d069d33769b12b0dc3323910"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Soraka",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "eee52299a07b5930598f3315185fdbd0bb3cb939551006b6cf32f0382d44bc8d"
+        }
+      ]
+    },
+    "Swain": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "His own catch and ultimate sustain let him remain active in a fight. Allies still improve the conversion of a close-range catch into a larger team advantage.",
+      "condition": null,
+      "context_notes": [
+        "The guide's imprecise claim about W healing is excluded."
+      ],
+      "source_quality_notes": [
+        "The guide attributes healing to W imprecisely; the tag uses only the broad ultimate sustain pattern."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Swain",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5930665b86a5dfd9bc75fdb6afead86c35e20d6645d070ef15390c7fa75a9cee"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Swain",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "c86f82aa8c26577981213cb195bf9f89ffb8a3f0cafd5d24c2ea94116191a37d"
+        }
+      ]
+    },
+    "Sylas": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "A personal catch, mobility and self-healing give him independent combat options. Useful stolen ultimates depend on the enemy composition, which is a different issue from teammate dependence.",
+      "condition": null,
+      "context_notes": [
+        "Enemy ultimate availability is not counted as an allied requirement."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Sylas",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "43acb374a2735831677e70b1c7754871f19845083b3c8253692f4ddc4c37f8e4"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Sylas",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "d3861cc2047a65ace1f487233b896bd603a661eac713ff6c2e7b2c155e1c2986"
+        }
+      ]
+    },
+    "Syndra": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Her own stun and concentrated damage can produce a solo pick. Once the defensive control is spent, allied protection becomes more valuable against coordinated threats.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Syndra",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "c2470619a6a8f4e2f0a0dcb826c356afd3a4061aee5d51d4ac269967cdb2c072"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Syndra",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "aac46b391b897924461e17ae79cb171e00ed8c9892c375437f69838f5f23c347"
+        }
+      ]
+    },
+    "TahmKench": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "In the reviewed support role, his defensive tools mainly preserve an allied carry. That ally needs to supply continuing damage and coordinate the rescue timing.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:TahmKench",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "91b70800b52f0f796431fbac51bee88bd2aaf0f2211a20480909a05d7d01dcea"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:TahmKench",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "93efe2e55823512e1bfa615949274b1609cf84a8cc86b79a626da5811948e26b"
+        }
+      ]
+    },
+    "Taliyah": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "coordination"
+      ],
+      "rationale": "She can create her own damaging catch. Fragility and the shared consequences of wall placement make allied space and coordinated movement important in larger fights.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The Jungle guide contains laning advice; the summary keeps only general pressure, movement and skirmishing concepts."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Taliyah",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b18afcfe9a085ea81e406a06ebbe5caf5a5a96f75354c864de16437deb8216af"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Taliyah",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "761bdcd249126a484a6b856138e5632648a765dc6fc8b72e141aac5bdc2f633a"
+        }
+      ]
+    },
+    "Talon": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "setup",
+        "follow_up"
+      ],
+      "rationale": "He can threaten exposed enemies with his own burst. In the reviewed jungle plan, the guide explicitly says that allied control or follow-up damage is needed to make some roams work.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Talon",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "f6aca8657f1254f1279d3b52fbcd2c802ced6da9c7a8f260f961bb13dd4b34ac"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Talon",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "02f0cb8cc240101b36deb693ff758f677df31a6638c17a4c871acd0a9089902d"
+        }
+      ]
+    },
+    "Taric": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "His main plan enables other champions through healing, protection and invulnerability. The guide directly says that he cannot rescue a game when nobody can use those tools.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Taric",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "c9a9cf9fe9879acd5252130719fbe0e30cb8bf7f00a63c5620a985a16b8e6a99"
+        }
+      ]
+    },
+    "Teemo": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Ranged harassment, blinding pressure and prepared traps let him manage a lane or side route independently. He remains vulnerable when enemies bypass the setup or lock him down.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Teemo",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d7195cc8e525671961cd267228119f98bbea5fcce19d81700d63eef5b5c05e83"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Teemo",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "256ba19068b097eb9e817615834329d501a6f20052e78306604854cff6635127"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Teemo",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "f908ca7d39ad831be0b032d2993a1ac608e0340f1c5e6c9d08af2e4133cb8c22"
+        }
+      ]
+    },
+    "Thresh": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "Hooks and defensive control create windows for allied carries. Nearby teammates need to exploit those catches and remain able to deal damage while he protects them.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Thresh",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "916cc6a3a2200590b6846bdf7e6332f292c8a7eaac5db0212382fd084e31d1a9"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Thresh",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "b9372877ec811a4fd7805588ad998380d6128fc4dfb29c6d0b5d56aa33c3902e"
+        }
+      ]
+    },
+    "Tristana": {
+      "role": "bottom",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "A jump and displacement ultimate provide strong personal defensive options alongside damage and structure pressure. Reckless use can still remove the escape she relies on.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Tristana",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "cf14a6453f544e1116c07b58459e11de8580c454056a4f168c93b45f70174d0d"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Tristana",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "04c3aaed9d4b5dce7dc3ff73ba97514efc04e99484bac7e3e19bff5318bc14c7"
+        }
+      ]
+    },
+    "Trundle": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Dueling strength and a side-lane objective plan provide an independent route to impact. Chasing grouped ranged opponents is a situation where allied follow-up becomes more valuable.",
+      "condition": null,
+      "context_notes": [
+        "Jungle-gank advice in the Top guide is excluded from the baseline."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Trundle",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "c94dee028619fdca42ef4a38bf6882615066e13ecc1046f659596ff2deb82b1f"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Trundle",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "305a480808e14ad27d82a9bc3bc28181b06b5340c6a48f80daad437a4569a552"
+        }
+      ]
+    },
+    "Tryndamere": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Dueling, side-lane pressure and a personal survival ultimate let him threaten objectives independently. Coordinated control and disengage can still stop a grouped commitment.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Tryndamere",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "034f04c8378073571fbef5ab086e9ceaa87fe34aa1a6799287d3c72320ab476d"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Tryndamere",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "d1ad804b5bc450376c792d6ff68dad5fb791922f07800689a9e3d12bc8954c25"
+        }
+      ]
+    },
+    "TwistedFate": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "He can choose a card catch and maintain side pressure himself. Global picks and team transport decisions gain most value when allies respond to the position he creates.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:TwistedFate",
+          "source_locator": "Power Spikes > Mid game > paragraph 1",
+          "source_evidence_sha256": "0699f65e60cdcfef36cc6ea559d6fd1d855b9166ea8a5a59cc392c2298934eb1"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:TwistedFate",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "be177a61253f7b04d96c0433bf81036d9ac05dc33c9de4c2e2f983d7238f390e"
+        }
+      ]
+    },
+    "Twitch": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "Concealment helps him choose an opening, while extended grouped damage needs a safe position. Once enemies can reach or control him, allied protection becomes central.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Twitch",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "40c0243893c9f83a4acdbcce6ec0bce822537e4d2e848714d9b92c6831fbb60e"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Twitch",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "a8b7e21f37c395b0508727d9ed85207d4472c958b0a88342097be266add7db01"
+        }
+      ]
+    },
+    "Udyr": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Dueling and efficient objective taking give him meaningful independent actions. Spending his main control or movement window can still leave him vulnerable to coordinated punishment.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Udyr",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3af41f854fa1ac70c6d862e3be4d644117650b7bca977492250a5bc3a761e23c"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Udyr",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "171f18f6f16851ece6887bc9ca88e4601a0b34f62714c5c255a78d4331fa767f"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Udyr",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "4615586e28e185bea8331cd94e810a3c2af5096e8184fe51ccefbe90c2bb18ee"
+        }
+      ]
+    },
+    "Urgot": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "His damage and finishing threat support independent side pressure. The guide shifts his later grouped plan toward protecting allied carries and explicitly warns that he cannot win alone if they die.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Urgot",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a53cc1762e76f93fdb52bdb97ca9f1814dcc97f0c698f4d88123070ecfc996fb"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Urgot",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "ce0465170f9631d75a7095a5b7fee1f8694a19b7b0e0f3a78a4e207001bf7a1c"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Urgot",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "03f2d4a4712a572c435d17877ddd0d60fd32cb8d74f8d8a3a3df73664d9c9bae"
+        }
+      ]
+    },
+    "Varus": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "His range and ultimate create useful windows, while a forced close fight exposes limited mobility. The guide explicitly warns that he can be removed when teammates fail to peel.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Varus",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "1179890cc0761886b1da7bf3fe003490c4d650176c35fece5de7d870bbb8d2a6"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Varus",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "85bfd49741aa0aa325dacfc56ae392f88b593c40df4def501f015a1606946094"
+        }
+      ]
+    },
+    "Vayne": {
+      "role": "bottom",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Personal movement, a dueling damage pattern and ultimate-assisted evasion support independent outplays. That freedom shrinks sharply when her ultimate is unavailable or control is layered.",
+      "condition": null,
+      "context_notes": [
+        "The baseline assumes the normal ultimate-enabled fighting window, not every cooldown state."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Vayne",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "b22338b2c6ad586cb1671b68a67ede63287e84d3d5798f488e83bb4e4c4feb33"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Vayne",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "f1bbc8eca6b860d80e5323d48d876783a9babd0a595140d5a916ff0d9ffe328e"
+        }
+      ]
+    },
+    "Veigar": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "His own cage and burst can create a catch without allied initiation. Long defensive cooldowns leave windows where allied protection is needed to keep him alive.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "8a877f5dd31fd4e2235ad9a85dd121fcc776ce88f360b4847c6131c2bc255422"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "8960762969a6d4a7d71f1dd8120d3c4a27fa52d31004cfbb3256f1ea46d7dd46"
+        }
+      ]
+    },
+    "Velkoz": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "He can supply his own poke and full-combo damage. His stationary channel and limited defensive control make protected positioning important against teams that can dive him.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Velkoz",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "573a95189baa6bad85d561e7d8d870ccde1d519821f5f456a69f383c7233d15a"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Velkoz",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "27475a75711a5aa18b9259c7915926f7afb92682b3c8022bc96c9586c24314a0"
+        }
+      ]
+    },
+    "Vex": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "A shield and a personal catch tool allow solo opportunities. A deeper entry into a grouped fight becomes safer when teammates can accompany the damage window.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Vex",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "549143f0f42800f1797895fcbd06434c7fa8cbf5c63fff897ee045d7c16b4799"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Vex",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "66d32ffa9d4965c38264bfd329abdd0ad279656329853aadd120217bb2206956"
+        }
+      ]
+    },
+    "Vi": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "She has meaningful independent dueling damage and targeted access. A deep commitment has little natural exit, so grouped entries need allies ready to act.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Vi",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0a078a76083d156c865e61aa546b4bfbb24311509be2d2b9300918688c2e36cb"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Vi",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "12f0a3c177bc605ee4b364810f7179e0206692b9e2a831dcb330680b81a2c309"
+        }
+      ]
+    },
+    "Viego": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "setup",
+        "follow_up"
+      ],
+      "rationale": "His own catch and sustain create opportunities. Grouped fights become safer when allied pressure helps open the first takedown instead of leaving him to force it alone.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Viego",
+          "source_locator": "Power Spikes > Mid game > paragraph 3",
+          "source_evidence_sha256": "0b193a4e45c2ef23152c6c28e69890e9bed251256bd743d88e3d3cc4f70e8f09"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Viego",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "30fc639a21007da2fc47e87dd8d0eadaf0273f01d4b82bc1f3bf57a4a2c1c77e"
+        }
+      ]
+    },
+    "Viktor": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Wave pressure and damage let him create value independently. Once his main defensive control is spent, allied protection matters more against flanks and hard engagements.",
+      "condition": null,
+      "context_notes": [
+        "Old upgrade terminology in the guide is excluded from the rating."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Viktor",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "526da4e6e6e6278d5dd3ccf8c244d07ae3a4abc2b0e0e1387fa6c51c4fa70908"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Viktor",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "9209a73e6a0e136c599dc38851e1659a0f353e44f7b2d28a1090702d7b896ddb"
+        }
+      ]
+    },
+    "Vladimir": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Self-healing, concentrated damage and a defensive escape window support an independent game plan. Correct cooldown use and enemy healing reduction still determine whether it works.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Vladimir",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "ff8ba04fb90ed69fde1e0c54e00b379465c0d34bd3b9ad5a60b217c01d7e4f93"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Vladimir",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6f127bcc8de136697c8748a647dc5504d59e053ac2a83822583da59734b65458"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Vladimir",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "e2b763097b6d759c710fa1f95539bec4d4b078e3c32e05e7abbac276c6496cb7"
+        }
+      ]
+    },
+    "Volibear": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Strong dueling and a personal dive tool support independent Top-lane pressure. Grouped commitments still gain value when teammates can move with him.",
+      "condition": null,
+      "context_notes": [
+        "Jungle-specific wording in the Top guide is excluded."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Volibear",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "47cf8c3e0fa3c422c0ac8ae2beb326e9afbdc9dfbd218e7e870200d01a6a32f2"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Volibear",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "58340fb0d88564d2d5895c502cc1e1cdfab0a6abcd636ee2e7b05ed0a91f97f6"
+        }
+      ]
+    },
+    "Warwick": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Recovery, personal control and objective taking let him create actions without constant allied setup. Grouped backline dives still benefit from teammates arriving in time.",
+      "condition": null,
+      "context_notes": [
+        "The guide's restrictive early-gank timing claim is excluded."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_locator": "Power Spikes > Early game > paragraph 3",
+          "source_evidence_sha256": "7ed2d52869701dceff3f0f2af5f966aab84de5cacc182d9ac12151f0a1ddcd56"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5d280eaf74036abdb9d919f5e6dc1e8fef5fec6f1d9a9e2b126c386b250ffcfc"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Warwick",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "836febb97281c3021e443318ed377c11623b7c6a35715c0df8e7d93b297ccfcb"
+        }
+      ]
+    },
+    "MonkeyKing": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "His dueling tools offer independent fighting opportunities. The larger value of a multi-target ultimate comes when allies use the control window he creates.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:MonkeyKing",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "a214437f8448441152d37f75162237a4f0620cf23b8d863b70144c635c73b2ae"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:MonkeyKing",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "d510ed0983ed14b53ff127a4f36be9274b9fac3008f2c80c7d355b9af0465e8f"
+        }
+      ]
+    },
+    "Xayah": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Her ultimate and feather control provide personal defensive agency. The guide still describes strong late-fight output as dependent on teammates helping keep her safe.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Xayah",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ed93fbf74272b47cc1a22956944b704f46d1b8231a77e2a461e9409173bdf448"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Xayah",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b048eecb44ce5efac92581c50921a4a522bcc1e03207011328abea0bb9532751"
+        }
+      ]
+    },
+    "Xerath": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Long-range harassment and a stun let him contribute without allied initiation. Safe channel and firing positions become more dependent on protection when enemies can force an approach.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "45cbad88cec45c2bc7bae3404a16b954e43f4facc5e8c606bb903d769866e864"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "265103d0b8adbb45a59d8b7a190c3408cbb795d9f309f8b5af7f1f7672ec8cb0"
+        }
+      ]
+    },
+    "XinZhao": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Strong early dueling, objective pressure and a protective ultimate give him independent fighting options. Grouped late fights leave less room for unsupported entry.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:XinZhao",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7ba07110c3c85b4dc4c05006b20b813aa95eb3c92941b7e8c958ac911373cbce"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:XinZhao",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "36228a8c0cf2beb4fd7dc624518ee597a2ea9c99e28a407d053e28b5195317e6"
+        }
+      ]
+    },
+    "Yasuo": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "setup",
+        "follow_up"
+      ],
+      "rationale": "He has his own defensive tool and knockup route. Allied knockups and coordinated entry improve his ability to reach useful targets without being controlled first.",
+      "condition": null,
+      "context_notes": [
+        "Allied knockups are helpful, not a requirement for using his ultimate."
+      ],
+      "source_quality_notes": [
+        "The early-game section includes lane-rotation advice; that later-phase instruction is omitted from the early summary."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Yasuo",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "af38fe2f01d60e78455fd57e40bb9018d3d897a56848df318d3a9ae23ee98a1b"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yasuo",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "060ddad7fd6db676d203131dcfdacc6783c12850ea37b5a0b4795b09af0e05d7"
+        }
+      ]
+    },
+    "Yone": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "His own approach and return option let him threaten a target without requiring allied initiation. Misjudging the return window or enemy control can still punish the attempt.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The early-game section includes lane-rotation advice; that later-phase instruction is omitted from the early summary."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Yone",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7a36978c11212f6d28f904950cd9f52c989c711fb5e47fd4352e348c9d392c8d"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yone",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "721eadf9a2384d01e6115e12b4c846b66aa6f0c3e4ba3861cc741ec94beb5a5c"
+        }
+      ]
+    },
+    "Yorick": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Summoned pressure and strong isolated dueling let him threaten side objectives independently. Removing the Maiden or answering his pressure can still shut that route down.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Yorick",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "835a121dc32b0a30552b134a64b0ad6bda2e537be068d9d9a3b6d054a468aa8c"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Yorick",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "f78c8dbf1606bd1f5d4b7c7d06d03926d8537a7e0e6178e8f096ba3e002eeb5b"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yorick",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "6d6cba0ff677f4f74706e73dd31298e922012fec4fa423ad0ae50f2b314d0e4d"
+        }
+      ]
+    },
+    "Yunara": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "protection",
+        "coordination"
+      ],
+      "rationale": "Her damage plan needs safe positioning and an engaged lane partner. The guide explicitly requires a support who cooperates and highlights vulnerability to forced all-ins.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yunara",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "30df9e3765dab52a75c3b654ed31d639e10d1fda659177beb086680f8b119493"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yunara",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "e0fb5bb5e720a1fce3137e96ed081183f904d101c6371fd0645f1771bf4e8ff5"
+        }
+      ]
+    },
+    "Yuumi": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "protection",
+        "coordination"
+      ],
+      "rationale": "Her safety and main combat value are closely tied to an allied carry. Being separated from teammates is an explicit vulnerability, while her buffs need someone able to use them.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide has older body-blocking advice; tags use only carry support and anti-engage."
+      ],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yuumi",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "0fd3ba06aa9239c8d9c9a092699069d27ad2c20d596b6f6882b51861a240c442"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yuumi",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "39e97ce083081ef6f39ebf8d51cae05faa7ae8455b8d978e1bc0f52a7d1333f6"
+        }
+      ]
+    },
+    "Zaahen": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "His own all-in and side-lane dueling provide an independent route to pressure. Ranged disengage can still limit access, and passive recovery is not guaranteed in every attempt.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Zaahen",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "f954c105d742bea4214292f27e3b7aac1845f0cb04c764c026fb340aa9b2e446"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zaahen",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "2ff30318b3a0ea299d66f143647020098e42ee3e361d13a5e1385bf1f913e82b"
+        }
+      ]
+    },
+    "Zac": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "The tank initiation plan commits his position and supplies extended control. Allies need to follow before the entry becomes an isolated fight with no immediate escape.",
+      "condition": "Tank-oriented initiation plan.",
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zac",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a1c0d18fe437b142e996fa9259e7e417d81af9c5ded9cdd9b6d28c55aedc4224"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zac",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "01ff11fd4ca8bc6842c66edc242361cc4db1d01b2a75ce7793cbadb3ea6dcab9"
+        }
+      ]
+    },
+    "Zed": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "His own ranged pressure, assassination rotation and shadow movement support independent picks. Spending the shadow offensively or attacking protected targets can remove that freedom.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Zed",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "511909b70eb3cca43c35edd0bbc42f22b0a661f52359853d132e917bc0be01a6"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zed",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "67ef604db420bbb078147f648d6398d3770051da8a0164303d029f7a33edee00"
+        }
+      ]
+    },
+    "Zeri": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "Her escape tool and kiting give her more personal agency than a stationary damage plan. Maintaining extended damage still benefits from teammates controlling the approach to her.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide has older anti-shield and build advice; sustained fighting is cross-checked against Riot ultimate text."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Zeri",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "36d1aa5bc0c328c40fadf51181969fd63a1e473068a9acc769355fb58f9bbe47"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zeri",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "991f15e80e78f8c13bfb9eeb823fa4c663e49378678e8a642cb4999ae132088d"
+        }
+      ]
+    },
+    "Ziggs": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Ranged pressure and structure damage give him independent ways to create value. A forced close engagement becomes much harder once the defensive displacement has been spent.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ziggs",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "9311ef5f3170fd3d412c2f2f7f5dc13e36f96b5e7f686cadcda1de4051b24822"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ziggs",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "446415785eedb0dfc02bf475c91d5f1eea2b76c1ed45b8bda5cf21791549b452"
+        }
+      ]
+    },
+    "Zilean": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "His strongest utility preserves an allied damage dealer and changes their survival window. The team's response to that rescue and control is central to the support plan.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zilean",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7fc288f305c1d38c343e19855291ce07b4a6f8ff69de368a9cb73ff25d32e5d6"
+        }
+      ]
+    },
+    "Zoe": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Her own sleep-and-burst sequence can create picks. Limited escape from a committed return position makes allied space important when enemies can force an all-in.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7570670c8bdf54c7ead21d43b5a6677038a0019fd7129b8f70c7be340eda6967"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zoe",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "426e0e377869f450accc6f9e122948ebd3b9543b9f2b3b2b21cb0349af8b1ac5"
+        }
+      ]
+    },
+    "Zyra": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "Her plants and control supply independent damage and space. Limited mobility makes allied protection and quick follow-up more valuable once a close engagement begins.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Zyra",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "97073fb43041b1f2b788a0962ee5cdfcb14ee0529b913f4c48af56dbb19f86fe"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zyra",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "5a3175ec903c73dd3af848bcbf08ee47cf04b89172df53b5bbe7e4e983ccfa58"
+        }
+      ]
+    }
+  }
+}

@@ -29,6 +29,32 @@ Cho'Gath is a Void creature whose consumption directly fuels bodily growth. Its 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · medium confidence.
+
+He can create catches and finish a target with Feast. Mobile opponents can kite him, increasing the value of allied control and follow-up in grouped fights.
+
+Cooperation needs: Allied initiation or control, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/chogath/guide/top) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Objective taking | primary | Reserve Feast to help finish a contested Dragon or Baron. | — |
+| Pick setup | secondary | Catch an exposed enemy with ranged crowd control before objectives. | — |
+| Initiation | secondary | Use a ranged knockup to initiate a fight that allies can follow. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/chogath/guide/top) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

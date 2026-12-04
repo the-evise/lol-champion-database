@@ -29,6 +29,31 @@ Mel is a politically skilled Medarda heir whose encounter with the Black Rose re
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+Her own ranged damage and reflected-damage window provide some autonomy. Limited mobility makes allied protection valuable when opponents can force a close engagement.
+
+Cooperation needs: Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/mel/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Ranged pressure | primary | Use ranged spell pressure to reduce enemy health before a gank or fight. | — |
+| Pick setup | secondary | Group with allies to punish an opponent who has moved away from their team. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/mel/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

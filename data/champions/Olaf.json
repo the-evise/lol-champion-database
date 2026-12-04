@@ -299,6 +299,85 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "backline_access",
+      "tags": [
+        "backline_access",
+        "sustained_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "backline_access",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the anti-control ultimate window to reach an enemy carry.",
+          "source_id": "mobalytics:combat:Olaf",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/olaf/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "74e32a2b8f2cc37780708d62f4e2534fa13e3690f121697b0d929b05f6b59781",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Chase an opponent and keep fighting through a sustained close-range duel.",
+          "source_id": "mobalytics:combat:Olaf",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/olaf/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e4253b78f780dba0ec0f1c3a7a2d1f6a38f1eb8f407c94fc266ceb9594df5ef6",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Strong dueling and a control-resistant commitment window let him fight without constant allied initiation. Ranged kiting can still make target access harder.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Olaf",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e4253b78f780dba0ec0f1c3a7a2d1f6a38f1eb8f407c94fc266ceb9594df5ef6",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/olaf/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Olaf",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "2d32c60b3feca4eaa82b80690b632f1d400c009b97c8ac9f0042d472132c5e5b",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/olaf/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

@@ -341,6 +341,109 @@
         "The guide attributes healing to W imprecisely; the tag uses only the broad ultimate sustain pattern."
       ],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "sustained_damage",
+      "tags": [
+        "sustained_damage",
+        "pick_setup",
+        "vision_information"
+      ],
+      "contributions": [
+        {
+          "tag": "sustained_damage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use regeneration and the ultimate to remain dangerous in a close, continuing fight.",
+          "source_id": "mobalytics:combat:Swain",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/swain/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5930665b86a5dfd9bc75fdb6afead86c35e20d6645d070ef15390c7fa75a9cee",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Extend allied crowd control and pull an exposed enemy closer.",
+          "source_id": "mobalytics:combat:Swain",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/swain/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "c86f82aa8c26577981213cb195bf9f89ffb8a3f0cafd5d24c2ea94116191a37d",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "vision_information",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Scout contested space with W before teammates risk entering it.",
+          "source_id": "mobalytics:combat:Swain",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/swain/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "f69ff43595b4d22243d35a246fde4677aab9e25434f3483e06ff5081b2f1cec1",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [
+        "The guide attributes healing to W imprecisely; the tag uses only the broad ultimate sustain pattern."
+      ],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "His own catch and ultimate sustain let him remain active in a fight. Allies still improve the conversion of a close-range catch into a larger team advantage.",
+      "condition": null,
+      "context_notes": [
+        "The guide's imprecise claim about W healing is excluded."
+      ],
+      "source_quality_notes": [
+        "The guide attributes healing to W imprecisely; the tag uses only the broad ultimate sustain pattern."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Swain",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5930665b86a5dfd9bc75fdb6afead86c35e20d6645d070ef15390c7fa75a9cee",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/swain/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Swain",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "c86f82aa8c26577981213cb195bf9f89ffb8a3f0cafd5d24c2ea94116191a37d",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/swain/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

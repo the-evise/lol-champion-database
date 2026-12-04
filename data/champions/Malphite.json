@@ -301,6 +301,106 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "frontline",
+        "burst_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Start a fight by reaching and disrupting an immobile enemy carry.",
+          "source_id": "mobalytics:combat:Malphite",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/malphite/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ba712c350972c9b2f26c17f3f04cc9b4a69b177c3d3fbc0f7761f5ff3bfa6492",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Absorb pressure for teammates before and after the ultimate initiation.",
+          "source_id": "mobalytics:combat:Malphite",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/malphite/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "f18337e347f84b9391807c4b61a1815efa4322bc3adb70e6c6321926a6b44fee",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": "AP-oriented build.",
+          "mechanism": null,
+          "evidence": "An AP-oriented build turns the ultimate opening into concentrated carry damage.",
+          "source_id": "mobalytics:combat:Malphite",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/malphite/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ba712c350972c9b2f26c17f3f04cc9b4a69b177c3d3fbc0f7761f5ff3bfa6492",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "The tank-oriented plan creates a fight opening and absorbs pressure for teammates. Allied damage must use that window; an AP burst build changes that balance.",
+      "condition": "Tank-oriented teamfight plan.",
+      "context_notes": [
+        "The rating is not an unconditional claim about an AP assassination build."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Malphite",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "f18337e347f84b9391807c4b61a1815efa4322bc3adb70e6c6321926a6b44fee",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/malphite/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Malphite",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ba712c350972c9b2f26c17f3f04cc9b4a69b177c3d3fbc0f7761f5ff3bfa6492",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/malphite/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

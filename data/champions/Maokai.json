@@ -307,6 +307,120 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "peel",
+        "frontline",
+        "vision_information"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Start a fight from range or outside vision with the ultimate.",
+          "source_id": "mobalytics:combat:Maokai",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/maokai/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "bdf81d4700b3e286d88df6a2c6fb0e75a9368bca0234bbd4d76c2f25c66aa54e",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use layered crowd control to keep enemies away from allied carries.",
+          "source_id": "mobalytics:combat:Maokai",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/maokai/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "28eb041f071bd06e67f39faf494682f38e66ab753a9cabd89a5e291bf558badd",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Occupy the front of a fight while crowd control protects allied carries.",
+          "source_id": "mobalytics:combat:Maokai",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/maokai/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "28eb041f071bd06e67f39faf494682f38e66ab753a9cabd89a5e291bf558badd",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "vision_information",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use saplings to obtain information and control likely brush approaches.",
+          "source_id": "mobalytics:combat:Maokai",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/maokai/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4d6810006778ad0b5a503db37ccdb6daae31b9123ceb789954cf32b9758da009",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "In the reviewed support role, his control and frontline mainly create time for allied carries. Their damage and response convert the catch into an advantage.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Maokai",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "28eb041f071bd06e67f39faf494682f38e66ab753a9cabd89a5e291bf558badd",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/maokai/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Maokai",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4d6810006778ad0b5a503db37ccdb6daae31b9123ceb789954cf32b9758da009",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/maokai/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

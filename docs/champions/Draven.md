@@ -29,6 +29,31 @@ Draven found the recognition he wanted in Noxian arenas rather than conventional
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · bottom guide · high confidence.
+
+He has substantial independent dueling damage. In grouped fights, the guide asks him to let teammates engage while he maintains attacks and axe positioning.
+
+Cooperation needs: Allied initiation or control, Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/draven/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep attacking and collecting axes while kiting the nearest threat. | — |
+| Siege pressure | secondary | Move a won lane advantage toward the next tower with allied pressure. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/draven/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

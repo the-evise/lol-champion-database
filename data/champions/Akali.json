@@ -320,6 +320,112 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "backline_access",
+      "tags": [
+        "backline_access",
+        "burst_damage",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "backline_access",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Threaten enemy carries with her approach so they cannot freely enter the fight.",
+          "source_id": "mobalytics:combat:Akali",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/akali/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "278186118c0453db123067db12ef2c28d638af57619c49d20a13d20084f93669",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use assassination windows to remove vulnerable carries before being controlled.",
+          "source_id": "mobalytics:combat:Akali",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/akali/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "c30620616b6ae047fcffba9e71c6bcaecee9fcaf60191680d0da6c5046f1708c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Hunt squishy enemies travelling without their team.",
+          "source_id": "mobalytics:combat:Akali",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/akali/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "c30620616b6ae047fcffba9e71c6bcaecee9fcaf60191680d0da6c5046f1708c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "She can hunt isolated targets and use her own mobility to escape. Grouped fights require careful entry timing rather than guaranteed allied setup.",
+      "condition": null,
+      "context_notes": [
+        "Heavy crowd control makes independent entry less reliable."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Akali",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "c30620616b6ae047fcffba9e71c6bcaecee9fcaf60191680d0da6c5046f1708c",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/akali/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Akali",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "21ea840d9418e4932d28dcf00762a2eaba7c18e0b831dacf30ff235a793773e6",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/akali/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Akali",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "0381e43ae6150489a2d8f9d3616c6aabfa1589b95bded4165a0f78e4476437f9",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/akali/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

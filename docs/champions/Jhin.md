@@ -29,6 +29,31 @@ Jhin treats carefully arranged murders as artistic performances. Released from i
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · medium confidence.
+
+His limited mobility and stationary ultimate make safe damage windows dependent on allied space. Teammates also help keep durable threats away from him.
+
+Cooperation needs: Allied space or protection, Allied initiation or control.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/jhin/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Extend allied crowd control to catch and finish an exposed target. | — |
+| Burst damage | secondary | Concentrate passive-enhanced damage onto a squishy opponent. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/jhin/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

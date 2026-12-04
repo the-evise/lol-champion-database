@@ -29,6 +29,31 @@ Universe describes Shaco as an enchanted royal plaything corrupted by magic and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · jungle guide · medium confidence.
+
+An evasive approach, traps and an isolated-pick plan let him create opportunities independently. Enemy control and durable targets can limit that plan.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/shaco/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Exploit vision gaps to catch an exposed opponent before an objective. | — |
+| Area control | secondary | Use boxes and the clone to punish enemy approaches and reckless pursuit. | More prominent with an AP-oriented trap setup. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/shaco/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

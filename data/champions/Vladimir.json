@@ -310,6 +310,110 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "sustained_damage",
+        "backline_access"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use an ultimate-enabled spell combination to threaten clustered opponents.",
+          "source_id": "mobalytics:combat:Vladimir",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vladimir/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "c803a76d82d04d386b1488d853ba6cb6f52420d47f0c2f53671d72323bf9fb37",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use repeated healing to keep contributing through a continuing fight.",
+          "source_id": "mobalytics:combat:Vladimir",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vladimir/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "ff8ba04fb90ed69fde1e0c54e00b379465c0d34bd3b9ad5a60b217c01d7e4f93",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Approach from a flank to threaten vulnerable high-priority enemies behind the frontline.",
+          "source_id": "mobalytics:combat:Vladimir",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vladimir/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "453d2b162e1ed42523a101de22b7c44e1b02e9f1c7b9ee5435cc23a106f51aed",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Self-healing, concentrated damage and a defensive escape window support an independent game plan. Correct cooldown use and enemy healing reduction still determine whether it works.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Vladimir",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "ff8ba04fb90ed69fde1e0c54e00b379465c0d34bd3b9ad5a60b217c01d7e4f93",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vladimir/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Vladimir",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6f127bcc8de136697c8748a647dc5504d59e053ac2a83822583da59734b65458",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vladimir/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Vladimir",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "e2b763097b6d759c710fa1f95539bec4d4b078e3c32e05e7abbac276c6496cb7",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vladimir/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

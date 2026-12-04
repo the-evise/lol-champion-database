@@ -29,6 +29,31 @@ Zilean tried to save Icathia through time magic and now searches across possible
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+His strongest utility preserves an allied damage dealer and changes their survival window. The team's response to that rescue and control is central to the support plan.
+
+Cooperation needs: Teammates supplying damage, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zilean/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Allied support | primary | Use revival and movement support to preserve an allied carry. | — |
+| Pick setup | secondary | Slow an exposed target to set up a double-bomb catch. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zilean/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

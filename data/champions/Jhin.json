@@ -333,6 +333,88 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "bottom",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "burst_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Extend allied crowd control to catch and finish an exposed target.",
+          "source_id": "mobalytics:combat:Jhin",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jhin/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "a7bc4418ce340f93b11ae98d45fa8f4e196ff9f041a80f614e44c08d1a1a53d4",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Concentrate passive-enhanced damage onto a squishy opponent.",
+          "source_id": "mobalytics:combat:Jhin",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jhin/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "c2c54209e1f7528b8c47478178ba326f94584f4ed4a380608c120dd6b2b154b0",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "His limited mobility and stationary ultimate make safe damage windows dependent on allied space. Teammates also help keep durable threats away from him.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Jhin",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "854987d910bb2f28e4f6fc46045fd17f4ee719c5ca1cb1897fc355aea3c53c3a",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jhin/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Jhin",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "5551aa9d13e9266689e371b60dc09f4ac51e277516058fd5829a569f715552c8",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jhin/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

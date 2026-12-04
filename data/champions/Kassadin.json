@@ -285,6 +285,85 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a mobility window to concentrate damage on a mispositioned enemy.",
+          "source_id": "mobalytics:combat:Kassadin",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kassadin/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6a8ff62d8f1bc0bd2d3bcc0d8fa48a603aa04a8f90bacb0334c80b6704c85eb7",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to catch exposed opponents before a larger fight.",
+          "source_id": "mobalytics:combat:Kassadin",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kassadin/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "595edfccab23bbcc299d3ca1491f8cfd099a69c079b85be5d3771d6fae059dca",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "After unlocking mobility, he can create burst picks and leave danger himself. Early vulnerability changes the timing of that independence rather than making allied setup permanently necessary.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kassadin",
+          "source_locator": "Power Spikes > Late game > paragraph 3",
+          "source_evidence_sha256": "d564696a2af5663ad339cd49f289537cdec64765797536d63e8c0fab420bb594",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kassadin/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kassadin",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "4eebc4fcfa99a4aefcd528b0a049b2994cd2c7b78923c7b595542a9799ff4fbb",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kassadin/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

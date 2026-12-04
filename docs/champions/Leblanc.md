@@ -29,6 +29,33 @@ LeBlanc is a longstanding manipulator associated with the Black Rose. Her duplic
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · medium confidence.
+
+A personal gap closer, return option and burst trades let her create picks independently. She still needs a viable damage lead and cannot ignore coordinated control.
+
+Cooperation needs: Comparatively independent default plan.
+
+Mechanical difficulty is assessed separately from this rating.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/leblanc/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Punish isolated opponents through an ambush rather than a frontal fight. | — |
+| Burst damage | secondary | Use a brief spell combination to heavily damage a target before disengaging. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/leblanc/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

@@ -325,6 +325,104 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "area_control",
+      "tags": [
+        "area_control",
+        "ranged_pressure",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "area_control",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Make brush approaches and lane space dangerous without standing close to enemies.",
+          "source_id": "mobalytics:combat:Zyra",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zyra/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "97073fb43041b1f2b788a0962ee5cdfcb14ee0529b913f4c48af56dbb19f86fe",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use repeated spell and plant pressure to wear opponents down in lane.",
+          "source_id": "mobalytics:combat:Zyra",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zyra/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "97073fb43041b1f2b788a0962ee5cdfcb14ee0529b913f4c48af56dbb19f86fe",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a root opening to expose several enemies to allied follow-up.",
+          "source_id": "mobalytics:combat:Zyra",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zyra/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "9b6421d27104df53c35fe982662e693446072dfd5a0ccfb86abcc03291f1cf90",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "Her plants and control supply independent damage and space. Limited mobility makes allied protection and quick follow-up more valuable once a close engagement begins.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Zyra",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "97073fb43041b1f2b788a0962ee5cdfcb14ee0529b913f4c48af56dbb19f86fe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zyra/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zyra",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "5a3175ec903c73dd3af848bcbf08ee47cf04b89172df53b5bbe7e4e983ccfa58",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zyra/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

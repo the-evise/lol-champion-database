@@ -260,6 +260,72 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "bottom",
+      "primary": "sustained_damage",
+      "tags": [
+        "sustained_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "sustained_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Maintain stacked-Q attack pressure during team fights while allies protect her position.",
+          "source_id": "mobalytics:combat:Yunara",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yunara/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 1",
+          "source_evidence_sha256": "9c3a8968319836c69b0bacc8f7e59d065cf0843fe30705bf4f9656844c1b12d4",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "protection",
+        "coordination"
+      ],
+      "rationale": "Her damage plan needs safe positioning and an engaged lane partner. The guide explicitly requires a support who cooperates and highlights vulnerability to forced all-ins.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yunara",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "30df9e3765dab52a75c3b654ed31d639e10d1fda659177beb086680f8b119493",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yunara/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yunara",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "e0fb5bb5e720a1fce3137e96ed081183f904d101c6371fd0645f1771bf4e8ff5",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yunara/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

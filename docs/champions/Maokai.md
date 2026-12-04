@@ -29,6 +29,33 @@ Maokai survived the catastrophe that transformed his homeland through life-givin
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+In the reviewed support role, his control and frontline mainly create time for allied carries. Their damage and response convert the catch into an advantage.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/maokai/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Start a fight from range or outside vision with the ultimate. | — |
+| Peel and disengage | secondary | Use layered crowd control to keep enemies away from allied carries. | — |
+| Frontline | secondary | Occupy the front of a fight while crowd control protects allied carries. | — |
+| Vision and information | secondary | Use saplings to obtain information and control likely brush approaches. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/maokai/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

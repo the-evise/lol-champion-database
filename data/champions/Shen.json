@@ -342,6 +342,120 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "peel",
+        "side_lane_pressure",
+        "initiation"
+      ],
+      "contributions": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to protect a threatened teammate and join their fight.",
+          "source_id": "mobalytics:combat:Shen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shen/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "3c5a8be97ad9b292d6c851deb0dc6a474b31997aaef7998460dea85e6a5ec548",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Block attack pressure and use crowd control to protect a carry.",
+          "source_id": "mobalytics:combat:Shen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shen/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "ff8278adcac26ad4ddda0af22a2b41431c66b396a96a4fa398f2753bf38f639f",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Maintain side-lane pressure while keeping the ultimate available to assist an ally.",
+          "source_id": "mobalytics:combat:Shen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shen/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "e055171913f297af5d4e99f8dec97dfb64c63ef4d909e34672d68ee2ebfa2d5c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch opponents with a taunt so teammates can follow the opening.",
+          "source_id": "mobalytics:combat:Shen",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shen/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e13804e553c03fa2c41e992f617c2d7dd3295858f875aecc725dad62b1abefb2",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "Personal defensive tools and side pressure provide autonomy. His global protection plan gains value when a teammate is positioned to use the rescue and continue fighting.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Shen",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "ff8278adcac26ad4ddda0af22a2b41431c66b396a96a4fa398f2753bf38f639f",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shen/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Shen",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "3c5a8be97ad9b292d6c851deb0dc6a474b31997aaef7998460dea85e6a5ec548",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shen/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

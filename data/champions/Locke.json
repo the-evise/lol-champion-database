@@ -281,6 +281,73 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Hunt vulnerable enemies travelling without teammates.",
+          "source_id": "mobalytics:combat:Locke",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/locke/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5faaca02aaf0e441fff2cdc746f7ecf55216dd20e6367961413b203cfa614a85",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [
+        "The guide provides limited explicit team-job detail; only directly supported contributions are retained."
+      ],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "low",
+      "needs": [],
+      "rationale": "The available guide emphasises solo duels and catching exposed targets. That supports an independent baseline, while broader teamfight dependence remains less clearly documented.",
+      "condition": null,
+      "context_notes": [
+        "Provisional: the guide provides limited explicit detail about cooperation demands."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Locke",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "4016deb40fb5528d73ef51b71036a158192e2384bfee52a32a64fa62f9ea3169",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/locke/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Locke",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5faaca02aaf0e441fff2cdc746f7ecf55216dd20e6367961413b203cfa614a85",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/locke/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

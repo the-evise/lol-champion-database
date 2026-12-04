@@ -334,6 +334,103 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "burst_damage",
+        "backline_access"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch exposed enemies with Charm and use mobility to reach them.",
+          "source_id": "mobalytics:combat:Ahri",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ahri/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "24f0fa7a7f1fa43cf83dffd7bd244fa2b6f9502a50f8359f42297aec438d3ef0",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Ambush a vulnerable target and follow Charm with concentrated damage.",
+          "source_id": "mobalytics:combat:Ahri",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ahri/guide",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "602ee7f6b8227c289f87a1cf4d7270b27b81bd5704489ca8a0ae149e18c42abb",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Approach from a flank to threaten a carry behind the frontline.",
+          "source_id": "mobalytics:combat:Ahri",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ahri/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "83dc0e86e1531c48d33bdf8b00cf42520085abd5acf50cca05c83a2233c59e25",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "Charm creates her own pick opportunities, and the ultimate helps her disengage after an attempt. She does not need constant allied initiation to act.",
+      "condition": null,
+      "context_notes": [
+        "Ultimate availability changes how safely she can play."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ahri",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "24f0fa7a7f1fa43cf83dffd7bd244fa2b6f9502a50f8359f42297aec438d3ef0",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ahri/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Ahri",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "644c0f0a848acbd95005e440ecaf9192897f0aee0e3adf0f34c81673c11ced28",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ahri/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

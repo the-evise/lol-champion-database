@@ -29,6 +29,34 @@ Sejuani leads the Winter's Claw through conditions she sees as a continuous figh
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · jungle guide · medium confidence.
+
+The tank control plan creates time for allied damage rather than finishing every target herself. Teammates need to follow the initiation or the extended control.
+
+Cooperation needs: Teammates supplying damage, Allied response to a commitment or catch.
+
+Scope: Tank-oriented control plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/sejuani/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Open a fight with ranged or close crowd control for allied follow-up. | — |
+| Frontline | secondary | Absorb incoming pressure while preserving room for allied damage dealers. | — |
+| Peel and disengage | secondary | Hold frontline space and disrupt enemies threatening allied carries. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/sejuani/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

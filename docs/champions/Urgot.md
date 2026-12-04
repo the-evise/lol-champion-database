@@ -29,6 +29,32 @@ Betrayal sent a Noxian executioner into Zaun's prison mines, where he developed 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · medium confidence.
+
+His damage and finishing threat support independent side pressure. The guide shifts his later grouped plan toward protecting allied carries and explicitly warns that he cannot win alone if they die.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/urgot/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep circling a target to apply repeated passive and attack damage. | — |
+| Area control | secondary | Threaten the space between enemy lines so they cannot freely fight together. | — |
+| Side-lane pressure | secondary | Threaten side objectives between major teamfight windows. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/urgot/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

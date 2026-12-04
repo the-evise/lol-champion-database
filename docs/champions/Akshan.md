@@ -29,6 +29,33 @@ Akshan is a vigilante whose fighting style combines stealth with conspicuous bra
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · medium confidence.
+
+Camouflage, mobility and brief attack exchanges let him choose his own roaming opportunities. Allied crowd control can improve the follow-up without defining the whole plan.
+
+Cooperation needs: Comparatively independent default plan.
+
+Grouped enemy teams reduce the opportunities available to him.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/akshan/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Roam under camouflage and attack vulnerable opponents in other lanes. | — |
+| Allied support | secondary | Takedowns can bring fallen teammates back and change the team's available numbers. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/akshan/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

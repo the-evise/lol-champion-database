@@ -316,6 +316,96 @@
         "Older E charge advice was excluded; area control is supported by Riot ability text."
       ],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "sustained_damage",
+      "tags": [
+        "sustained_damage",
+        "area_control"
+      ],
+      "contributions": [
+        {
+          "tag": "sustained_damage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Stay alive through team fights to keep applying Q damage.",
+          "source_id": "mobalytics:combat:AurelionSol",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aurelionsol/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "61ae30f01aade480c4e21ee48f67fb30b5befdbe45088171110fb88956ff6958",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "area_control",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate's area control to disrupt groups and restrict their approach.",
+          "source_id": "riot:AurelionSol",
+          "source_name": "Riot Games",
+          "source_url": "https://www.leagueoflegends.com/en-us/champions/aurelionsol/",
+          "source_locator": "Page text > paragraph 3",
+          "source_evidence_sha256": "253a017e30e12f55178a06955523784a5ae4bf548cf70f29a3de248433f3973d",
+          "source_reviewed_at": "2026-12-02",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [
+        "The guide mixes current stacking references with potentially older ability advice; the summary omits ability-specific claims.",
+        "Older E charge advice was excluded; area control is supported by Riot ability text."
+      ],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "low",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "He supplies sustained damage and area utility from a grouped position. Allies occupying the front of the fight help him remain alive long enough to keep casting.",
+      "condition": null,
+      "context_notes": [
+        "Provisional: the guide mixes current stacking references with older ability advice."
+      ],
+      "source_quality_notes": [
+        "The guide mixes current stacking references with potentially older ability advice; the summary omits ability-specific claims.",
+        "Older E charge advice was excluded; area control is supported by Riot ability text."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:AurelionSol",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "81b35b2fcf2e4be5db180514f28ad0cc0ce10b7ccb4f654692ef52991cdc04a5",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aurelionsol/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:AurelionSol",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "61ae30f01aade480c4e21ee48f67fb30b5befdbe45088171110fb88956ff6958",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aurelionsol/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

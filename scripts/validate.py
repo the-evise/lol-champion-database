@@ -2,6 +2,8 @@
 """Validate shipped content and cross-file consistency; no network required."""
 import collections,csv,json,pathlib,sqlite3,sys
 from combat_patterns import build_profiles as build_combat_profiles
+from teammate_dependence import build_profiles as build_dependence_profiles
+from team_contributions import build_profiles as build_team_profiles
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 records=json.loads((ROOT/'data/champions.json').read_text());report=json.loads((ROOT/'data/coverage.json').read_text());sources=json.loads((ROOT/'data/sources.json').read_text())['sources'];source_ids={s['id'] for s in sources}
 errors=[]
@@ -9,11 +11,19 @@ def check(ok,message):
  if not ok:errors.append(message)
 ids=[c['id'] for c in records];check(len(ids)==len(set(ids)),'Duplicate champion IDs');check(len(records)==report['champion_count'],'Coverage count differs');check(len({c['riot_id'] for c in records})==len(records),'Duplicate Riot IDs')
 role_counts=collections.Counter()
+dependence_profiles=build_dependence_profiles()['champions']
+check(set(dependence_profiles)==set(ids),'Dependence coverage differs from roster')
+check(json.loads((ROOT/'data/champion_teammate_dependence.json').read_text())['champions']==dependence_profiles,'Dependence export is stale')
+team_profiles=build_team_profiles()['champions']
+check(set(team_profiles)==set(ids),'Team contribution coverage differs from roster')
+check(json.loads((ROOT/'data/champion_team_contributions.json').read_text())['champions']==team_profiles,'Team contribution export is stale')
 combat_profiles=build_combat_profiles()['champions']
 check(set(combat_profiles)==set(ids),'Combat profile coverage differs from roster')
 check(json.loads((ROOT/'data/champion_combat_patterns.json').read_text())['champions']==combat_profiles,'Combat domain export is stale')
 for c in records:
  id=c['id'];g=c['gameplay'];l=c['lore'];a=c['analysis']
+ check(g.get('teammate_dependence')==dependence_profiles.get(id),f'{id}: dependence missing or stale')
+ check(g.get('team_contributions')==team_profiles.get(id),f'{id}: team contributions missing or stale')
  check(g.get('combat_patterns')==combat_profiles.get(id),f'{id}: combat profile missing or stale')
  check(json.loads((ROOT/f'data/champions/{id}.json').read_text())==c,f'{id}: individual/aggregate mismatch')
  check((ROOT/f'docs/champions/{id}.md').exists(),f'{id}: missing dossier')

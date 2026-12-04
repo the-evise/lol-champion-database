@@ -308,6 +308,104 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "area_control",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use accumulated damage and a spell combination to remove a vulnerable target.",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/veigar/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "8a877f5dd31fd4e2235ad9a85dd121fcc776ce88f360b4847c6131c2bc255422",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "area_control",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Threaten clustered enemies and choke points with the cage.",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/veigar/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "dab3d4ebd08b17861e8e00e74a7921aa876731ab21cbeb6f63c38a9edf627834",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the cage to catch an opponent before a larger objective fight.",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/veigar/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "c72121de1a6d4f05c38d13b9262dae5d852edfb194195d25afbf98457d8dfcda",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "His own cage and burst can create a catch without allied initiation. Long defensive cooldowns leave windows where allied protection is needed to keep him alive.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "8a877f5dd31fd4e2235ad9a85dd121fcc776ce88f360b4847c6131c2bc255422",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/veigar/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Veigar",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "8960762969a6d4a7d71f1dd8120d3c4a27fa52d31004cfbb3256f1ea46d7dd46",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/veigar/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

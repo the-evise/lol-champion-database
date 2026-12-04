@@ -29,6 +29,32 @@ Udyr experiences and channels the spirits of the Freljord. He works to retain hi
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · jungle guide · medium confidence.
+
+Dueling and efficient objective taking give him meaningful independent actions. Spending his main control or movement window can still leave him vulnerable to coordinated punishment.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/udyr/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Stay close to an opponent and maintain pressure through a sustained duel. | — |
+| Pick setup | secondary | Use movement and a stun to catch an exposed priority target. | — |
+| Objective taking | secondary | Use efficient objective damage to threaten an early Dragon window. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/udyr/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

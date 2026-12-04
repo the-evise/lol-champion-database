@@ -280,6 +280,105 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "area_control",
+      "tags": [
+        "area_control",
+        "ranged_pressure",
+        "siege_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "area_control",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Make confined fights dangerous through W and ultimate placement.",
+          "source_id": "mobalytics:combat:Viktor",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viktor/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "5b6c16198ab16bd352a41f0998be157928318dd2a4a1bf8615e3c689a0c5682c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use ranged spell pressure to force enemies away before a larger fight.",
+          "source_id": "mobalytics:combat:Viktor",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viktor/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "526da4e6e6e6278d5dd3ccf8c244d07ae3a4abc2b0e0e1387fa6c51c4fa70908",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "siege_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Clear waves and apply ranged pressure to support a siege or hold a structure.",
+          "source_id": "mobalytics:combat:Viktor",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viktor/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "717e4a1687313fb8b7d2792e9e90c2a766face56806e428fdad139d474dd0b15",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Wave pressure and damage let him create value independently. Once his main defensive control is spent, allied protection matters more against flanks and hard engagements.",
+      "condition": null,
+      "context_notes": [
+        "Old upgrade terminology in the guide is excluded from the rating."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Viktor",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "526da4e6e6e6278d5dd3ccf8c244d07ae3a4abc2b0e0e1387fa6c51c4fa70908",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viktor/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Viktor",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "9209a73e6a0e136c599dc38851e1659a0f353e44f7b2d28a1090702d7b896ddb",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viktor/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

@@ -29,6 +29,32 @@ Riven earned status as a Noxian soldier before the Ionian campaign destroyed her
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Mobility, personal control and a finishing ultimate give her independent dueling and pick options. Being locked down can still prevent any escape sequence.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/riven/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Use a mobile flank to threaten enemies behind the initial frontline. | — |
+| Burst damage | secondary | Combine damage and the ultimate execute during a brief finishing window. | — |
+| Side-lane pressure | secondary | Apply pressure to side objectives between grouped team fights. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/riven/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

@@ -300,6 +300,81 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Commit a gank and lock down an overextended target for allied follow-up.",
+          "source_id": "mobalytics:combat:JarvanIV",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jarvaniv/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "c2fb8b69e41a8622b16fef763a14801a01d55df5584ad19c9d2f2c049e73cc9f",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch an exposed enemy before securing a nearby objective.",
+          "source_id": "mobalytics:combat:JarvanIV",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jarvaniv/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "66789c7379d6c3bba73b467c0fb3d03be2b5de55edd9f41733ddb4e0c37684cc",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "His engagement plan commits him to a fight that allies must be ready to join. The guide explicitly warns that entering without their response can get him killed.",
+      "condition": "Engage-oriented jungle game plan.",
+      "context_notes": [
+        "Damage-focused builds alter his own output and durability."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:JarvanIV",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "ed9764c5bea9b7efe0b413229cc6c8708989448f0d4912e58a0054d44e526b34",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jarvaniv/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

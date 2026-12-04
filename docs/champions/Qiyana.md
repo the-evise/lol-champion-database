@@ -29,6 +29,31 @@ As the youngest royal heir in Ixaocan, Qiyana seeks authority beyond her positio
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · jungle guide · medium confidence.
+
+Her own burst, control and mobility can create an isolated kill opportunity. A grouped ultimate is stronger when the team uses the opening, without being her only route to impact.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/qiyana/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Concentrate a spell combo onto a vulnerable enemy carry. | — |
+| Initiation | secondary | Use terrain and a multi-target ultimate to turn a grouped fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/qiyana/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

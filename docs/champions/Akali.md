@@ -29,6 +29,34 @@ Akali left the Kinkou because she chose direct action over the order's approach 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · medium confidence.
+
+She can hunt isolated targets and use her own mobility to escape. Grouped fights require careful entry timing rather than guaranteed allied setup.
+
+Cooperation needs: Comparatively independent default plan.
+
+Heavy crowd control makes independent entry less reliable.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/akali/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Threaten enemy carries with her approach so they cannot freely enter the fight. | — |
+| Burst damage | secondary | Use assassination windows to remove vulnerable carries before being controlled. | — |
+| Pick setup | secondary | Hunt squishy enemies travelling without their team. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/akali/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

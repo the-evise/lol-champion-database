@@ -29,6 +29,31 @@ A former asylum patient, Mundo now imitates the abusive medical practices once u
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Regeneration and durable frontline pressure let him keep acting without constant allied setup. Ranged opponents and healing reduction can narrow that independence.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/drmundo/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Frontline | primary | Stand ahead of allies and absorb pressure with durability and regeneration. | — |
+| Backline access | secondary | Walk past the initial fight to disrupt an enemy backline that cannot stop him. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/drmundo/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

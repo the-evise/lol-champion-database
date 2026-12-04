@@ -29,6 +29,32 @@ Sett rose from participant to controller of Ionia's fighting pits. His capacity 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Dueling damage, regeneration and a defensive damage window allow independent side pressure. Allied access tools become more valuable when ranged opponents refuse close combat.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/sett/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Stay close and maintain Q-enhanced pressure through a prolonged exchange. | — |
+| Peel and disengage | secondary | Use the ultimate to remove an enemy tank from allied carries. | — |
+| Frontline | secondary | Use the defensive W window to absorb pressure during a close fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/sett/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

@@ -23,6 +23,8 @@ Each `data/champions/<DataDragonID>.json` is identical to its entry in the aggre
 | `gameplay.ratings` | Coarse Wiki-recorded ratings, not measurements of current win rate or mastery ceiling |
 | `gameplay.adaptive_damage_type_wiki` | Adaptive stat preference. Do not interpret as the champion's actual damage composition |
 | `gameplay.combat_patterns` | One reviewed guide-role profile with primary/secondary editorial tags, evidence, confidence, source locators and form/build conditions; see [combat definitions](COMBAT_PATTERNS.md). `tags` is a browsing union, not an unconditional quiz vector |
+| `gameplay.teammate_dependence` | Low/Medium/High ordinal editorial label for one guide role; separate confidence, cooperation needs, reason, conditions, context and fingerprinted source evidence. Not a percentage or current strength rating. See [rubric](TEAMMATE_DEPENDENCE.md) |
+| `gameplay.team_contributions` | One reviewed guide-role profile describing team jobs, primary/secondary emphasis, evidence, source review dates and conditions; objective taking distinguishes damage speed from finishing tools. See [team definitions](TEAM_CONTRIBUTIONS.md); the tag union is not a validated quiz vector |
 | `gameplay.base_stats_data_dragon` | Base values and per-level parameters as supplied by the static API |
 | `gameplay.abilities` | Passive and Q/W/E/R names, plus spell cooldown/cost/range arrays where supplied |
 | `analysis.central_motivation` | Editorial interpretation supported by the source-linked summary |

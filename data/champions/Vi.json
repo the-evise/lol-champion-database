@@ -325,6 +325,119 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "backline_access",
+        "peel",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Commit targeted lockdown to reach an important carry and enable allied damage.",
+          "source_id": "mobalytics:combat:Vi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vi/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "96e5657674e0c7fc225f199728dd3d16ec48f7eea151e7065130e0747f7914d8",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use targeted access to reach an important enemy carry through the initial fight.",
+          "source_id": "mobalytics:combat:Vi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vi/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "96e5657674e0c7fc225f199728dd3d16ec48f7eea151e7065130e0747f7914d8",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate defensively to remove a threat from allied carries.",
+          "source_id": "mobalytics:combat:Vi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vi/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "96e5657674e0c7fc225f199728dd3d16ec48f7eea151e7065130e0747f7914d8",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch an exposed opponent with Q and ultimate pressure.",
+          "source_id": "mobalytics:combat:Vi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vi/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "ae4b53bd1cc6c076599e3a39742598cb53cf59f7ac7898d988fb18fc1f820d15",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "She has meaningful independent dueling damage and targeted access. A deep commitment has little natural exit, so grouped entries need allies ready to act.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Vi",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0a078a76083d156c865e61aa546b4bfbb24311509be2d2b9300918688c2e36cb",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vi/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Vi",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "12f0a3c177bc605ee4b364810f7179e0206692b9e2a831dcb330680b81a2c309",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/vi/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

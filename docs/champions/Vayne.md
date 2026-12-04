@@ -29,6 +29,32 @@ After a demon killed her family, Vayne devoted herself to hunting monstrous thre
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · bottom guide · medium confidence.
+
+Personal movement, a dueling damage pattern and ultimate-assisted evasion support independent outplays. That freedom shrinks sharply when her ultimate is unavailable or control is layered.
+
+Cooperation needs: Comparatively independent default plan.
+
+The baseline assumes the normal ultimate-enabled fighting window, not every cooldown state.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/vayne/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Maintain repeated attacks and movement to win prolonged exchanges. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/vayne/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

@@ -29,6 +29,32 @@ Evelynn is a demon that takes an appealing human form to gain access to victims.
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · jungle guide · high confidence.
+
+An unseen approach, concentrated damage and an ultimate exit let her hunt isolated carries independently. Grouped targets and vision denial reduce those opportunities.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/evelynn/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Commit concentrated assassination damage to a vulnerable enemy carry. | — |
+| Pick setup | secondary | Approach unseen and punish enemies travelling alone. | — |
+| Backline access | secondary | Use an unseen approach to remove a carry before retreating with the ultimate. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/evelynn/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

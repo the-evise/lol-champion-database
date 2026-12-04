@@ -292,6 +292,103 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "side_lane_pressure",
+      "tags": [
+        "side_lane_pressure",
+        "sustained_damage",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Pressure a side lane and duel whoever attempts to stop the push.",
+          "source_id": "mobalytics:combat:Mordekaiser",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/mordekaiser/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "f954c105d742bea4214292f27e3b7aac1845f0cb04c764c026fb340aa9b2e446",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Stay close for a prolonged duel while shielding and healing sustain the fight.",
+          "source_id": "mobalytics:combat:Mordekaiser",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/mordekaiser/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "2576be611c57b9b944cc04a9c19f4b3f365b6fff462f51453cceb4a312d9ba43",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to isolate an important opponent into a duel.",
+          "source_id": "mobalytics:combat:Mordekaiser",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/mordekaiser/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e900d45fb64075e07ffb9453f160c2b133b2216ad7074ed7b139b3078e610da3",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Shielding, recovery and a forced isolated duel let him create a fighting plan without constant allied setup. He can also apply pressure away from the main group.",
+      "condition": null,
+      "context_notes": [
+        "The guide's inaccurate reference to healing reduction changing W damage is excluded."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Mordekaiser",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "fbe5d57ecc3504d85d0b13e195222d12e9dbce4b9e911bc1bb5115e63ee58eae",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/mordekaiser/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Mordekaiser",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e900d45fb64075e07ffb9453f160c2b133b2216ad7074ed7b139b3078e610da3",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/mordekaiser/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

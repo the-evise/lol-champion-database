@@ -16,6 +16,9 @@ jobs:
       - run: python scripts/build_web.py
       - run: node --check web/app.js
       - run: node --check web/skins.js
+      - run: node tests/test_combat_web.js
+      - run: node tests/test_team_web.js
+      - run: node tests/test_dependence_web.js
       - run: python scripts/validate_skins.py
       - uses: actions/upload-artifact@v4
         with:

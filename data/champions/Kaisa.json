@@ -301,6 +301,104 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "bottom",
+      "primary": "sustained_damage",
+      "tags": [
+        "sustained_damage",
+        "backline_access",
+        "burst_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "sustained_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Maintain attack damage while kiting the nearest available target.",
+          "source_id": "mobalytics:combat:Kaisa",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kaisa/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "7d4349b0b5a80f824b7944e2800b6e2970d482019497cf5d8804e5a69e5f1a2b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Join a favourable opening with the ultimate to finish an exposed priority target.",
+          "source_id": "mobalytics:combat:Kaisa",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kaisa/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4e0787d3e453c161bacafa66ec463af26f8f71c1b6f7750b8f72ca77ca671276",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Concentrate Q onto an isolated opponent without nearby minions.",
+          "source_id": "mobalytics:combat:Kaisa",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kaisa/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "b259d8417bb73009d277d2301464bf54b7447dbd25bf773a7ec55e67299531d6",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "Her mobility can let her operate independently while the support roams. That freedom narrows when she falls behind or commits into enemies without safe protection.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kaisa",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4e0787d3e453c161bacafa66ec463af26f8f71c1b6f7750b8f72ca77ca671276",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kaisa/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kaisa",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "83f5fed5a98ed1f745b1b805a6ab0a34758bb50686ffa173f94bf3ee20b30a0f",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kaisa/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

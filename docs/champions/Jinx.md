@@ -29,6 +29,30 @@ Jinx uses weapons she builds herself to spread destruction through Piltover and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · medium confidence.
+
+Repeated damage and takedown bonuses need time to operate. Without a reliable escape, she relies heavily on teammates to stop threats reaching her before those windows develop.
+
+Cooperation needs: Allied space or protection, Allied initiation or control.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/jinx/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep attacking while takedown-triggered bonuses let her continue the fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/jinx/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

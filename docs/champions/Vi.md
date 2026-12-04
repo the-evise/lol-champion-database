@@ -29,6 +29,33 @@ Vi survived Zaun's streets and a long imprisonment before joining Piltover's Enf
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · medium confidence.
+
+She has meaningful independent dueling damage and targeted access. A deep commitment has little natural exit, so grouped entries need allies ready to act.
+
+Cooperation needs: Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/vi/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Commit targeted lockdown to reach an important carry and enable allied damage. | — |
+| Backline access | secondary | Use targeted access to reach an important enemy carry through the initial fight. | — |
+| Peel and disengage | secondary | Use the ultimate defensively to remove a threat from allied carries. | — |
+| Pick setup | secondary | Catch an exposed opponent with Q and ultimate pressure. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/vi/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

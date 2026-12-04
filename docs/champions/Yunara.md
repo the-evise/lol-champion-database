@@ -29,6 +29,30 @@ Yunara spent centuries in the spirit realm training with a Kinkou relic. Her com
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · high confidence.
+
+Her damage plan needs safe positioning and an engaged lane partner. The guide explicitly requires a support who cooperates and highlights vulnerability to forced all-ins.
+
+Cooperation needs: Allied space or protection, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/yunara/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Maintain stacked-Q attack pressure during team fights while allies protect her position. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/yunara/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

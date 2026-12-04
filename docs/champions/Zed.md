@@ -29,6 +29,32 @@ Zed founded the Order of Shadow to turn Ionian traditions into a force against i
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · medium confidence.
+
+His own ranged pressure, assassination rotation and shadow movement support independent picks. Spending the shadow offensively or attacking protected targets can remove that freedom.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zed/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Use a concentrated spell combination to heavily damage an exposed target. | — |
+| Pick setup | secondary | Ambush isolated opponents from an unexpected approach. | — |
+| Side-lane pressure | secondary | Maintain a side-lane threat while allies hold the centre of the map. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zed/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

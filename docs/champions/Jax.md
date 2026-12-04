@@ -29,6 +29,34 @@ The destruction of Icathia left Jax as the last surviving Kohari defender. Carry
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · high confidence.
+
+Dueling strength, side pressure and an escape route support an independent game plan. Allied coordination matters more when he chooses to leave that plan for a grouped fight.
+
+Cooperation needs: Comparatively independent default plan.
+
+Crowd control and coordinated collapses can still shut down a side-lane attempt.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/jax/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Side-lane pressure | primary | Draw defenders away from a grouped fight by persistently threatening a side lane. | — |
+| Sustained damage | secondary | Stay on a target long enough to build passive attack pressure. | — |
+| Initiation | secondary | Use a stun opening to let teammates commit onto the caught enemies. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/jax/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

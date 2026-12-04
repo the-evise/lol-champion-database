@@ -270,6 +270,104 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "frontline",
+      "tags": [
+        "frontline",
+        "pick_setup",
+        "initiation"
+      ],
+      "contributions": [
+        {
+          "tag": "frontline",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use defensive durability to occupy the front of the team's fight.",
+          "source_id": "mobalytics:combat:Rammus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rammus/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "696d266e8a5f0c50a0dc943fd4ccd1d650374cfda624bdbb555b59ed77fede58",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch an exposed target with a gank and reliable crowd control.",
+          "source_id": "mobalytics:combat:Rammus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rammus/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e0cff33d8590f8a0a7f2b77bb61ec8dff2f8a48038bdfaf337711ef0deeb9b28",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Commit to the fight as the frontline when teammates can follow.",
+          "source_id": "mobalytics:combat:Rammus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rammus/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "696d266e8a5f0c50a0dc943fd4ccd1d650374cfda624bdbb555b59ed77fede58",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "The guide explicitly describes limited personal damage and reliance on allies to finish targets. Durability cannot replace that missing follow-up.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rammus",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "591b84b9c51f7b6985bb2196a88ee2158c346ffa2691f044bb9a9463a80eb843",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rammus/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Rammus",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "fcefd06e2bc5aca619779029845851aaf9b371970fd16bcef8a993f94b636cb7",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/rammus/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

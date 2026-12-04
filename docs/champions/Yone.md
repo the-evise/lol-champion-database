@@ -29,6 +29,31 @@ Yone returned from death after killing a spirit-realm predator with its own weap
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+His own approach and return option let him threaten a target without requiring allied initiation. Misjudging the return window or enemy control can still punish the attempt.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/yone/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Use a flank to threaten priority enemies behind the frontline. | — |
+| Pick setup | secondary | Use an ultimate opening from concealment to catch a vulnerable opponent. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/yone/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

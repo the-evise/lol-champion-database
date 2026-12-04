@@ -29,6 +29,32 @@ Rumble builds formidable machines from discarded materials. His temper and pride
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · medium confidence.
+
+He supplies his own area damage and can shape an approach with the ultimate. Limited mobility makes team space valuable when enemies can force a close engagement.
+
+Cooperation needs: Allied space or protection, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/rumble/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Area control | primary | Make narrow routes dangerous with an area ultimate that punishes grouped enemies. | — |
+| Sustained damage | secondary | Keep nearby enemies in sustained flamethrower pressure during a close fight. | — |
+| Siege pressure | secondary | Clear waves and harass defenders so allies can pressure or defend a structure. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/rumble/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

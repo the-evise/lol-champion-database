@@ -29,6 +29,35 @@ Trundle defends his domain with cunning and overwhelming violence. His True Ice 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Dueling strength and a side-lane objective plan provide an independent route to impact. Chasing grouped ranged opponents is a situation where allied follow-up becomes more valuable.
+
+Cooperation needs: Comparatively independent default plan.
+
+Jungle-gank advice in the Top guide is excluded from the baseline.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/trundle/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Side-lane pressure | primary | Threaten side objectives and duel the enemy who attempts to stop the push. | — |
+| Objective taking | secondary | Use his kit's early objective damage to threaten Dragon efficiently. | — |
+| Sustained damage | secondary | Maintain a close duel while the ultimate improves combat durability. | — |
+| Pick setup | secondary | Use the pillar to set up a catch that allies can follow. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/trundle/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.
