@@ -29,6 +29,18 @@ Talon learned violence as a means of surviving Noxian streets. Taken into the Du
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · high confidence.
+
+He can threaten exposed enemies with his own burst. In the reviewed jungle plan, the guide explicitly says that allied control or follow-up damage is needed to make some roams work.
+
+Cooperation needs: Allied initiation or control, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/talon/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

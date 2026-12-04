@@ -366,6 +366,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "coordination",
+        "follow_up"
+      ],
+      "rationale": "He can create an ambush and supply substantial damage himself. Good team pressure and vision control make the channel and unseen entry much more reliable.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Fiddlesticks",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "0edb64a0a2179135378ffbd7a88b47eea272636e41bd4965431fa93c480c9a65",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiddlesticks/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Fiddlesticks",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "949f1c019df6a015a7a432c1ca66da40f310be5f503edc3ad2dbf873e934833e",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiddlesticks/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

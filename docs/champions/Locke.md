@@ -29,6 +29,20 @@ Corvin Locke grew up among Demacian occultists and came to regard demons as cons
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · low confidence.
+
+The available guide emphasises solo duels and catching exposed targets. That supports an independent baseline, while broader teamfight dependence remains less clearly documented.
+
+Cooperation needs: Comparatively independent default plan.
+
+Provisional: the guide provides limited explicit detail about cooperation demands.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/locke/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

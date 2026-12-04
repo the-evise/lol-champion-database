@@ -393,6 +393,42 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Long-range harassment and a stun let him contribute without allied initiation. Safe channel and firing positions become more dependent on protection when enemies can force an approach.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "45cbad88cec45c2bc7bae3404a16b954e43f4facc5e8c606bb903d769866e864",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xerath/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Xerath",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "265103d0b8adbb45a59d8b7a190c3408cbb795d9f309f8b5af7f1f7672ec8cb0",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xerath/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

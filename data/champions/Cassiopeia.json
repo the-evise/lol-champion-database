@@ -364,6 +364,42 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Her own poison-driven damage and defensive ultimate provide fighting agency. Limited mobility makes allied protection more valuable against coordinated dives and fast opponents.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Cassiopeia",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "96e725dede4d1e2b1c1105acfdf69411c711c42cd4ddc1d777baa0d5d2161a71",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/cassiopeia/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Cassiopeia",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "d41b0985deef7de2a29ccb13928e4b09a0f4cd0c66a24e03591a06c84958c8d6",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/cassiopeia/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

@@ -29,6 +29,18 @@ Lillia is fascinated by people but afraid to approach them. When mortal dreams s
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · high confidence.
+
+Speed and ongoing damage let her operate independently around a fight. The sleep sequence needs coordinated timing because allied damage can disturb the intended window.
+
+Cooperation needs: Shared timing or positioning, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/lillia/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

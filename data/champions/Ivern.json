@@ -339,6 +339,45 @@
         "The guide mislabels the shield ability; the summary avoids repeating the ability-slot claim."
       ],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "His shields and utility are designed to enable another damage dealer. The guide explicitly describes unusually strong reliance on teammates and low independent carry potential.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide mislabels the shield ability; the summary avoids repeating the ability-slot claim."
+      ],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ivern",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "c1ad490baddf8654db850a8c2b7f2a873e4591b02c79c7ebc7ab8cb48d8c5dc2",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ivern/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Ivern",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "4f2bd8df849a8675fda628ad989c4b3303038d3b0c7b640176b8f8f8b0b80139",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ivern/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

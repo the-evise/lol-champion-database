@@ -29,6 +29,18 @@ Vladimir has used blood magic to sustain his life and influence Noxus over many 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · medium confidence.
+
+Self-healing, concentrated damage and a defensive escape window support an independent game plan. Correct cooldown use and enemy healing reduction still determine whether it works.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/vladimir/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

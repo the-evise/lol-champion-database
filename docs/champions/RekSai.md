@@ -29,6 +29,18 @@ Rek'Sai hunts beneath Shurima, using tunnels to ambush prey. Her feeding and off
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · medium confidence.
+
+She can create an unexpected gank and supply finishing damage. Limited range and the risk of a fragile damage build make grouped entries more dependent on allied pressure.
+
+Cooperation needs: Allied response to a commitment or catch, Allied initiation or control.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/reksai/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

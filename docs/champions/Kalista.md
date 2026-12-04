@@ -29,6 +29,18 @@ Kalista answers calls for vengeance from people betrayed by others. Her supernat
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · medium confidence.
+
+She supplies her own kiting damage, while the bonded-ally ultimate and vulnerable close exchanges reward active cooperation. A coordinated partner and protection make her main plan more reliable.
+
+Cooperation needs: Shared timing or positioning, Allied space or protection, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kalista/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

@@ -29,6 +29,20 @@ Released after millennia frozen in True Ice, Gnar encounters the modern world wi
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · medium confidence.
+
+Ranged pressure and an escape option support independent lane play. Turning the large-form ultimate into a teamfight win requires teammates to act during the transformation window.
+
+Cooperation needs: Allied response to a commitment or catch, Shared timing or positioning.
+
+Mini-form pressure and Mega-form initiation have different cooperation needs.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/gnar/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

@@ -29,6 +29,18 @@ Originally designed to handle dangerous waste in Zaun, Blitzcrank has grown beyo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+A hook creates a strong opportunity that nearby allies need to convert. His main team job is delivering a target into concentrated allied damage.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/blitzcrank/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

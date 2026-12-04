@@ -29,6 +29,18 @@ Corki left Bandle City for Piltover's machinery and became a pilot in its aerial
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · bottom guide · medium confidence.
+
+Ranged harassment gives him a way to contribute without waiting for allied initiation. His escape cooldown and low durability make protection important when opponents commit.
+
+Cooperation needs: Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/corki/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

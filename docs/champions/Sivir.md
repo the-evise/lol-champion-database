@@ -29,6 +29,18 @@ Sivir makes her living as a Shuriman mercenary and treasure hunter, valuing paym
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · medium confidence.
+
+Her grouped damage and team movement tool need a safe firing position and an allied response. Spell protection helps, while limited mobility still leaves her exposed to layered threats.
+
+Cooperation needs: Allied space or protection, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/sivir/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

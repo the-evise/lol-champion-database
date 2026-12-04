@@ -29,6 +29,22 @@ Kog'Maw is a curious Void creature that learns by biting and dissolving whatever
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · high confidence.
+
+His sustained-attack plan needs allies to keep divers away long enough for damage to accumulate. The guide explicitly says that an engagement can leave him needing teammate help.
+
+Cooperation needs: Allied space or protection, Allied initiation or control.
+
+Scope: AD-oriented sustained-damage plan.
+
+A long-range AP-oriented plan changes how that dependence is expressed.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kogmaw/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

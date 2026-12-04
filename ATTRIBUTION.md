@@ -51,3 +51,7 @@ Combat patterns are original editorial interpretations of Mobalytics guide descr
 ## Team contribution annotations
 
 Team contribution categories are original editorial interpretations of individually linked Mobalytics descriptions and selected Riot ability explanations. Relevant combat evidence is reused with explicit provenance; additional paragraphs support team and map jobs. Original page text is not redistributed. [Team source metadata](data/team_source_metadata.json) records source review dates, roles and paragraph fingerprints separately from annotation dates; [the methodology](docs/TEAM_CONTRIBUTIONS.md) defines the categories and limits.
+
+## Teammate dependence annotations
+
+Dependence labels and reasons are original editorial interpretations of individually linked Mobalytics strategy descriptions. Mobalytics does not supply these ordinal ratings. [Dependence source metadata](data/dependence_source_metadata.json) records the source snapshot, role and paragraph fingerprints; [the rubric](docs/TEAMMATE_DEPENDENCE.md) explains interpretation, confidence, conditions and quiz limits. Full guide prose is not redistributed.

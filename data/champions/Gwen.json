@@ -343,6 +343,42 @@
         "The guide describes a stacked passive combat window imprecisely; the summary omits the disputed mechanic."
       ],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Her damage, healing and defensive mist support independent dueling and side pressure. Ranged opponents can still limit the openings she creates on her own.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide describes a stacked passive combat window imprecisely; the summary omits the disputed mechanic."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Gwen",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "2e6d085e32a826a37654667a015768bffd364d3c563fb4b37e8428a5e2225c72",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gwen/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Gwen",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "685cadbcf9bdb0790c54a1ab3a6207db679a4c39291c603b5aa93cca990dd816",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gwen/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

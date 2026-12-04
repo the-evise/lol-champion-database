@@ -29,6 +29,20 @@ Nunu set out to defeat a monster and instead befriended the magical yeti Willump
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · medium confidence.
+
+Consume gives him an independent objective-taking tool and recovery. His ganks and grouped control still need nearby allies to turn the opening into damage.
+
+Cooperation needs: Allied response to a commitment or catch.
+
+The guide's guarantees about never losing an objective are not retained.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/nunu/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

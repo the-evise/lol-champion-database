@@ -29,6 +29,22 @@ Atreus survived the death of the celestial Aspect that had occupied his body. He
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+The reviewed support plan creates roaming catches and committed entry windows. The guide explicitly warns that an unsupported ultimate entry can leave him isolated and killed.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+Scope: Support catch-and-engage plan.
+
+Jungle-camp advice in this support guide is excluded from the rating.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/pantheon/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

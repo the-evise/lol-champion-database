@@ -29,6 +29,18 @@ Vel'Koz studies the physical world to discover weaknesses the Void can exploit. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · support guide · medium confidence.
+
+He can supply his own poke and full-combo damage. His stationary channel and limited defensive control make protected positioning important against teams that can dive him.
+
+Cooperation needs: Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/velkoz/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

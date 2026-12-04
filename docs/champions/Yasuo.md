@@ -29,6 +29,20 @@ A false accusation forced Yasuo into flight and a fatal fight with his brother. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+He has his own defensive tool and knockup route. Allied knockups and coordinated entry improve his ability to reach useful targets without being controlled first.
+
+Cooperation needs: Allied initiation or control, Allied response to a commitment or catch.
+
+Allied knockups are helpful, not a requirement for using his ultimate.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/yasuo/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

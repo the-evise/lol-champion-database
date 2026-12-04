@@ -339,6 +339,42 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "She can create kills on isolated targets. The guide explicitly says that entering a grouped enemy team alone is risky and requires allies to join her.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Naafiri",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "fd2bdeaa6e3ae5778fc486c408814afbf1cc8671a4abf0b500830c14d73b0abe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/naafiri/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Naafiri",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "4c975606540bf60c408d163cc9b18aba1fbf3a6d9a889ab944ac5e0beca72e3a",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/naafiri/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

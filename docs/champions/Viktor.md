@@ -29,6 +29,20 @@ Viktor embraced a transformed existence under the belief that removing emotion w
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+Wave pressure and damage let him create value independently. Once his main defensive control is spent, allied protection matters more against flanks and hard engagements.
+
+Cooperation needs: Allied space or protection.
+
+Old upgrade terminology in the guide is excluded from the rating.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/viktor/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

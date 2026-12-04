@@ -365,6 +365,42 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Sustain and side-lane pressure provide an independent route to impact. Reaching protected carries becomes easier when allies create an opening.",
+      "condition": null,
+      "context_notes": [
+        "Grouped fights against ranged targets need more coordinated access."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Aatrox",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "aa636ad20452815d2651c7e158b5d79031b10df4f84fe6de373ab7de5908023d",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aatrox/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Aatrox",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "fe449f72005c75c5f24c73a7a900a0c1997cc29f613707d4fc0a423f92ac9a09",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/aatrox/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

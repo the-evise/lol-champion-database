@@ -349,6 +349,49 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "low",
+      "confidence": "high",
+      "needs": [],
+      "rationale": "An unseen approach, concentrated damage and an ultimate exit let her hunt isolated carries independently. Grouped targets and vision denial reduce those opportunities.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Evelynn",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "1c5da1d29919a597d3ebd34781023aaafb0162db4a6e8cff6f328e2668e7a8e7",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/evelynn/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Evelynn",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "fc397f94731d211900c97dcec807d96826d1a758f029184a392e5165ca509bfe",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/evelynn/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Evelynn",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "7c6defe135dce3f6ef38dc597422c87f1e124b3505acb071af2a88c594c47643",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/evelynn/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

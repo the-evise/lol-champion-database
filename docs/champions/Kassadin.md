@@ -29,6 +29,18 @@ After the Void consumed his village, Kassadin assembled dangerous artifacts and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · medium confidence.
+
+After unlocking mobility, he can create burst picks and leave danger himself. Early vulnerability changes the timing of that independence rather than making allied setup permanently necessary.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kassadin/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

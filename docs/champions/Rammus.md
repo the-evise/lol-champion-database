@@ -29,6 +29,18 @@ Rammus travels Shurima while observers invent competing accounts of what he is. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · jungle guide · high confidence.
+
+The guide explicitly describes limited personal damage and reliance on allies to finish targets. Durability cannot replace that missing follow-up.
+
+Cooperation needs: Teammates supplying damage, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/rammus/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

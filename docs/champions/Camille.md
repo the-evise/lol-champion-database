@@ -29,6 +29,18 @@ Camille protects Clan Ferros's interests as a covert enforcer operating outside 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Dueling strength and mobility let her threaten a side lane or create a catch independently. She still needs a sensible team position before committing into several enemies.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/camille/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

@@ -29,6 +29,18 @@ Sona communicates through the music of her etwahl and is celebrated among Demaci
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+Her repeated healing, shielding and teamfight control primarily amplify allied carries. Their damage and protection turn that utility into a winning extended fight.
+
+Cooperation needs: Teammates supplying damage, Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/sona/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

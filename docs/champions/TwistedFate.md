@@ -29,6 +29,18 @@ Twisted Fate travels through gambling, deception, and charm. He projects a relax
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+He can choose a card catch and maintain side pressure himself. Global picks and team transport decisions gain most value when allies respond to the position he creates.
+
+Cooperation needs: Allied response to a commitment or catch, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/twistedfate/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

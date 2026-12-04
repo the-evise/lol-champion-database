@@ -29,6 +29,20 @@ Mordekaiser has repeatedly returned from death and built power through necromanc
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Shielding, recovery and a forced isolated duel let him create a fighting plan without constant allied setup. He can also apply pressure away from the main group.
+
+Cooperation needs: Comparatively independent default plan.
+
+The guide's inaccurate reference to healing reduction changing W damage is excluded.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/mordekaiser/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

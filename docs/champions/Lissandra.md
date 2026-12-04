@@ -29,6 +29,18 @@ Lissandra's Frostguard presents her as a source of wisdom and healing. Beneath t
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · mid guide · high confidence.
+
+Her utility-focused ultimate and committed entry need teammates ready to use the lockdown. The guide explicitly warns about entering when the team is not on the same page.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/lissandra/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

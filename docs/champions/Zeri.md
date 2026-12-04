@@ -29,6 +29,18 @@ Zeri uses emotional, electrically charged magic and a custom weapon to defend Za
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · bottom guide · medium confidence.
+
+Her escape tool and kiting give her more personal agency than a stationary damage plan. Maintaining extended damage still benefits from teammates controlling the approach to her.
+
+Cooperation needs: Allied space or protection, Allied initiation or control.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zeri/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

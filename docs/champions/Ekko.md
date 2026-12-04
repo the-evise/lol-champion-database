@@ -29,6 +29,18 @@ Ekko invented a device that lets him explore and revise moments in time. He enjo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · high confidence.
+
+A self-created stun, burst damage and the ultimate's retreat option give him independent pick and escape tools. Coordinated crowd control can still prevent that retreat.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ekko/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

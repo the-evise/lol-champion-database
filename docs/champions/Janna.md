@@ -29,6 +29,18 @@ Janna is an ancient wind spirit who protects people with little power in Zaun. A
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · high confidence.
+
+Her strongest contribution is preserving allied carries rather than replacing their damage. The guide directly identifies a high reliance on the team's ability to convert that protection.
+
+Cooperation needs: Teammates supplying damage, Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/janna/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

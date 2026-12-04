@@ -362,6 +362,44 @@
         "The guide mentions an outdated anti-shield mechanic; that claim was excluded."
       ],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "She can duel a side-lane defender independently. Diving too far into a grouped team is explicitly dangerous when her teammates cannot follow the commitment.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide mentions an outdated anti-shield mechanic; that claim was excluded."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Irelia",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "f44382e0a4361940762b5772e30fc514dfa027683429eb3e638d11480cc61651",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/irelia/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Irelia",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "35730f39414ee315c19099f93b6cb26bb7b447aa653513660a87e999ef2c75a4",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/irelia/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

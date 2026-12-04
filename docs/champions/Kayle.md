@@ -29,6 +29,20 @@ Kayle inherited celestial power and once protected Demacia alongside Morgana. Di
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · medium confidence.
+
+She can farm a side lane and use her ultimate defensively on herself. Maintaining repeated damage in a grouped fight becomes easier when allies create space around her.
+
+Cooperation needs: Allied space or protection.
+
+The amount of help needed changes substantially before and after her level and item upgrades.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kayle/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

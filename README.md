@@ -51,6 +51,19 @@ All **173 champions** now have a primary combat pattern and up to two secondary 
 
 The visual browser supports combat-pattern filtering and source-linked explanations. These tags support future preference matching; they are not validated quiz scores or strength rankings.
 
+## Teammate dependence
+
+All **173 champions** have an editorial **Low / Medium / High** assessment of dependence on teammates: **52 Low, 71 Medium, 50 High**. Each includes the reviewed role, reason, cooperation needs, confidence, source evidence and any build/form context. These are ordinal interpretations, not Mobalytics ratings or percentages. Aurelion Sol and Locke are provisional.
+
+[Browse every rating](docs/DEPENDENCE_INDEX.md) · [JSON](data/champion_teammate_dependence.json) · [CSV](data/champion_teammate_dependence.csv) · [Rubric and quiz limits](docs/TEAMMATE_DEPENDENCE.md)
+
+```bash
+python scripts/teammate_dependence.py
+python scripts/explore.py --teammate-dependence low --role jungle
+```
+
+The browser includes a dependence filter and a section on each champion profile. Combining a position with dependence matches the reviewed guide role. Builds, forms and game state can change the fit; no quiz weights are implemented.
+
 ## Team contributions
 
 All **173 champions** have one primary and up to three secondary team contributions: **464 assignments across 14 categories**, covering initiation, protection, damage, frontline space, backline access, information, objectives and map pressure. Each carries source-linked evidence, confidence and relevant form/build conditions. Objective damage and finishing tools are distinguished explicitly. Coverage applies to one reviewed guide role per champion.

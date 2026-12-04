@@ -336,6 +336,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "coordination"
+      ],
+      "rationale": "Ranged pressure and mobility give him lane agency. A flank ultimate needs allies to act during the control window to convert it into a larger fight win.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Kennen",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d001c88abb1603551307d91bdfe4adefd89f2e116f3e97fd4779108bc919660b",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kennen/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kennen",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "6c7dc0519755d46d66eaa38d8445ee0d63301e0dd78adaa2fd539e9e8db435e2",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kennen/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

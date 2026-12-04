@@ -376,6 +376,49 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "low",
+      "confidence": "medium",
+      "needs": [],
+      "rationale": "Mobility, personal control and a finishing ultimate give her independent dueling and pick options. Being locked down can still prevent any escape sequence.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Riven",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "8ffb6803b6b9237b9d6aac5e52ee2fd2bbea918b9d1fe733562d37b15ca99cf8",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/riven/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Riven",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "21660c89866ce4cfe80dd5102676d69528f5438f8c6ff010ba4bf3a39c341cbf",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/riven/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Riven",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "b917edc03316599b74230f24e4c1499e2ded5d04f4c5da0bdd06ca9d9773a0cc",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/riven/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

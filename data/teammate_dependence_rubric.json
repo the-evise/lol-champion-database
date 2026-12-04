@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "rating_order": [
+    "low",
+    "medium",
+    "high"
+  ],
+  "ratings": {
+    "low": {
+      "label": "Low",
+      "definition": "A viable default plan can create meaningful picks, duels or side pressure with comparatively little allied setup or protection."
+    },
+    "medium": {
+      "label": "Medium",
+      "definition": "Has independent tools, but grouped damage, committed entries or important phases materially benefit from allied space, setup or response."
+    },
+    "high": {
+      "label": "High",
+      "definition": "The reviewed core plan regularly needs allies to supply damage, protection, setup or coordinated follow-up to convert its main tools."
+    }
+  },
+  "needs": {
+    "setup": "Allied initiation or control",
+    "protection": "Allied space or protection",
+    "follow_up": "Allied response to a commitment or catch",
+    "allied_damage": "Teammates supplying damage",
+    "coordination": "Shared timing or positioning"
+  },
+  "scope": "One reviewed guide role and stated build/form context per champion. Overall game-plan dependence; not an average of phase scores.",
+  "exclusions": [
+    "Mechanical difficulty",
+    "Item or level dependence by itself",
+    "Enemy composition dependence by itself",
+    "Current strength or win rate"
+  ],
+  "interpretation": "Editorial ordinal labels inferred from source-described tools and limitations. Mobalytics does not supply these ratings. Labels are not percentages, validated quiz weights or universal claims across roles."
+}

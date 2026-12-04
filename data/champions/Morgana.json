@@ -365,6 +365,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "follow_up"
+      ],
+      "rationale": "Her support plan creates long root windows and protects an allied carry from control. Teammates are the main beneficiaries who convert that utility into continuing damage.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Morgana",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7fc020739c283b3a950eeeaa4155243e42389cc23c09d95a3525da2783beda92",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/morgana/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Morgana",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "aa26cd25a3f9b442770f9117aee22f913317499854e48a926665fd605f86bd00",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/morgana/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

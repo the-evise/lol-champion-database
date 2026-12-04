@@ -366,6 +366,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "coordination",
+        "follow_up"
+      ],
+      "rationale": "Speed and ongoing damage let her operate independently around a fight. The sleep sequence needs coordinated timing because allied damage can disturb the intended window.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Lillia",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "f8944f40f7ae3d6d0f083454a4d911897d38d0a10be441645b6f9e437ef595eb",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lillia/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Lillia",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "4790400c8c7f84a24da2f82baf25c35328dc0801139dab0ac708bc7a33ee386a",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lillia/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

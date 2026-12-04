@@ -29,6 +29,18 @@ Lux concealed her light magic within a Demacian noble family because discovery c
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · support guide · medium confidence.
+
+She can set up and finish a burst catch herself. Missing the root or being separated from allies leaves few defensive options against a coordinated all-in.
+
+Cooperation needs: Allied space or protection, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/lux/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

@@ -326,6 +326,45 @@
         "The guide has older anti-shield and build advice; sustained fighting is cross-checked against Riot ultimate text."
       ],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "Her escape tool and kiting give her more personal agency than a stationary damage plan. Maintaining extended damage still benefits from teammates controlling the approach to her.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide has older anti-shield and build advice; sustained fighting is cross-checked against Riot ultimate text."
+      ],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Zeri",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "36d1aa5bc0c328c40fadf51181969fd63a1e473068a9acc769355fb58f9bbe47",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zeri/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zeri",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "991f15e80e78f8c13bfb9eeb823fa4c663e49378678e8a642cb4999ae132088d",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zeri/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

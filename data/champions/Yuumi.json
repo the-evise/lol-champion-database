@@ -351,6 +351,46 @@
         "The guide has older body-blocking advice; tags use only carry support and anti-engage."
       ],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "allied_damage",
+        "protection",
+        "coordination"
+      ],
+      "rationale": "Her safety and main combat value are closely tied to an allied carry. Being separated from teammates is an explicit vulnerability, while her buffs need someone able to use them.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [
+        "The guide has older body-blocking advice; tags use only carry support and anti-engage."
+      ],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yuumi",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "0fd3ba06aa9239c8d9c9a092699069d27ad2c20d596b6f6882b51861a240c442",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yuumi/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Yuumi",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "39e97ce083081ef6f39ebf8d51cae05faa7ae8455b8d978e1bc0f52a7d1333f6",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yuumi/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

@@ -29,6 +29,18 @@ The destruction of his clan drove Tryndamere toward revenge and relentless comba
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · high confidence.
+
+Dueling, side-lane pressure and a personal survival ultimate let him threaten objectives independently. Coordinated control and disengage can still stop a grouped commitment.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/tryndamere/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

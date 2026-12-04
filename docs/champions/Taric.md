@@ -29,6 +29,18 @@ Exile from Demacia led Taric to climb Targon in search of redemption. Chosen as 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · high confidence.
+
+His main plan enables other champions through healing, protection and invulnerability. The guide directly says that he cannot rescue a game when nobody can use those tools.
+
+Cooperation needs: Teammates supplying damage, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/taric/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

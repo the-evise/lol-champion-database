@@ -402,6 +402,44 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "coordination",
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "She supplies her own kiting damage, while the bonded-ally ultimate and vulnerable close exchanges reward active cooperation. A coordinated partner and protection make her main plan more reliable.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kalista",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "d25e3f188915ebcc2f2a1fa825ef8c58b927b57c988fb9ba4502e46b996b8104",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kalista/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Kalista",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "8344df0b88d666daf88d46f05e1d3182cb73035c95cafef9d39bd59958e24a49",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kalista/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

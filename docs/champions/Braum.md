@@ -29,6 +29,18 @@ Braum is a wandering Freljordian protector whose extraordinary strength is match
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · high confidence.
+
+Most of his impact comes from protecting carries and extending their fight windows. The guide explicitly notes greater team reliance and limited independent engagement.
+
+Cooperation needs: Teammates supplying damage, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/braum/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

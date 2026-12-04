@@ -29,6 +29,18 @@ Nilah gained exceptional power through a pact involving a demon of joy. Unable t
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · high confidence.
+
+Her close-range ultimate plan depends on teammates entering or following at the same time. The guide explicitly ties its full value to that coordinated response.
+
+Cooperation needs: Allied initiation or control, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/nilah/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

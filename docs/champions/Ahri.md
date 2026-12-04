@@ -29,6 +29,20 @@ A vastaya who absorbs emotions and memories through consumed life essence, Ahri 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · mid guide · high confidence.
+
+Charm creates her own pick opportunities, and the ultimate helps her disengage after an attempt. She does not need constant allied initiation to act.
+
+Cooperation needs: Comparatively independent default plan.
+
+Ultimate availability changes how safely she can play.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ahri/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

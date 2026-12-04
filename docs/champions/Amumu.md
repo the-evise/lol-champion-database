@@ -29,6 +29,22 @@ Shuriman legends describe a bandaged wanderer seeking companionship while a curs
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · jungle guide · medium confidence.
+
+The tank engagement plan creates a large crowd-control window that teammates must convert into damage. Damage-focused builds can require less allied damage to finish a target.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+Scope: Tank-oriented engagement plan.
+
+An AP-oriented build changes the balance between setup and personal damage.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/amumu/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

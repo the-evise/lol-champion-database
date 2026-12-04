@@ -29,6 +29,18 @@ Kha'Zix grows by hunting dangerous prey and changing in response to difficulty. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · jungle guide · high confidence.
+
+Isolation damage and evasive tools let him hunt targets on his own terms. Vision and grouping can remove those opportunities without making allied initiation his only route to impact.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/khazix/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

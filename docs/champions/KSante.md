@@ -29,6 +29,20 @@ K'Sante protects Nazumah against enormous beasts and hostile Ascended. A broken 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · medium confidence.
+
+His own trading and control provide some agency. Frontline duties and catches become more valuable when teammates can supply damage to the targets he exposes.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+Some guide ability labels are missing, so this is a broad interpretation.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ksante/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

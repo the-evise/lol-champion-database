@@ -364,6 +364,34 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "Her all-in commits her position before the target is finished. The guide explicitly requires nearby allies ready to follow that engagement.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Leona",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "eb930a29082b569b9768553003270f1c0768f0d6ede7df0e78ceacd1e201f830",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/leona/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

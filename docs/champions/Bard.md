@@ -29,6 +29,18 @@ Bard moves through the world pursuing a cosmic balance that mortals do not alway
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+His catches, recovery tools and ultimate primarily create opportunities for teammates. Correct timing and allied follow-up determine whether those openings become a winning fight.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/bard/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

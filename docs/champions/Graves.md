@@ -29,6 +29,18 @@ Graves is an outlaw with a quick temper and a personal code of criminal honor. A
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · jungle guide · medium confidence.
+
+Damage, repositioning and terrain-based skirmishing give him independent fighting options. He remains vulnerable if he spends the escape or is locked down.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/graves/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

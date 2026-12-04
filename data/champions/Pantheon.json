@@ -386,6 +386,36 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "The reviewed support plan creates roaming catches and committed entry windows. The guide explicitly warns that an unsupported ultimate entry can leave him isolated and killed.",
+      "condition": "Support catch-and-engage plan.",
+      "context_notes": [
+        "Jungle-camp advice in this support guide is excluded from the rating."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Pantheon",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "0323ffec9cb578fc10fcf93ec2f8cceb250f224fe25f5c086540e415a0c2063a",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pantheon/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

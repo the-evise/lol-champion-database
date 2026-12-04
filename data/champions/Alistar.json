@@ -328,6 +328,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "high",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "His committed crowd-control combo needs nearby allies to supply damage and follow through. The guide explicitly warns against entering before teammates are ready.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Alistar",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "a2465c12bc2d0bcf12fd20ed6da9e9ae932dcda71e01ed5cd8fe3c4f2f3e9c3c",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/alistar/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Alistar",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "ec7b3f00a04371b8e471414feaecbc7169006d0e38b6ce4e7134f791b6640349",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/alistar/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

@@ -29,6 +29,18 @@ Kai'Sa survived childhood exposure to the Void by forming a symbiosis with a liv
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · bottom guide · high confidence.
+
+Her mobility can let her operate independently while the support roams. That freedom narrows when she falls behind or commits into enemies without safe protection.
+
+Cooperation needs: Allied space or protection, Allied initiation or control.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kaisa/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

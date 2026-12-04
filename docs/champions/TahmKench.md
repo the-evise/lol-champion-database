@@ -29,6 +29,18 @@ Tahm Kench moves through Runeterra as a charming demon whose hospitality conceal
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+In the reviewed support role, his defensive tools mainly preserve an allied carry. That ally needs to supply continuing damage and coordinate the rescue timing.
+
+Cooperation needs: Teammates supplying damage, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/tahmkench/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

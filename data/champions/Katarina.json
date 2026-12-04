@@ -380,6 +380,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "setup",
+        "protection"
+      ],
+      "rationale": "Mobility resets and solo catches provide independent opportunities. Grouped fights require an entry window in which enemy control will not immediately interrupt her ultimate.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Katarina",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "c1d0ac1c90339bc51a39517f59672b3e95de0315c8e1109ec63ee8f4f77fc850",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/katarina/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Katarina",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "86dff04ebae0a67e4c9f31eb857b3a25afa0015cb2c9cfefb2ca5e01e40170b5",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/katarina/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

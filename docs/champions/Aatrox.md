@@ -29,6 +29,20 @@ A former Shuriman defender became a darkin imprisoned inside a weapon. By taking
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Sustain and side-lane pressure provide an independent route to impact. Reaching protected carries becomes easier when allies create an opening.
+
+Cooperation needs: Comparatively independent default plan.
+
+Grouped fights against ranged targets need more coordinated access.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/aatrox/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

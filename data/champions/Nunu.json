@@ -382,6 +382,44 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "Consume gives him an independent objective-taking tool and recovery. His ganks and grouped control still need nearby allies to turn the opening into damage.",
+      "condition": null,
+      "context_notes": [
+        "The guide's guarantees about never losing an objective are not retained."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Nunu",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3466d1e458f27729a8ce2046f92ac5137a5b5a47d6074ae000c5f0776ae010d8",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nunu/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Nunu",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6fdd8d8e769084af0452949532463677aeb950c535cfc29ecf09c72cb65c9557",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nunu/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

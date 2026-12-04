@@ -29,6 +29,18 @@ An ancient entity stalks frightened communities through a crude, almost human fo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · medium confidence.
+
+He can create an ambush and supply substantial damage himself. Good team pressure and vision control make the channel and unseen entry much more reliable.
+
+Cooperation needs: Shared timing or positioning, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/fiddlesticks/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

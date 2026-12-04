@@ -29,6 +29,20 @@ Master Yi's training joins mental discipline with extraordinary physical skill. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · medium confidence.
+
+He has independent damage, evasive tools and objective-taking options. Against grouped opponents, he benefits from allies drawing control before he commits to the cleanup.
+
+Cooperation needs: Allied initiation or control, Allied space or protection.
+
+Solo-objective claims require an appropriate lead and a safe window.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/masteryi/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

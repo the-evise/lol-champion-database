@@ -53,6 +53,20 @@ CREATE TABLE IF NOT EXISTS champion_combat_patterns (
 CREATE INDEX IF NOT EXISTS combat_tag_lookup ON champion_combat_patterns(tag,role);
 CREATE UNIQUE INDEX IF NOT EXISTS combat_primary_lookup ON champion_combat_patterns(champion_id,role) WHERE prominence='primary';
 CREATE INDEX IF NOT EXISTS roles_lookup ON champion_roles(role,source_kind);
+CREATE TABLE IF NOT EXISTS champion_teammate_dependence (
+ champion_id TEXT NOT NULL REFERENCES champions(id),
+ role TEXT NOT NULL CHECK(role IN ('top','jungle','mid','bottom','support')),
+ rating TEXT NOT NULL CHECK(rating IN ('low','medium','high')),
+ confidence TEXT NOT NULL CHECK(confidence IN ('low','medium','high')),
+ rationale TEXT NOT NULL,
+ condition TEXT,
+ needs_json TEXT NOT NULL,
+ evidence_json TEXT NOT NULL,
+ reviewed_at TEXT NOT NULL,
+ PRIMARY KEY(champion_id,role)
+);
+CREATE INDEX IF NOT EXISTS teammate_dependence_lookup ON champion_teammate_dependence(rating,role);
+
 CREATE TABLE IF NOT EXISTS champion_team_contributions (
  champion_id TEXT NOT NULL REFERENCES champions(id),
  role TEXT NOT NULL CHECK(role IN ('top','jungle','mid','bottom','support')),

@@ -29,6 +29,18 @@ Teemo leads the Bandle Scouts in exploring Runeterra, collecting merit badges, a
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · medium confidence.
+
+Ranged harassment, blinding pressure and prepared traps let him manage a lane or side route independently. He remains vulnerable when enemies bypass the setup or lock him down.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/teemo/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

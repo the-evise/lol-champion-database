@@ -29,6 +29,22 @@ Malphite emerged from the Ixtali Monolith and remains committed to elemental ord
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · top guide · medium confidence.
+
+The tank-oriented plan creates a fight opening and absorbs pressure for teammates. Allied damage must use that window; an AP burst build changes that balance.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+Scope: Tank-oriented teamfight plan.
+
+The rating is not an unconditional claim about an AP assassination build.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/malphite/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

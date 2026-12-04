@@ -29,6 +29,20 @@ Anivia is a Freljordian spirit whose repeated deaths and rebirths sustain her gu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+Her wall and wave control offer independent defensive tools. Sustained grouped damage is safer when teammates stop opponents from reaching her during vulnerable windows.
+
+Cooperation needs: Allied space or protection.
+
+A passive or wall cooldown reduces her margin for independent play.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/anivia/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

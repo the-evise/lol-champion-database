@@ -29,6 +29,18 @@ Ivern travels as a being part human and part tree, nurturing forests and befrien
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · jungle guide · high confidence.
+
+His shields and utility are designed to enable another damage dealer. The guide explicitly describes unusually strong reliance on teammates and low independent carry potential.
+
+Cooperation needs: Teammates supplying damage, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ivern/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

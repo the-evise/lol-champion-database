@@ -29,6 +29,18 @@ Quinn undertakes distant reconnaissance missions for Demacia with her eagle Valo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · top guide · high confidence.
+
+Roaming and side-lane catches let her avoid depending on a frontal teamfight plan. Independent picks still require an unprotected target and a safe approach.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/quinn/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

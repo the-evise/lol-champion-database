@@ -29,6 +29,18 @@ Sarah Fortune became a feared Bilgewater captain after Gangplank murdered her fa
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · medium confidence.
+
+Her damage channel needs a safe position and targets held in its area. Limited escape and weak dueling make allied control and protection central to the grouped plan.
+
+Cooperation needs: Allied initiation or control, Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/missfortune/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

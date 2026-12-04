@@ -327,6 +327,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "bottom",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "setup"
+      ],
+      "rationale": "Repeated damage and takedown bonuses need time to operate. Without a reliable escape, she relies heavily on teammates to stop threats reaching her before those windows develop.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Jinx",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "ed343545ca9b4d81f6373c6888c1a633d5965e367d861b06fb50524f0f53ca51",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jinx/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Jinx",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "7d4349b0b5a80f824b7944e2800b6e2970d482019497cf5d8804e5a69e5f1a2b",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/jinx/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

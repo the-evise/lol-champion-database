@@ -29,6 +29,18 @@ Caitlyn is a Piltover investigator who relies on observation, planning, and mark
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · bottom guide · medium confidence.
+
+Range and a personal escape tool let her pressure a lane herself. Grouped fights still require protection and disciplined kiting, especially after that escape has been spent.
+
+Cooperation needs: Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/caitlyn/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

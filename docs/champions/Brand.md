@@ -29,6 +29,18 @@ Kegan Rodhe became Brand after betraying his companions to seize a World Rune. T
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · support guide · medium confidence.
+
+He supplies his own ranged pressure and area damage. Immobility makes that output less dependable when divers can reach him without allied protection.
+
+Cooperation needs: Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/brand/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

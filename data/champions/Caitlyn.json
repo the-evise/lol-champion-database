@@ -355,6 +355,42 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "bottom",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Range and a personal escape tool let her pressure a lane herself. Grouped fights still require protection and disciplined kiting, especially after that escape has been spent.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Caitlyn",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "70351eb93d412bea9ce66325f01ef43f3db43eb31be473c582bf18119e95d89e",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/caitlyn/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Caitlyn",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "220935933d0873015f938073ea441b9cbebbbc1c842a18359f49786806872075",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/caitlyn/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

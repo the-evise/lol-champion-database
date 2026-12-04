@@ -29,6 +29,18 @@ Shyvana is a half-dragon who saved Jarvan and joined Demacia's royal guard. Her 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · medium confidence.
+
+She can farm and take objectives without constant allied setup. A damage-oriented commitment into the enemy team becomes safer when allied pressure accompanies it.
+
+Cooperation needs: Allied response to a commitment or catch, Allied space or protection.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/shyvana/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

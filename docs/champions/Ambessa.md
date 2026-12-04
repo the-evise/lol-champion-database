@@ -29,6 +29,20 @@ Ambessa leads the Medarda family and commands Noxian forces with calculated forc
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · top guide · medium confidence.
+
+She has independent kill pressure and side-lane options. An ultimate commitment into a grouped team still needs allies ready to join before she is focused down.
+
+Cooperation needs: Allied response to a commitment or catch.
+
+The guide contains generic or inconsistent passages; the rating uses only the broad commitment requirement.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ambessa/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: top. Primary indicates editorial emphasis, not measured strength.

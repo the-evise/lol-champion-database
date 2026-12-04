@@ -375,6 +375,44 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up"
+      ],
+      "rationale": "He has personal sustain, damage and displacement tools. The amount of allied damage he needs changes with whether his build emphasises durability or spell damage.",
+      "condition": null,
+      "context_notes": [
+        "Tank-oriented play depends more on allied damage than a damage-oriented catch."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Gragas",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "0b3aeffcbc549c69281dc5c85c6510d63b4879d3577adcd045ee3ec3e11baf18",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gragas/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Gragas",
+          "source_locator": "Power Spikes > Early game > paragraph 3",
+          "source_evidence_sha256": "57e59144a6ca63bc915d9ff14870641ada886fb1bcd1b72b9ea5d8d41edeb87c",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/gragas/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

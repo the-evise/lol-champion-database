@@ -29,6 +29,18 @@ Orianna's failing human body was gradually replaced with clockwork after an acci
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · medium confidence.
+
+The ball supplies her own pressure and control. Allied space and coordinated positioning improve ultimate openings while limiting the all-in threats her mobility cannot solve.
+
+Cooperation needs: Allied space or protection, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/orianna/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.

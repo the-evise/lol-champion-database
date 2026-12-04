@@ -29,6 +29,18 @@ Lee Sin is a blind Ionian martial artist who channels a dragon spirit. His disci
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · jungle guide · high confidence.
+
+His kit supports independent duels and escapes. In grouped fights, the guide gives him a team-facing job: delivering a priority opponent into allied damage.
+
+Cooperation needs: Allied response to a commitment or catch, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/leesin/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

@@ -384,6 +384,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "setup",
+        "follow_up"
+      ],
+      "rationale": "His own catch and sustain create opportunities. Grouped fights become safer when allied pressure helps open the first takedown instead of leaving him to force it alone.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Viego",
+          "source_locator": "Power Spikes > Mid game > paragraph 3",
+          "source_evidence_sha256": "0b193a4e45c2ef23152c6c28e69890e9bed251256bd743d88e3d3cc4f70e8f09",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viego/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Viego",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "30fc639a21007da2fc47e87dd8d0eadaf0273f01d4b82bc1f3bf57a4a2c1c77e",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viego/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

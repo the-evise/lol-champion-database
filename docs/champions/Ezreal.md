@@ -29,6 +29,18 @@ Ezreal explores dangerous ruins with a magical gauntlet and a strong preference 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · bottom guide · high confidence.
+
+Long-range harassment and a personal blink allow comparatively independent positioning and damage. He still becomes vulnerable when the escape is unavailable.
+
+Cooperation needs: Comparatively independent default plan.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ezreal/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

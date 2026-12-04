@@ -29,6 +29,22 @@ Universe's profile presents Jarvan as Demacia's prince, balancing inherited expe
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · jungle guide · high confidence.
+
+His engagement plan commits him to a fight that allies must be ready to join. The guide explicitly warns that entering without their response can get him killed.
+
+Cooperation needs: Allied response to a commitment or catch, Teammates supplying damage.
+
+Scope: Engage-oriented jungle game plan.
+
+Damage-focused builds alter his own output and durability.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/jarvaniv/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

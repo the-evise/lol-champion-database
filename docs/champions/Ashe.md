@@ -29,6 +29,18 @@ Ashe leads the Avarosan people while carrying expectations tied to an ancient he
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · bottom guide · high confidence.
+
+Her arrow creates opportunities, while sustained damage needs a safe firing position. The guide explicitly describes relying on the frontline because she has no dash.
+
+Cooperation needs: Allied space or protection, Allied response to a commitment or catch.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ashe/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: bottom. Primary indicates editorial emphasis, not measured strength.

@@ -337,6 +337,34 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "high",
+      "confidence": "medium",
+      "needs": [
+        "allied_damage",
+        "coordination"
+      ],
+      "rationale": "His strongest utility preserves an allied damage dealer and changes their survival window. The team's response to that rescue and control is central to the support plan.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Zilean",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7fc288f305c1d38c343e19855291ce07b4a6f8ff69de368a9cb73ff25d32e5d6",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zilean/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

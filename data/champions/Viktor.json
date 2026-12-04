@@ -341,6 +341,44 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "mid",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection"
+      ],
+      "rationale": "Wave pressure and damage let him create value independently. Once his main defensive control is spent, allied protection matters more against flanks and hard engagements.",
+      "condition": null,
+      "context_notes": [
+        "Old upgrade terminology in the guide is excluded from the rating."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Viktor",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "526da4e6e6e6278d5dd3ccf8c244d07ae3a4abc2b0e0e1387fa6c51c4fa70908",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viktor/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Viktor",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "9209a73e6a0e136c599dc38851e1659a0f353e44f7b2d28a1090702d7b896ddb",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viktor/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

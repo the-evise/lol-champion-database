@@ -354,6 +354,45 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "top",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "follow_up",
+        "allied_damage"
+      ],
+      "rationale": "His own trading and control provide some agency. Frontline duties and catches become more valuable when teammates can supply damage to the targets he exposes.",
+      "condition": null,
+      "context_notes": [
+        "Some guide ability labels are missing, so this is a broad interpretation."
+      ],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:KSante",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "f3d52f63632c45285fc89c76f3d629708105c2cbf34a7ffd1bdab4fae1ebb43d",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ksante/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:KSante",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "03d78432224d0517c9578878717a1f2e2c752de281ee5a1b4b90b9d4bfd0248d",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ksante/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

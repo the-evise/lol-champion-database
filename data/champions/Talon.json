@@ -336,6 +336,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "jungle",
+      "rating": "medium",
+      "confidence": "high",
+      "needs": [
+        "setup",
+        "follow_up"
+      ],
+      "rationale": "He can threaten exposed enemies with his own burst. In the reviewed jungle plan, the guide explicitly says that allied control or follow-up damage is needed to make some roams work.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Talon",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "f6aca8657f1254f1279d3b52fbcd2c802ced6da9c7a8f260f961bb13dd4b34ac",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/talon/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Talon",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "02f0cb8cc240101b36deb693ff758f677df31a6638c17a4c871acd0a9089902d",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/talon/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

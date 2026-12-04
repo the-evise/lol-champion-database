@@ -415,6 +415,43 @@
       "method": "editorial_interpretation_of_sourced_team_jobs",
       "source_quality_notes": [],
       "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
+    },
+    "teammate_dependence": {
+      "role": "support",
+      "rating": "medium",
+      "confidence": "medium",
+      "needs": [
+        "protection",
+        "follow_up"
+      ],
+      "rationale": "She can set up and finish a burst catch herself. Missing the root or being separated from allies leaves few defensive options against a coordinated all-in.",
+      "condition": null,
+      "context_notes": [],
+      "source_quality_notes": [],
+      "evidence": [
+        {
+          "signal": "independence",
+          "source_id": "mobalytics:combat:Lux",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b7a0bf1c18c00e63d6ab23e9fefa1e31763fa22729843d2203aa82839f761605",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lux/guide",
+          "source_reviewed_at": "2026-12-04"
+        },
+        {
+          "signal": "reliance_or_limitation",
+          "source_id": "mobalytics:combat:Lux",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "059c2dcb1a25368c6b5124c0b215cf4a1ad801c389b185232a4c00bccb11f286",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lux/guide",
+          "source_reviewed_at": "2026-12-04"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_ordinal_interpretation_of_cooperation_needs",
+      "caveat": "Editorial ordinal assessment, not a Mobalytics rating or a percentage. One guide role; builds, forms, matchup and game state can change cooperation needs. Low does not mean solo winning, and high does not mean weak. Not a validated quiz weight."
     }
   },
   "analysis": {

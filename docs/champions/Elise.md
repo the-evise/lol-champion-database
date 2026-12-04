@@ -29,6 +29,20 @@ Once a Noxian noblewoman, Elise became a spiderlike predator after encountering 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Low** · jungle guide · medium confidence.
+
+Her own ranged catch, burst follow-up and evasive spider tool let her create early opportunities. Allied damage helps conversions, but her setup is not supplied solely by teammates.
+
+Cooperation needs: Comparatively independent default plan.
+
+Careless use of the escape tool can remove that independence.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/elise/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: jungle. Primary indicates editorial emphasis, not measured strength.

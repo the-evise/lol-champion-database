@@ -29,6 +29,18 @@ Karma embodies a recurring Ionian soul and inherits memories from previous lives
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**High** · support guide · medium confidence.
+
+Her support game plan increasingly centres on shielding and speeding teammates. The guide prioritises using the empowered defensive tool on allies during team fights.
+
+Cooperation needs: Teammates supplying damage, Shared timing or positioning.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/karma/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: support. Primary indicates editorial emphasis, not measured strength.

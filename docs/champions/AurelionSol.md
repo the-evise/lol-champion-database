@@ -29,6 +29,20 @@ A celestial creator of stars, Aurelion Sol was deceived by Targon's Aspects and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Teammate dependence
+
+**Medium** · mid guide · low confidence.
+
+He supplies sustained damage and area utility from a grouped position. Allies occupying the front of the fight help him remain alive long enough to keep casting.
+
+Cooperation needs: Allied space or protection, Allied response to a commitment or catch.
+
+Provisional: the guide mixes current stacking references with older ability advice.
+
+[Mobalytics](https://mobalytics.gg/lol/champions/aurelionsol/guide) · Annotation review: 2026-12-04.
+
+[Rating rubric, evidence and quiz limits](../TEAMMATE_DEPENDENCE.md).
+
 ## Team contributions
 
 Guide role: mid. Primary indicates editorial emphasis, not measured strength.
