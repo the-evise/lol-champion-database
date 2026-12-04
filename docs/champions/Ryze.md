@@ -29,6 +29,20 @@ Ryze searches for World Runes because he understands the disasters their misuse 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep cycling abilities while moving and maintaining a safe fighting position. | — |
+| Burst damage | secondary | Concentrate repeated spell combinations onto an exposed target. | — |
+| Allied support | secondary | Use the ultimate to reposition nearby allies for a coordinated map play. | Requires safe vision and coordinated use of the portal. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ryze/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

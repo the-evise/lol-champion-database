@@ -29,6 +29,20 @@ Tahm Kench moves through Runeterra as a charming demon whose hospitality conceal
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Peel and disengage | primary | Prioritise counter-engaging and removing danger from a threatened ally. | — |
+| Allied support | secondary | Use the ultimate to save an ally during a fight. | — |
+| Frontline | secondary | Use his defensive health conversion to absorb pressure in front of teammates. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/tahmkench/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

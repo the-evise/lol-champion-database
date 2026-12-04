@@ -29,6 +29,19 @@ Twitch is a mutated Zaunite rat who embraces the filth others reject. He scaveng
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Use the ultimate and repeated attacks to damage several grouped enemies. | — |
+| Pick setup | secondary | Work with allies to punish an exposed opponent before a major objective. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/twitch/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

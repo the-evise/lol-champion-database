@@ -29,6 +29,20 @@ After Noxus destroyed his clan and enslaved him as an arena fighter, Alistar sur
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Start close-range fights with his knockup combo and frontline for teammates. | — |
+| Frontline | secondary | Absorb incoming pressure during a coordinated dive or team fight. | — |
+| Peel and disengage | secondary | After committing, return to the carries and disrupt enemies threatening them. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/alistar/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

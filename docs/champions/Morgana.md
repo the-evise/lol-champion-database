@@ -29,6 +29,20 @@ Morgana rejects an uncompromising celestial identity in favor of human feeling. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Land a root from an unseen position to set up allied damage. | — |
+| Allied support | secondary | Shield an ally from crowd control so they can maintain their role in combat. | — |
+| Peel and disengage | secondary | Prioritise keeping allied damage dealers alive when enemies commit onto them. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/morgana/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

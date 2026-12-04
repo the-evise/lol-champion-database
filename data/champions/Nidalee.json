@@ -288,6 +288,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "ranged_pressure",
+      "tags": [
+        "ranged_pressure",
+        "burst_damage",
+        "objective_taking"
+      ],
+      "contributions": [
+        {
+          "tag": "ranged_pressure",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": "Human form spear pressure.",
+          "mechanism": null,
+          "evidence": "Threaten opponents from range with Q before committing to the follow-up.",
+          "source_id": "counters:Nidalee",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nidalee/counters",
+          "source_locator": "Page text > paragraph 9",
+          "source_evidence_sha256": "1932e5960b0148312efe0032ad55f30ec626e34e074bb613374dfe3af229e3cf",
+          "source_reviewed_at": "2026-12-02",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Convert a successful opening into concentrated damage against a vulnerable target.",
+          "source_id": "mobalytics:combat:Nidalee",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nidalee/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 1",
+          "source_evidence_sha256": "7eb217b766bb8185670743d9743b8cd15df9bbeb9ea8660704283356bf72f6f7",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "objective_taking",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": "damage_speed",
+          "evidence": "Use her kit's early objective damage to threaten Dragon or Herald.",
+          "source_id": "mobalytics:combat:Nidalee",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nidalee/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "60746ec0c11785c4eec5cdb3d10147faf1d762320c1bf68849e957e0aa48dd16",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

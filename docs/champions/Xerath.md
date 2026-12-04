@@ -29,6 +29,20 @@ Xerath is an Ascended being of magical energy released after a long imprisonment
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Ranged pressure | primary | Maintain distance and use repeated long-range spells to reduce enemy health. | — |
+| Siege pressure | secondary | Clear waves and harass defenders so allies can pressure or hold a structure. | — |
+| Pick setup | secondary | Land a stun on an exposed important target to enable allied damage. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/xerath/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

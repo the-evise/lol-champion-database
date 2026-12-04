@@ -323,6 +323,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "backline_access",
+      "tags": [
+        "backline_access",
+        "initiation",
+        "side_lane_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "backline_access",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Approach from a flank to reach the enemy carry line during the ultimate window.",
+          "source_id": "mobalytics:combat:Volibear",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/volibear/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "a148139a3b5a5c8124578d5ab8915f4c14d6b98042b46c95e4701274e658fe62",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to enable a coordinated tower-dive opening for teammates.",
+          "source_id": "mobalytics:combat:Volibear",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/volibear/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "58340fb0d88564d2d5895c502cc1e1cdfab0a6abcd636ee2e7b05ed0a91f97f6",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Pressure side objectives while retaining the option to join a team fight.",
+          "source_id": "mobalytics:combat:Volibear",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/volibear/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "ca241417397423decb22709dd92e59d0cd39891ec03b3bec3ed830e36d79b01c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

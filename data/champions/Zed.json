@@ -367,6 +367,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "pick_setup",
+        "side_lane_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a concentrated spell combination to heavily damage an exposed target.",
+          "source_id": "mobalytics:combat:Zed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zed/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a2d4bb8c67caa6c1d08d390baa494b1e6b66d9ba78d5113ef68711b8082393f0",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Ambush isolated opponents from an unexpected approach.",
+          "source_id": "mobalytics:combat:Zed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zed/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "0d2e20edab583244aaf42f76f4195697b01fefee28d00420b39165842959ec04",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Maintain a side-lane threat while allies hold the centre of the map.",
+          "source_id": "mobalytics:combat:Zed",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zed/guide",
+          "source_locator": "Game plan > Early game > paragraph 3",
+          "source_evidence_sha256": "6c99115fe1f0d15e2eee064565ea2d0d5f91538bb8cbee10e5d8c8a091f41125",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

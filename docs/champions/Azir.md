@@ -29,6 +29,21 @@ Azir's imperial ambitions ended in betrayal at the moment of his intended Ascens
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep dealing repeated soldier damage while maintaining enough room to operate. | — |
+| Area control | secondary | Use soldiers to control an area and make enemy approaches difficult. | — |
+| Siege pressure | secondary | Keep pressure on lane towers while soldiers make the approach difficult to contest. | — |
+| Initiation | secondary | Use the ultimate offensively to start a fight when the opportunity fits. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/azir/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

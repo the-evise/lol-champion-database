@@ -298,6 +298,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "burst_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Land a ranged stun on an exposed opponent before following with damage.",
+          "source_id": "mobalytics:combat:Elise",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/elise/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7a15c5c98a3f67002ab3cdf081283f87c789cada47b372081ab05941520cf1fb",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Follow a successful catch with concentrated damage against squishy enemies.",
+          "source_id": "mobalytics:combat:Elise",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/elise/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "62a3d909766505fbabbadad1534ebce85a5a7b2e1d68383cd5ce89980fc87da7",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

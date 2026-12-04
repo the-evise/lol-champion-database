@@ -29,6 +29,19 @@ Created as a weapon by the Black Rose, Briar spent years confined because her hu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Approach from a flank so the ultimate threatens the enemy backline. | — |
+| Pick setup | secondary | Use the long-range ultimate to threaten exposed enemies around the map. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/briar/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

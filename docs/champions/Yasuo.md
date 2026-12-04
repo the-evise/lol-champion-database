@@ -29,6 +29,19 @@ A false accusation forced Yasuo into flight and a fatal fight with his brother. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Maintain close-range damage while repositioning around the wind wall. | — |
+| Backline access | secondary | Use a flank to reach the enemy carry line during an allied fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/yasuo/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

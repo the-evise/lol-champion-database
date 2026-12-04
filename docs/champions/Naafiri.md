@@ -29,6 +29,19 @@ A Shuriman pack of dune hounds is directed by a darkin presence. Their shared hu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Concentrate an assassination attempt on a vulnerable squishy target. | — |
+| Pick setup | secondary | Hunt opponents travelling alone, especially when they move to ward. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/naafiri/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

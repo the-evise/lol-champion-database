@@ -323,6 +323,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "sustained_damage",
+      "tags": [
+        "sustained_damage",
+        "pick_setup",
+        "backline_access"
+      ],
+      "contributions": [
+        {
+          "tag": "sustained_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use damage and sustain to remain in combat and reach further takedown opportunities.",
+          "source_id": "mobalytics:combat:Viego",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viego/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 2",
+          "source_evidence_sha256": "adca92fdaec96dd6c67055377d6d778f30370bdf7c327db5b58e9fb759ee0985",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch an exposed enemy with W while approaching through concealment.",
+          "source_id": "mobalytics:combat:Viego",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viego/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 3",
+          "source_evidence_sha256": "0b193a4e45c2ef23152c6c28e69890e9bed251256bd743d88e3d3cc4f70e8f09",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Approach through a flank and threaten a carry with a finishing window.",
+          "source_id": "mobalytics:combat:Viego",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/viego/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "608bbf544694b3b8c18f45b364ebd0500daa5883d4cf37023bd636acfc7c4311",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

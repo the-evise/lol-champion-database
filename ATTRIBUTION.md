@@ -47,3 +47,7 @@ Early/mid/late potential labels and brief original summaries draw on individuall
 ## Combat pattern annotations
 
 Combat patterns are original editorial interpretations of Mobalytics guide descriptions, with selected Mobalytics combo/counterplay pages and Riot Games ability explanations as supplements. They are not standardized labels supplied by Mobalytics or Riot. Brief original evidence paraphrases and paragraph fingerprints accompany the assignments; original page text and video content are not redistributed. Exact source URLs and roles are recorded in [combat source metadata](data/combat_source_metadata.json); definitions and scope are in [the methodology](docs/COMBAT_PATTERNS.md).
+
+## Team contribution annotations
+
+Team contribution categories are original editorial interpretations of individually linked Mobalytics descriptions and selected Riot ability explanations. Relevant combat evidence is reused with explicit provenance; additional paragraphs support team and map jobs. Original page text is not redistributed. [Team source metadata](data/team_source_metadata.json) records source review dates, roles and paragraph fingerprints separately from annotation dates; [the methodology](docs/TEAM_CONTRIBUTIONS.md) defines the categories and limits.

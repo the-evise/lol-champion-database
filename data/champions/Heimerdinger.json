@@ -321,6 +321,83 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "area_control",
+      "tags": [
+        "area_control",
+        "ranged_pressure",
+        "burst_damage",
+        "siege_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "area_control",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Fight within prepared turret coverage so enemy approaches become costly.",
+          "source_id": "mobalytics:combat:Heimerdinger",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/heimerdinger/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "19eee78d6aa2454ea63d18a2b15d1cb8054a3687697557af2eab797a6aa3edec",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use ranged rockets to harass without giving up the turret position.",
+          "source_id": "mobalytics:combat:Heimerdinger",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/heimerdinger/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0c71e3de93f27ca3b10d20b1b7bd2b5b3238af0afbec1ff336a5f955a1489ebd",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Threaten concentrated spell damage when an enemy enters his prepared position.",
+          "source_id": "mobalytics:combat:Heimerdinger",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/heimerdinger/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0c71e3de93f27ca3b10d20b1b7bd2b5b3238af0afbec1ff336a5f955a1489ebd",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "siege_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use an empowered turret setup to help pressure structures from a prepared position.",
+          "source_id": "mobalytics:combat:Heimerdinger",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/heimerdinger/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "1258a926916ea3191a90710431b9728321b493faeedac1a52e1cab7fa7e5956b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

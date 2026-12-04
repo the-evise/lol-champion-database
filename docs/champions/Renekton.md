@@ -29,6 +29,20 @@ Renekton was an honored Ascended commander before a long imprisonment shattered 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Side-lane pressure | primary | Threaten side objectives and duel the defender when the team is spread out. | — |
+| Backline access | secondary | Approach from a flank so a carry has less time to react to the commitment. | — |
+| Frontline | secondary | Occupy a close fight while dealing damage and absorbing return pressure. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/renekton/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

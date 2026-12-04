@@ -29,6 +29,20 @@ Gragas travels the Freljord searching for ingredients for an ideal brew. His ent
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Use an unexpected dash and displacement to create an allied opening. | — |
+| Peel and disengage | secondary | Interrupt enemy movement and dashes before they reach allies. | — |
+| Frontline | secondary | Use a tank-oriented build to survive longer while occupying space for the team. | Tank-oriented build. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/gragas/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

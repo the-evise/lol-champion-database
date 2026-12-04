@@ -29,6 +29,19 @@ Sarah Fortune became a feared Bilgewater captain after Gangplank murdered her fa
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Land a protected ultimate channel to concentrate damage into a short fight window. | — |
+| Ranged pressure | secondary | Use Q and E to lower enemy health before committing. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/missfortune/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

@@ -302,6 +302,53 @@
         "The early-game section includes lane-rotation advice; that later-phase instruction is omitted from the early summary."
       ],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "backline_access",
+      "tags": [
+        "backline_access",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "backline_access",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a flank to threaten priority enemies behind the frontline.",
+          "source_id": "mobalytics:combat:Yone",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yone/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "35f90de6f3cc0ec17036321b2e69a6bb65986ee3fd15684f1e8e77d3265c9de4",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use an ultimate opening from concealment to catch a vulnerable opponent.",
+          "source_id": "mobalytics:combat:Yone",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yone/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 1",
+          "source_evidence_sha256": "617513d6aebac2037717e186250858067079cfb67eb0ee6571d57d3e081c0957",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [
+        "The early-game section includes lane-rotation advice; that later-phase instruction is omitted from the early summary."
+      ],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

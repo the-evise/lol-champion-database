@@ -335,6 +335,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "backline_access",
+      "tags": [
+        "backline_access",
+        "burst_damage",
+        "initiation"
+      ],
+      "contributions": [
+        {
+          "tag": "backline_access",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a flank and dash sequence to shut down an enemy carry.",
+          "source_id": "mobalytics:combat:Diana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/diana/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "0df662a2c44110a4737b692120514ddf3d553e87beec9bc7f5858fd8df5c7f70",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Concentrate damage onto a vulnerable target after landing Q.",
+          "source_id": "mobalytics:combat:Diana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/diana/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3054084c7c3790bb4a90a83d31073acf29fff98c3712ec8deda2b1c976417165",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Flank into a clustered enemy group to give teammates a fight opening.",
+          "source_id": "mobalytics:combat:Diana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/diana/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "e2affe4bb0db442193b941262e270a33b1bec11dfbdaa6070d9f1a6d5ad65b0b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

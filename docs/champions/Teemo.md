@@ -29,6 +29,20 @@ Teemo leads the Bandle Scouts in exploring Runeterra, collecting merit badges, a
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Area control | primary | Place mushrooms on likely routes to punish enemy movement through the map. | — |
+| Ranged pressure | secondary | Use ranged attacks and Q harassment while moving in and out of concealment. | — |
+| Vision and information | secondary | Use prepared mushrooms to gain warning of movement through important routes. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/teemo/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

@@ -29,6 +29,20 @@ Master Yi's training joins mental discipline with extraordinary physical skill. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep attacking and using repeated Q access as takedowns extend the fight. | — |
+| Backline access | secondary | Follow allied frontline pressure to threaten the opposing carry line. | — |
+| Objective taking | secondary | Convert an item lead into rapid neutral-objective damage. | Requires sufficient items or a lead; not a guaranteed solo attempt. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/masteryi/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

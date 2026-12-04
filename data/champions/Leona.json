@@ -319,6 +319,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Commit crowd control to start a fight when teammates can follow.",
+          "source_id": "mobalytics:combat:Leona",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/leona/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "5699b112b0b798d4e2724aeec36a7174e4fe0f7dea738fc29e125bfe3c4e749d",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to catch an exposed opponent before a larger fight.",
+          "source_id": "mobalytics:combat:Leona",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/leona/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "b8507fd0e57a6e78d058b8d83ddfe3e980972a20a170af5995c99ed52bc172c7",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

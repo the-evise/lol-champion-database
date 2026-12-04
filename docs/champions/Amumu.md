@@ -29,6 +29,21 @@ Shuriman legends describe a bandaged wanderer seeking companionship while a curs
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Lock several grouped enemies down so teammates can follow the initiation. | — |
+| Peel and disengage | secondary | Return to the carries when enemy divers threaten them after the ultimate. | — |
+| Pick setup | secondary | Catch an exposed opponent with Bandage Toss before taking an objective. | — |
+| Frontline | secondary | Use a tank build to absorb pressure while the team follows the initiation. | Tank-oriented build. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/amumu/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

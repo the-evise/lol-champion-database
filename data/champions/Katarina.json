@@ -319,6 +319,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "backline_access",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a damage rotation to remove squishy targets during a short opening.",
+          "source_id": "mobalytics:combat:Katarina",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/katarina/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 2",
+          "source_evidence_sha256": "2123a23ba160aa8e169b9c224e86105ca4599793d913c01e498c5f980c9fb261",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Enter from a flank to reach vulnerable targets after a fight has opened.",
+          "source_id": "mobalytics:combat:Katarina",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/katarina/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 3",
+          "source_evidence_sha256": "a15f5318f79ef13d6f1e21ee91db0e8bab8ed677a0f14f724178ce2203f7ca59",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch an isolated opponent before turning attention to a larger fight.",
+          "source_id": "mobalytics:combat:Katarina",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/katarina/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "bf3d100575f75375d1049f72974c39e85231b118b45cb2d1d97e4514bee6f6b4",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

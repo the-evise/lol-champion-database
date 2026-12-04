@@ -29,6 +29,20 @@ K'Sante protects Nazumah against enormous beasts and hostile Ascended. A broken 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Frontline | primary | Absorb pressure ahead of allied damage dealers during a grouped fight. | — |
+| Pick setup | secondary | Use the ultimate to remove an important enemy from their position. | — |
+| Sustained damage | secondary | Chain attacks and crowd control to keep a target in a continuing fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ksante/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

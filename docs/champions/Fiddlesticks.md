@@ -29,6 +29,20 @@ An ancient entity stalks frightened communities through a crude, almost human fo
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Use an unseen flank and area crowd control to open a fight. | — |
+| Pick setup | secondary | Punish an opponent who moves too far forward with an ultimate ambush. | — |
+| Vision and information | secondary | Use effigies to support information and clear vision around an ambush route. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/fiddlesticks/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

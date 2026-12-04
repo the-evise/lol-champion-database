@@ -29,6 +29,21 @@ Orianna's failing human body was gradually replaced with clockwork after an acci
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Area control | primary | Use the ball's position to make parts of the battlefield unsafe. | — |
+| Initiation | secondary | Land the ultimate on a grouped enemy team to create an allied opening. | — |
+| Allied support | secondary | Use shielding and movement support to help allies survive and reposition. | — |
+| Ranged pressure | secondary | Harass repeatedly during lane without committing to a close fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/orianna/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

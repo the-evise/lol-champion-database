@@ -260,6 +260,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "siege_pressure",
+        "sustained_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to lock down an important exposed target.",
+          "source_id": "mobalytics:combat:Malzahar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/malzahar/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "5d641e07618ad07ebc037480d749ca17e2dc7c4ea9ac15d51555943c335f2ad9",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "siege_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use wave clear to hold pressure on the enemy tower.",
+          "source_id": "mobalytics:combat:Malzahar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/malzahar/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7db33df0ef144cab791caa143714c9cb80b1e68b246b2005d781bfce9709a71a",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Keep applying damage from repeated Q and E cycles as a fight continues.",
+          "source_id": "mobalytics:combat:Malzahar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/malzahar/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 3",
+          "source_evidence_sha256": "16dc15311dba13791ea1bfcf08420bb34c885ea523705ec65bc7f6eef9b5afca",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

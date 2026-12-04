@@ -29,6 +29,19 @@ Xayah fights to protect the vastaya and restore the magic she sees as their birt
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep attacking and repositioning through a sustained team fight. | — |
+| Area control | secondary | Use feather placement and recall pressure to threaten clustered enemies. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/xayah/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

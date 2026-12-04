@@ -338,6 +338,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "backline_access",
+        "side_lane_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Lock a vulnerable carry into an ultimate and create a focused kill opportunity.",
+          "source_id": "mobalytics:combat:Camille",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/camille/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 1",
+          "source_evidence_sha256": "804f9f86a2542620fec7220784b5eff4e5d5bd0efedeb1cccbf166ac05e0f846",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Flank with mobility to reach a key enemy behind the frontline.",
+          "source_id": "mobalytics:combat:Camille",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/camille/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "5832323ecaab0b8a460118553e426564257603833e9ef4820f574c3a61169f0c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Threaten a side lane and duel defenders while remaining ready to join allies.",
+          "source_id": "mobalytics:combat:Camille",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/camille/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "f6a9f77d7ac70404d8ca18ce00c3031e403e122b005d23ed56bceb8283eec132",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

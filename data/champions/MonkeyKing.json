@@ -298,6 +298,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "sustained_damage",
+        "backline_access"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Approach unseen and apply crowd control so teammates can follow the initiation.",
+          "source_id": "mobalytics:combat:MonkeyKing",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/monkeyking/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "d510ed0983ed14b53ff127a4f36be9274b9fac3008f2c80c7d355b9af0465e8f",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Stay in range and use repeated attacks and spells to win a longer exchange.",
+          "source_id": "mobalytics:combat:MonkeyKing",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/monkeyking/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "a214437f8448441152d37f75162237a4f0620cf23b8d863b70144c635c73b2ae",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Approach through concealment to reach the enemy carry line before allied follow-up.",
+          "source_id": "mobalytics:combat:MonkeyKing",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/monkeyking/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "22b83ae2dd558d906914da9d43fbf4d0eda0c435dd3f68271118454b0c4465b1",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

@@ -306,6 +306,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "burst_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Punish an exposed opponent and create an early numbers advantage.",
+          "source_id": "mobalytics:combat:Pyke",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pyke/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 2",
+          "source_evidence_sha256": "f021887930e4809823579fd94c27a8da36f1d43ec3b65584702f1ac958f071aa",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Finish vulnerable opponents with an execute during a short combat opening.",
+          "source_id": "mobalytics:combat:Pyke",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/pyke/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "c81c9a9caa8576aa44080c51e042b1d2f944b15c037b556467178f043b4b192c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

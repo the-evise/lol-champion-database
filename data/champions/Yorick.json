@@ -313,6 +313,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "side_lane_pressure",
+      "tags": [
+        "side_lane_pressure",
+        "sustained_damage"
+      ],
+      "contributions": [
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the Maiden and summoned pressure to threaten side structures while allies act elsewhere.",
+          "source_id": "mobalytics:combat:Yorick",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yorick/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "f78c8dbf1606bd1f5d4b7c7d06d03926d8537a7e0e6178e8f096ba3e002eeb5b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": "Maiden availability matters.",
+          "mechanism": null,
+          "evidence": "Fight with the Maiden active to maintain damage across a prolonged duel.",
+          "source_id": "mobalytics:combat:Yorick",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/yorick/guide",
+          "source_locator": "Weaknesses > paragraph 1",
+          "source_evidence_sha256": "6d6cba0ff677f4f74706e73dd31298e922012fec4fa423ad0ae50f2b314d0e4d",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

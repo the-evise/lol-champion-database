@@ -29,6 +29,21 @@ A longtime Piltover councilor and inventor, Heimerdinger has seen innovation bri
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Area control | primary | Fight within prepared turret coverage so enemy approaches become costly. | — |
+| Ranged pressure | secondary | Use ranged rockets to harass without giving up the turret position. | — |
+| Burst damage | secondary | Threaten concentrated spell damage when an enemy enters his prepared position. | — |
+| Siege pressure | secondary | Use an empowered turret setup to help pressure structures from a prepared position. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/heimerdinger/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

@@ -29,6 +29,20 @@ A vastaya who absorbs emotions and memories through consumed life essence, Ahri 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Catch exposed enemies with Charm and use mobility to reach them. | — |
+| Burst damage | secondary | Ambush a vulnerable target and follow Charm with concentrated damage. | — |
+| Backline access | secondary | Approach from a flank to threaten a carry behind the frontline. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ahri/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

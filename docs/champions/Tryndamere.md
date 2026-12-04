@@ -29,6 +29,19 @@ The destruction of his clan drove Tryndamere toward revenge and relentless comba
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Side-lane pressure | primary | Draw defenders into a side lane and threaten them in an isolated duel. | — |
+| Sustained damage | secondary | Keep attacking through a duel while the ultimate extends the survival window. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/tryndamere/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

@@ -328,6 +328,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "ranged_pressure",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use Q healing during combat to keep the carry able to fight.",
+          "source_id": "mobalytics:combat:Senna",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/senna/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 2",
+          "source_evidence_sha256": "bec4bfce64a022b63bd5e5a5378c99799bca258aecb085b98681103e852b8988",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Harass from long range while collecting passive value.",
+          "source_id": "mobalytics:combat:Senna",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/senna/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "e46e1b8bcd7211681eb94d42f06435c80a36033a709271f1c2d20d64499d7b69",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch several opponents with a root or surprise an exposed target from concealment.",
+          "source_id": "mobalytics:combat:Senna",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/senna/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "6108f8a9b52336ad702e88fe9754adfd0ca4f683bf51556a397fd85696f8f7d1",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

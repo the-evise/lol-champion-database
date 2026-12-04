@@ -298,6 +298,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "backline_access",
+      "tags": [
+        "backline_access",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "backline_access",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Commit to a vulnerable backline target and use the ultimate as a finishing tool.",
+          "source_id": "mobalytics:combat:RekSai",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/reksai/guide",
+          "source_locator": "Power Spikes > Early game > paragraph 2",
+          "source_evidence_sha256": "f513da1623a8e72cd8232f1e97b87c610d790c28935dedad2845b4f46bee5fa9",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use unexpected gank paths to reach an exposed opponent.",
+          "source_id": "mobalytics:combat:RekSai",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/reksai/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b8d62fbb58b98a94bca3635abf0f6790a400937c8601ae2f64dd096644aa7d5b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

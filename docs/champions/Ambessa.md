@@ -29,6 +29,20 @@ Ambessa leads the Medarda family and commands Noxian forces with calculated forc
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Use the ultimate to reach and isolate an important enemy carry. | — |
+| Pick setup | secondary | Use the ultimate to isolate an important enemy for allied follow-up. | — |
+| Side-lane pressure | secondary | Pressure a side lane in parallel with allies to spread enemy defenders apart. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ambessa/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

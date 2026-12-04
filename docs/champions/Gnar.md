@@ -29,6 +29,20 @@ Released after millennia frozen in True Ice, Gnar encounters the modern world wi
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Time a transformation to jump into grouped opponents with area crowd control. | Mega Gnar form, with Rage managed before the fight. |
+| Frontline | secondary | Use the durable form to absorb pressure and protect allied damage dealers. | Mega Gnar; durability also depends on the build. |
+| Side-lane pressure | secondary | Apply side-lane pressure while teammates threaten a siege elsewhere. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/gnar/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

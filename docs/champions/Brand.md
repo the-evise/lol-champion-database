@@ -29,6 +29,19 @@ Kegan Rodhe became Brand after betraying his companions to seize a World Rune. T
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Combine spells to heavily damage a target during a short opening. | — |
+| Ranged pressure | secondary | Harass from range with repeated spells before enemies can commit. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/brand/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

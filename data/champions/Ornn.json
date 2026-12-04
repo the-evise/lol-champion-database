@@ -301,6 +301,83 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "frontline",
+        "peel",
+        "ally_enabling"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to create a multi-target knockup and allied follow-up.",
+          "source_id": "mobalytics:combat:Ornn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ornn/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "ee6ff15fbe3d12b3b91a8f8a4cb864e485268a0dd3ea3058d0bd558b4603fe26",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use late-fight durability to absorb pressure ahead of allied damage dealers.",
+          "source_id": "mobalytics:combat:Ornn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ornn/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 3",
+          "source_evidence_sha256": "5ec3b5ea4d53e9d658bc55d163b7f4a67ae9179a520fd75ed7d960d36959d668",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Keep nearby threats off allied carries during a team fight.",
+          "source_id": "mobalytics:combat:Ornn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ornn/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "4855040b7a3f5f26424c0b0171281c5fad61f8c3973e586aa7b7ffb737147162",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Improve allied item power through the passive upgrade system.",
+          "source_id": "mobalytics:combat:Ornn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ornn/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "54d4aa93c469f35e193699fc88a437fd867ef3d37b68145d5ecea86228156b65",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

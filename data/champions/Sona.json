@@ -302,6 +302,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "initiation"
+      ],
+      "contributions": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Maintain healing and shields across a continuing team fight.",
+          "source_id": "mobalytics:combat:Sona",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sona/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "d741271c3f9531bb938544a3ee6d90a7bf8419918425932592bef060972d63c8",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use an area ultimate to create a commitment window that teammates can follow.",
+          "source_id": "mobalytics:combat:Sona",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/sona/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "4e9fd6553f12babedd4fd50c42fa70af5bef12e744d89e071afcdd6670759b78",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

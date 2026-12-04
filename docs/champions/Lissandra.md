@@ -29,6 +29,19 @@ Lissandra's Frostguard presents her as a source of wisdom and healing. Beneath t
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Use reliable lockdown to catch an exposed target for allied follow-up. | — |
+| Initiation | secondary | Approach from a flank to create a crowd-control opening in a team fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/lissandra/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

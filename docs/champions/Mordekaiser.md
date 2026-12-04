@@ -29,6 +29,20 @@ Mordekaiser has repeatedly returned from death and built power through necromanc
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Side-lane pressure | primary | Pressure a side lane and duel whoever attempts to stop the push. | — |
+| Sustained damage | secondary | Stay close for a prolonged duel while shielding and healing sustain the fight. | — |
+| Pick setup | secondary | Use the ultimate to isolate an important opponent into a duel. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/mordekaiser/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

@@ -315,6 +315,83 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "side_lane_pressure",
+      "tags": [
+        "side_lane_pressure",
+        "pick_setup",
+        "burst_damage",
+        "ranged_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Pressure side objectives and threaten isolated defenders instead of forcing a frontal fight.",
+          "source_id": "mobalytics:combat:Quinn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/quinn/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "ca241417397423decb22709dd92e59d0cd39891ec03b3bec3ed830e36d79b01c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Roam to catch an isolated and vulnerable opponent.",
+          "source_id": "mobalytics:combat:Quinn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/quinn/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "227aa994f855dbd7ca2705a76e69061f948b94f6c6e48192056c7cc44c9f24cc",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Concentrate damage on a squishy target caught without protection.",
+          "source_id": "mobalytics:combat:Quinn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/quinn/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "227aa994f855dbd7ca2705a76e69061f948b94f6c6e48192056c7cc44c9f24cc",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a range advantage to wear melee opponents down during lane.",
+          "source_id": "mobalytics:combat:Quinn",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/quinn/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d9ec5aa47724a160e313248ebf99e596b29e6b5f550a6f052846c7f2c100a47d",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

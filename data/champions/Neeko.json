@@ -310,6 +310,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "pick_setup",
+        "ranged_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use area crowd control and the ultimate to create a teamfight opening.",
+          "source_id": "mobalytics:combat:Neeko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/neeko/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0583e5b006ed4926303aed085d9fda4f030a8a44ce06dd29415beab06a7a8580",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Turn a landed root into a focused kill with the ultimate.",
+          "source_id": "mobalytics:combat:Neeko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/neeko/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7c817f2f549517293b83091fe8055232c796239aba150a762bb434cf7af2a44a",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Harass opponents repeatedly with Q and E in lane.",
+          "source_id": "mobalytics:combat:Neeko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/neeko/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "b7a75e513b9a3f600542342879ad8d6eb2ce77e122396807d5a62761671b0d2c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

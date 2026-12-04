@@ -29,6 +29,19 @@ Graves is an outlaw with a quick temper and a personal code of criminal honor. A
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Fight near terrain to concentrate Q and attack damage onto a target. | — |
+| Sustained damage | secondary | Keep attacking through a skirmish while repositioning away from threats. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/graves/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

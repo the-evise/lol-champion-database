@@ -29,6 +29,21 @@ Singed sells exceptional alchemical skill with little concern for its victims. H
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Frontline | primary | Use the ultimate's defensive stats to occupy space ahead of the team. | — |
+| Sustained damage | secondary | Keep moving through a fight while applying continuing damage. | — |
+| Side-lane pressure | secondary | Pressure a side objective between grouped fights. | — |
+| Initiation | secondary | Run toward the backline to disrupt carries and create allied follow-up. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/singed/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

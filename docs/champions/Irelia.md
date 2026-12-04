@@ -29,6 +29,20 @@ Irelia transformed traditional Ionian dance into a method of fighting Noxian inv
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Side-lane pressure | primary | Force attention toward a side lane and threaten the defender in a duel. | — |
+| Sustained damage | secondary | Fight with the passive stacked and keep attacking through the skirmish. | — |
+| Initiation | secondary | Use the ultimate's control to create a window that teammates can follow. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/irelia/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

@@ -29,6 +29,21 @@ Shen leads the Kinkou and seeks judgment unclouded by personal feeling. His task
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Allied support | primary | Use the ultimate to protect a threatened teammate and join their fight. | — |
+| Peel and disengage | secondary | Block attack pressure and use crowd control to protect a carry. | — |
+| Side-lane pressure | secondary | Maintain side-lane pressure while keeping the ultimate available to assist an ally. | — |
+| Initiation | secondary | Catch opponents with a taunt so teammates can follow the opening. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/shen/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

@@ -29,6 +29,19 @@ As the youngest royal heir in Ixaocan, Qiyana seeks authority beyond her positio
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Concentrate a spell combo onto a vulnerable enemy carry. | — |
+| Initiation | secondary | Use terrain and a multi-target ultimate to turn a grouped fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/qiyana/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

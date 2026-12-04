@@ -290,6 +290,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "backline_access",
+      "tags": [
+        "backline_access",
+        "sustained_damage",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "backline_access",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a flank to reach enemy carries rather than fighting only their frontline.",
+          "source_id": "mobalytics:combat:XinZhao",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xinzhao/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "a148139a3b5a5c8124578d5ab8915f4c14d6b98042b46c95e4701274e658fe62",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use repeated attacks and spells to pressure an opponent through a duel.",
+          "source_id": "mobalytics:combat:XinZhao",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xinzhao/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7ba07110c3c85b4dc4c05006b20b813aa95eb3c92941b7e8c958ac911373cbce",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Return after the initial commitment to disrupt enemies threatening allied carries.",
+          "source_id": "mobalytics:combat:XinZhao",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/xinzhao/guide",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "836febb97281c3021e443318ed377c11623b7c6a35715c0df8e7d93b297ccfcb",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

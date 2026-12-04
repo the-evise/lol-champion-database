@@ -321,6 +321,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "frontline",
+        "side_lane_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate charge to start a coordinated team fight.",
+          "source_id": "mobalytics:combat:Kled",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kled/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "6ebee28e3422f9798e9fecc41d1fa6d25f1c91ca028f42de8f8b6a4f0b83b7e3",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Take the initial combat pressure while allies follow the ultimate charge.",
+          "source_id": "mobalytics:combat:Kled",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kled/guide",
+          "source_locator": "Weaknesses > paragraph 3",
+          "source_evidence_sha256": "d4de0b5afcbe6480c28d4d42593361a5446e3da98f0d2bf050cccee77d5baf53",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Draw defenders toward a side lane while allies act elsewhere.",
+          "source_id": "mobalytics:combat:Kled",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/kled/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "2fe14c74617cc2181bb7a54f2ed529dab07a2bba79961ca51a51aeb2669dd4c1",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

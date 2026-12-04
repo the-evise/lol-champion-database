@@ -267,6 +267,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "frontline",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Start close-range fights with his knockup combo and frontline for teammates.",
+          "source_id": "mobalytics:combat:Alistar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/alistar/guide",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "b312cfba50f36babc940b57720443d8d30f4124cac081c6dd2ccc5960aa6faf9",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Absorb incoming pressure during a coordinated dive or team fight.",
+          "source_id": "mobalytics:combat:Alistar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/alistar/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "56bc4b437a60fe9f28dc0328220254adfe2629ed077714241806aa478206d64b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "After committing, return to the carries and disrupt enemies threatening them.",
+          "source_id": "mobalytics:combat:Alistar",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/alistar/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "4c43a549eec20a783c739fdef2ea89bde1df874bb4c50067aed155d05659f5e0",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

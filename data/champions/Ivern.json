@@ -292,6 +292,53 @@
         "The guide mislabels the shield ability; the summary avoids repeating the ability-slot claim."
       ],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use shields and supportive tools to keep allies fighting longer.",
+          "source_id": "mobalytics:combat:Ivern",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ivern/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a5d456a601795f678afe878f9fbde75edc0a658df7f9d082d85e105a5f7e8f98",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use Daisy and crowd control to catch an exposed opponent for teammates.",
+          "source_id": "mobalytics:combat:Ivern",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ivern/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "d045fab1262b61c7245a640553166b688d9fc73357c2a4c48fe3f0f6ddf4406e",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [
+        "The guide mislabels the shield ability; the summary avoids repeating the ability-slot claim."
+      ],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

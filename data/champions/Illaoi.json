@@ -322,6 +322,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "side_lane_pressure",
+      "tags": [
+        "side_lane_pressure",
+        "sustained_damage",
+        "area_control"
+      ],
+      "contributions": [
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Demand several defenders in a side lane so allies can pressure elsewhere.",
+          "source_id": "mobalytics:combat:Illaoi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/illaoi/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 1",
+          "source_evidence_sha256": "a6a1c8b7398d06fcf2acb35060f9c604fa9a3cefde25c9e58b5cd26228a1b669",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "sustained_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Sustain through close fights when several opponents remain in her ultimate area.",
+          "source_id": "mobalytics:combat:Illaoi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/illaoi/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "c4b9823eca67bf633fa39071d66ef15fd6a737b86d3ed6cea88dcca31e4e656c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "area_control",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Punish enemies who stay inside the tentacle and ultimate fighting area.",
+          "source_id": "mobalytics:combat:Illaoi",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/illaoi/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "d9fd1a419c06592133befe9dfc32f0af34f35218e0f49831823eaf7f76a0c263",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

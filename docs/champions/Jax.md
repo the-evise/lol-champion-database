@@ -29,6 +29,20 @@ The destruction of Icathia left Jax as the last surviving Kohari defender. Carry
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Side-lane pressure | primary | Draw defenders away from a grouped fight by persistently threatening a side lane. | — |
+| Sustained damage | secondary | Stay on a target long enough to build passive attack pressure. | — |
+| Initiation | secondary | Use a stun opening to let teammates commit onto the caught enemies. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/jax/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

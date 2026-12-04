@@ -294,6 +294,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Concentrate an assassination attempt on a vulnerable squishy target.",
+          "source_id": "mobalytics:combat:Naafiri",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/naafiri/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "fd2bdeaa6e3ae5778fc486c408814afbf1cc8671a4abf0b500830c14d73b0abe",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Hunt opponents travelling alone, especially when they move to ward.",
+          "source_id": "mobalytics:combat:Naafiri",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/naafiri/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "fd2bdeaa6e3ae5778fc486c408814afbf1cc8671a4abf0b500830c14d73b0abe",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

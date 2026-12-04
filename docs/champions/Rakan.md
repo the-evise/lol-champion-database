@@ -29,6 +29,19 @@ Rakan was known for performance, celebration, and disruption before dedicating h
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Initiation | primary | Use mobility and area charm to create an allied damage window. | — |
+| Peel and disengage | secondary | Return to allies and disrupt threats when the fight turns toward the carries. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/rakan/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

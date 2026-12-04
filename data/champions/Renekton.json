@@ -319,6 +319,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "side_lane_pressure",
+      "tags": [
+        "side_lane_pressure",
+        "backline_access",
+        "frontline"
+      ],
+      "contributions": [
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Threaten side objectives and duel the defender when the team is spread out.",
+          "source_id": "mobalytics:combat:Renekton",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/renekton/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "f954c105d742bea4214292f27e3b7aac1845f0cb04c764c026fb340aa9b2e446",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Approach from a flank so a carry has less time to react to the commitment.",
+          "source_id": "mobalytics:combat:Renekton",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/renekton/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "a148139a3b5a5c8124578d5ab8915f4c14d6b98042b46c95e4701274e658fe62",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Occupy a close fight while dealing damage and absorbing return pressure.",
+          "source_id": "mobalytics:combat:Renekton",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/renekton/guide",
+          "source_locator": "Power Spikes > Mid game > paragraph 2",
+          "source_evidence_sha256": "0b013fa8d4ae9b68bfda7828c14eb936706cc5eb658d6da249a0a7a89b82a0f9",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

@@ -29,6 +29,20 @@ Karma embodies a recurring Ionian soul and inherits memories from previous lives
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Allied support | primary | Shield and speed allies so they can survive and reposition. | — |
+| Ranged pressure | secondary | Use repeated Q pressure to create a health advantage before a fight. | — |
+| Peel and disengage | secondary | Use team shielding and movement speed to help allies disengage from danger. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/karma/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

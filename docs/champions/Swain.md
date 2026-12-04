@@ -29,6 +29,20 @@ Swain took control of Noxus after military defeat and injury, drawing new power 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Use regeneration and the ultimate to remain dangerous in a close, continuing fight. | — |
+| Pick setup | secondary | Extend allied crowd control and pull an exposed enemy closer. | — |
+| Vision and information | secondary | Scout contested space with W before teammates risk entering it. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/swain/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

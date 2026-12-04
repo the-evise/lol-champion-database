@@ -29,6 +29,19 @@ Milio discovered a form of fire magic that comforts rather than burns. He travel
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Allied support | primary | Use healing, shielding and the ultimate to keep allies active in a fight. | — |
+| Peel and disengage | secondary | Stop enemy initiation and help teammates recover from crowd control. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/milio/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

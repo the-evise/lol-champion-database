@@ -51,6 +51,12 @@ All **173 champions** now have a primary combat pattern and up to two secondary 
 
 The visual browser supports combat-pattern filtering and source-linked explanations. These tags support future preference matching; they are not validated quiz scores or strength rankings.
 
+## Team contributions
+
+All **173 champions** have one primary and up to three secondary team contributions: **464 assignments across 14 categories**, covering initiation, protection, damage, frontline space, backline access, information, objectives and map pressure. Each carries source-linked evidence, confidence and relevant form/build conditions. Objective damage and finishing tools are distinguished explicitly. Coverage applies to one reviewed guide role per champion.
+
+[Browse every champion's contribution](docs/TEAM_INDEX.md) · [JSON](data/champion_team_contributions.json) · [CSV](data/champion_team_contributions.csv) · [Method and definitions](docs/TEAM_CONTRIBUTIONS.md)
+
 ## What is included
 
 | Layer | Coverage | Contents |

@@ -29,6 +29,20 @@ Bored by predictable work in Piltover, Ziggs moved to Zaun after befriending Jin
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Siege pressure | primary | Use wave pressure and structure damage to open the map for teammates. | — |
+| Ranged pressure | secondary | Use repeated long-range Q pressure to wear opponents down. | — |
+| Area control | secondary | Use mines and displacement to make enemy approaches dangerous. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/ziggs/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

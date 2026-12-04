@@ -29,6 +29,20 @@ Shyvana is a half-dragon who saved Jarvan and joined Demacia's royal guard. Her 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Objective taking | primary | Use fast objective damage to convert a safe window into a team resource lead. | — |
+| Burst damage | secondary | Use a damage-oriented ultimate window to concentrate spell damage on carries. | Damage-oriented build; profile does not certify every build variant. |
+| Backline access | secondary | Approach from a flank during the ultimate window to threaten enemy carries. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/shyvana/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

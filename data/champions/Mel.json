@@ -283,6 +283,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "ranged_pressure",
+      "tags": [
+        "ranged_pressure",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "ranged_pressure",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use ranged spell pressure to reduce enemy health before a gank or fight.",
+          "source_id": "mobalytics:combat:Mel",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/mel/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "a4278e5e3e9ec7e5071480053a9d59a1b655b0b2279c58d703ccfe33462c6bd3",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Group with allies to punish an opponent who has moved away from their team.",
+          "source_id": "mobalytics:combat:Mel",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/mel/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "4aeef6f7fe1976e704a9e712198d0c87fa8fee0b953112f2ee7b2f5aada8c343",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

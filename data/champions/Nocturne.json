@@ -312,6 +312,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "backline_access",
+      "tags": [
+        "backline_access",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "backline_access",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use a flank and ultimate commitment to reach an enemy carry.",
+          "source_id": "mobalytics:combat:Nocturne",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nocturne/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "a148139a3b5a5c8124578d5ab8915f4c14d6b98042b46c95e4701274e658fe62",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to punish an opponent separated from their team.",
+          "source_id": "mobalytics:combat:Nocturne",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nocturne/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b74dca6caeb8ead98a90810c6cdf0a9fc7ddf4972297824e2e318c95c76b1707",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

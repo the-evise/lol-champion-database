@@ -322,6 +322,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "sustained_damage",
+      "tags": [
+        "sustained_damage",
+        "pick_setup",
+        "objective_taking"
+      ],
+      "contributions": [
+        {
+          "tag": "sustained_damage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Stay close to an opponent and maintain pressure through a sustained duel.",
+          "source_id": "mobalytics:combat:Udyr",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/udyr/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "3af41f854fa1ac70c6d862e3be4d644117650b7bca977492250a5bc3a761e23c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use movement and a stun to catch an exposed priority target.",
+          "source_id": "mobalytics:combat:Udyr",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/udyr/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "cd098641334123bad9c087e56eb46c2bb8432dd95f7ac259795fe9e02f7f9f4b",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "objective_taking",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": "damage_speed",
+          "evidence": "Use efficient objective damage to threaten an early Dragon window.",
+          "source_id": "mobalytics:combat:Udyr",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/udyr/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "171f18f6f16851ece6887bc9ca88e4601a0b34f62714c5c255a78d4331fa767f",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

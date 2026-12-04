@@ -29,6 +29,20 @@ Syndra discovered that a mentor supposedly teaching control was instead suppress
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Concentrate spells and the ultimate onto a vulnerable enemy carry. | — |
+| Pick setup | secondary | Use ranged crowd control to expose an important target. | — |
+| Ranged pressure | secondary | Harass repeatedly during lane before committing to a kill attempt. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/syndra/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

@@ -304,6 +304,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "ally_enabling",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Land a root from an unseen position to set up allied damage.",
+          "source_id": "mobalytics:combat:Morgana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/morgana/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7fc020739c283b3a950eeeaa4155243e42389cc23c09d95a3525da2783beda92",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Shield an ally from crowd control so they can maintain their role in combat.",
+          "source_id": "mobalytics:combat:Morgana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/morgana/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "aa26cd25a3f9b442770f9117aee22f913317499854e48a926665fd605f86bd00",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Prioritise keeping allied damage dealers alive when enemies commit onto them.",
+          "source_id": "mobalytics:combat:Morgana",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/morgana/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "b9372877ec811a4fd7805588ad998380d6128fc4dfb29c6d0b5d56aa33c3902e",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

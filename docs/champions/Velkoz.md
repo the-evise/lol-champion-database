@@ -29,6 +29,19 @@ Vel'Koz studies the physical world to discover weaknesses the Void can exploit. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Ranged pressure | primary | Repeat ranged spell pressure to reduce enemy health before a commitment. | — |
+| Burst damage | secondary | Use a full spell and ultimate window against opponents caught in a choke. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/velkoz/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

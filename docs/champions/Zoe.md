@@ -29,6 +29,20 @@ Zoe serves as Targon's cosmic messenger while approaching existence as an opport
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Use terrain to land a long-range sleep on an exposed opponent. | — |
+| Burst damage | secondary | Convert a sleep opening into concentrated damage against a vulnerable target. | — |
+| Ranged pressure | secondary | Harass repeatedly during lane while maintaining ranged threat. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zoe/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

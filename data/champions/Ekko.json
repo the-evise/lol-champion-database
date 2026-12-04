@@ -369,6 +369,85 @@
         "The guide mislabels an ability in one early-game instruction; the summary omits that instruction."
       ],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "pick_setup",
+        "backline_access",
+        "initiation"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Concentrate one spell rotation onto a vulnerable backline target.",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ekko/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "8c13306de4f20634d7e2b6150145b837cb5327f1c15fb89f392aaab1e16222d7",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Ambush an isolated opponent and convert the catch into an objective.",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ekko/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "0d2e20edab583244aaf42f76f4195697b01fefee28d00420b39165842959ec04",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Threaten a carry from an unexpected angle with a concentrated spell rotation.",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ekko/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "8c13306de4f20634d7e2b6150145b837cb5327f1c15fb89f392aaab1e16222d7",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Set up a stun from outside vision to let teammates follow.",
+          "source_id": "mobalytics:combat:Ekko",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/ekko/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "9f3b9681804694ba9d4d8b30387e43b06b8405a950a1ced1b771bdf8e8239fb3",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [
+        "The guide mislabels an ability in one early-game instruction; the summary omits that instruction."
+      ],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

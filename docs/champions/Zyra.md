@@ -29,6 +29,20 @@ Zyra arose from a magical catastrophe as a union of plant and human form. She sp
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Area control | primary | Make brush approaches and lane space dangerous without standing close to enemies. | — |
+| Ranged pressure | secondary | Use repeated spell and plant pressure to wear opponents down in lane. | — |
+| Pick setup | secondary | Use a root opening to expose several enemies to allied follow-up. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/zyra/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

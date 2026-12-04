@@ -29,6 +29,21 @@ Twisted Fate travels through gambling, deception, and charm. He projects a relax
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Use a gold-card catch and global positioning to set up a focused allied kill. | — |
+| Vision and information | secondary | Reveal enemy positions with the ultimate before the team commits to a map play. | — |
+| Ranged pressure | secondary | Use ranged Q pressure to damage opponents without a close commitment. | — |
+| Side-lane pressure | secondary | Use global mobility to maintain side pressure while threatening a catch elsewhere. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/twistedfate/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

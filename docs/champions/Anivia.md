@@ -29,6 +29,20 @@ Anivia is a Freljordian spirit whose repeated deaths and rebirths sustain her gu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Area control | primary | Use her wall and storm to deny routes and prevent enemy sieges. | — |
+| Siege pressure | secondary | Use repeated wave clear to pressure a tower or prevent an enemy siege. | — |
+| Peel and disengage | secondary | Keep the wall available to interrupt an enemy approach. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/anivia/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

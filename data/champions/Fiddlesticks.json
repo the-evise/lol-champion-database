@@ -305,6 +305,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "pick_setup",
+        "vision_information"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use an unseen flank and area crowd control to open a fight.",
+          "source_id": "mobalytics:combat:Fiddlesticks",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiddlesticks/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "0ef25e8e0de5c6ac07d13ecdfab278614229697756f5fe2a93b46391ac1411ce",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Punish an opponent who moves too far forward with an ultimate ambush.",
+          "source_id": "mobalytics:combat:Fiddlesticks",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiddlesticks/guide",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "1183422691149f227b5f4d77dde1384563f40eb31a7e2da5f89d0f04680c8cbe",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "vision_information",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use effigies to support information and clear vision around an ambush route.",
+          "source_id": "mobalytics:combat:Fiddlesticks",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fiddlesticks/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "0edb64a0a2179135378ffbd7a88b47eea272636e41bd4965431fa93c480c9a65",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

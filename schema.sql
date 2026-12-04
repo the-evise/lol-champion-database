@@ -53,6 +53,26 @@ CREATE TABLE IF NOT EXISTS champion_combat_patterns (
 CREATE INDEX IF NOT EXISTS combat_tag_lookup ON champion_combat_patterns(tag,role);
 CREATE UNIQUE INDEX IF NOT EXISTS combat_primary_lookup ON champion_combat_patterns(champion_id,role) WHERE prominence='primary';
 CREATE INDEX IF NOT EXISTS roles_lookup ON champion_roles(role,source_kind);
+CREATE TABLE IF NOT EXISTS champion_team_contributions (
+ champion_id TEXT NOT NULL REFERENCES champions(id),
+ role TEXT NOT NULL CHECK(role IN ('top','jungle','mid','bottom','support')),
+ tag TEXT NOT NULL CHECK(tag IN ('initiation','frontline','peel','ally_enabling','pick_setup','burst_damage','sustained_damage','backline_access','ranged_pressure','area_control','objective_taking','siege_pressure','side_lane_pressure','vision_information')),
+ prominence TEXT NOT NULL CHECK(prominence IN ('primary','secondary')),
+ confidence TEXT NOT NULL CHECK(confidence IN ('high','medium')),
+ condition TEXT,
+ mechanism TEXT,
+ evidence TEXT NOT NULL,
+ source_url TEXT NOT NULL,
+ source_locator TEXT NOT NULL,
+ source_evidence_sha256 TEXT NOT NULL,
+ source_reviewed_at TEXT NOT NULL,
+ evidence_origin TEXT NOT NULL,
+ reviewed_at TEXT NOT NULL,
+ PRIMARY KEY(champion_id,role,tag),
+ CHECK((tag='objective_taking' AND mechanism IS NOT NULL AND mechanism IN ('finishing_tool','damage_speed')) OR (tag!='objective_taking' AND mechanism IS NULL))
+);
+CREATE INDEX IF NOT EXISTS team_contribution_lookup ON champion_team_contributions(tag,role);
+CREATE UNIQUE INDEX IF NOT EXISTS team_primary_lookup ON champion_team_contributions(champion_id,role) WHERE prominence='primary';
 CREATE INDEX IF NOT EXISTS themes_lookup ON champion_themes(theme);
 CREATE VIEW IF NOT EXISTS role_candidates AS
  SELECT c.id,c.name,r.role,c.difficulty,c.damage,c.toughness,c.control,c.mobility,c.utility

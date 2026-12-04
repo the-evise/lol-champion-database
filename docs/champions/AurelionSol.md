@@ -29,6 +29,19 @@ A celestial creator of stars, Aurelion Sol was deceived by Targon's Aspects and 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Stay alive through team fights to keep applying Q damage. | — |
+| Area control | secondary | Use the ultimate's area control to disrupt groups and restrict their approach. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/aurelionsol/guide) · [Riot Games](https://www.leagueoflegends.com/en-us/champions/aurelionsol/) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

@@ -339,6 +339,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "frontline",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Commit layered crowd control to start a fight when allies can follow.",
+          "source_id": "mobalytics:combat:Nautilus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nautilus/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "973ecfc44a3cba0fba6b0c38b4122dd68d68849480d06887a857553bc0fe9794",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Absorb enemy and tower pressure so teammates can follow the commitment.",
+          "source_id": "mobalytics:combat:Nautilus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nautilus/guide",
+          "source_locator": "Power Spikes > Late game > paragraph 3",
+          "source_evidence_sha256": "dda1291886481ece44480a9b7ffefdf6b2ee9a619518feb4304087e708f9a7c3",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use ultimate pressure to catch an exposed priority target.",
+          "source_id": "mobalytics:combat:Nautilus",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/nautilus/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "b8507fd0e57a6e78d058b8d83ddfe3e980972a20a170af5995c99ed52bc172c7",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

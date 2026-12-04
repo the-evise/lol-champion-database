@@ -29,6 +29,19 @@ A prophecy that he would die peacefully offended Olaf's ideal of a warrior's end
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Use the anti-control ultimate window to reach an enemy carry. | — |
+| Sustained damage | secondary | Chase an opponent and keep fighting through a sustained close-range duel. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/olaf/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

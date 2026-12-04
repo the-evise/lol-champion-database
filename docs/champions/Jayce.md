@@ -29,6 +29,20 @@ Jayce helped establish hextech alongside Viktor and became a celebrated inventor
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Ranged pressure | primary | Use ranged spell pressure to soften enemies before a committed fight. | — |
+| Side-lane pressure | secondary | Use side-lane dueling pressure to threaten towers between team fights. | — |
+| Peel and disengage | secondary | Use his basic tools to help teammates break away from a fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/jayce/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

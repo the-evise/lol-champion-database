@@ -29,6 +29,19 @@ Janna is an ancient wind spirit who protects people with little power in Zaun. A
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Peel and disengage | primary | Prioritise keeping enemy threats away from the allied carry. | — |
+| Allied support | secondary | Provide healing and shielding so teammates can continue fighting. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/janna/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

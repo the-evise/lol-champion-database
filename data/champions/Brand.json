@@ -316,6 +316,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "ranged_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Combine spells to heavily damage a target during a short opening.",
+          "source_id": "mobalytics:combat:Brand",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/brand/guide",
+          "source_locator": "Game plan > Early game > paragraph 2",
+          "source_evidence_sha256": "b998c56fa65f695c4896b5fb7d402ac79d98fff7adaad00b83da92f3479076db",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Harass from range with repeated spells before enemies can commit.",
+          "source_id": "mobalytics:combat:Brand",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/brand/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "8067d9e37edec43a6a7b65e82a44ec4d9b6af374d6094447f128d3cbb26354cf",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

@@ -290,6 +290,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "initiation",
+      "tags": [
+        "initiation",
+        "frontline",
+        "area_control"
+      ],
+      "contributions": [
+        {
+          "tag": "initiation",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Start fights with a long-range arrival and chained crowd control for allies.",
+          "source_id": "mobalytics:combat:Zac",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zac/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "a1c0d18fe437b142e996fa9259e7e417d81af9c5ded9cdd9b6d28c55aedc4224",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use repeated combat healing to continue occupying enemy attention in a close fight.",
+          "source_id": "mobalytics:combat:Zac",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zac/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "26733eb2d71c58cc11cc41b3f948104e46a965e1eafd70d5b90ac35386c5d194",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "area_control",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Displace and zone part of the enemy team away from the important fight.",
+          "source_id": "mobalytics:combat:Zac",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/zac/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "ce03dcadb99135db92a32f9fdfbb6f54e7690a40f19958563be40ef19c3592bf",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

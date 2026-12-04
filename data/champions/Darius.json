@@ -359,6 +359,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "sustained_damage",
+      "tags": [
+        "sustained_damage",
+        "peel",
+        "side_lane_pressure"
+      ],
+      "contributions": [
+        {
+          "tag": "sustained_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Build passive pressure through sustained attacks and longer exchanges.",
+          "source_id": "mobalytics:combat:Darius",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/darius/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "444dcacc887f8b484b52db91c275ac76f6f6560e7ac980a18b344b00bfb2e099",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Fight the closest threat rather than abandoning carries to chase the backline.",
+          "source_id": "mobalytics:combat:Darius",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/darius/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "99a310273e14537881e1f4a72c4720a05261afee6c7ff06064c2a01003292225",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "side_lane_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Pressure a side lane and threaten the defender in a duel.",
+          "source_id": "mobalytics:combat:Darius",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/darius/guide",
+          "source_locator": "Game plan > Mid game > paragraph 1",
+          "source_evidence_sha256": "925673697ab865c94350ee0d94e813eed4bd7e89f710bca74d82623e24082efe",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

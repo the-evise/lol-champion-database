@@ -29,6 +29,20 @@ Aphelios fights for the Lunari using weapons supplied through his sister Alune's
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Continue attacking through longer exchanges while managing the available weapons. | — |
+| Burst damage | secondary | Use an appropriate ultimate and weapon combination for concentrated damage. | Weapon combination dependent, especially Infernum. |
+| Pick setup | secondary | A suitable weapon ultimate can provide crowd-control setup for allied damage. | Gravitum available; weapon combination matters. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/aphelios/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

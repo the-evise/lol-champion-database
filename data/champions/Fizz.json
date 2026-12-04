@@ -312,6 +312,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Commit an assassination combo onto a vulnerable carry.",
+          "source_id": "mobalytics:combat:Fizz",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fizz/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "150e0a60415bd4cef2cfc836471495a3641daa17b018f46f89e6bf71ca6f5e72",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Hunt exposed opponents during windows when he can secure a catch.",
+          "source_id": "mobalytics:combat:Fizz",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/fizz/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "150e0a60415bd4cef2cfc836471495a3641daa17b018f46f89e6bf71ca6f5e72",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

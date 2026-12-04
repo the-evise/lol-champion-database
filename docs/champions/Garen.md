@@ -29,6 +29,20 @@ Garen commands Demacia's Dauntless Vanguard and embodies the public ideals of th
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Use a flank to disrupt the enemy carry line rather than approaching head-on. | — |
+| Side-lane pressure | secondary | Draw attention into a side lane while allies pressure another part of the map. | — |
+| Burst damage | secondary | Use a damage rotation and execute to punish a vulnerable target. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/garen/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

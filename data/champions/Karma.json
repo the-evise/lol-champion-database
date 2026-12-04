@@ -292,6 +292,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "ranged_pressure",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Shield and speed allies so they can survive and reposition.",
+          "source_id": "mobalytics:combat:Karma",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/karma/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "8e7d91c669dc91c51b70bd66112e57ebff66f90e80a53076b6e58b58219879c1",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use repeated Q pressure to create a health advantage before a fight.",
+          "source_id": "mobalytics:combat:Karma",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/karma/guide",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "56560839879ef80438ccd774e9df1a44bc5b917db318acbdc1ee9e8acfd74e8f",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use team shielding and movement speed to help allies disengage from danger.",
+          "source_id": "mobalytics:combat:Karma",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/karma/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "8e7d91c669dc91c51b70bd66112e57ebff66f90e80a53076b6e58b58219879c1",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

@@ -29,6 +29,20 @@ Xin Zhao survived Noxian arenas before choosing service to Demacia after an enco
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Backline access | primary | Use a flank to reach enemy carries rather than fighting only their frontline. | — |
+| Sustained damage | secondary | Use repeated attacks and spells to pressure an opponent through a duel. | — |
+| Peel and disengage | secondary | Return after the initial commitment to disrupt enemies threatening allied carries. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/xinzhao/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

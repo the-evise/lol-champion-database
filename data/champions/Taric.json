@@ -331,6 +331,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Maintain healing and time team invulnerability to preserve allied damage dealers.",
+          "source_id": "mobalytics:combat:Taric",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/taric/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "a1f7a46cdd5b89f0abb40fcbedeee99064e217f4322085069b8ecf81579de161",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Counter an enemy commitment and prioritise keeping carries alive.",
+          "source_id": "mobalytics:combat:Taric",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/taric/guide",
+          "source_locator": "Game plan > Early game > paragraph 3",
+          "source_evidence_sha256": "d45929f72a2399e8491fc02474d5fa7a8e160a9c235933c25f10d08146d86561",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

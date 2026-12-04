@@ -29,6 +29,20 @@ Poppy carries Orlon's legendary hammer while searching for the hero she believes
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: top. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Peel and disengage | primary | Stop dash-based approaches and disengage threats away from allied carries. | — |
+| Pick setup | secondary | Catch an opponent at a useful terrain angle with E and Q crowd control. | — |
+| Frontline | secondary | Occupy space ahead of teammates while disrupting enemy approaches. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/poppy/guide/top) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: top. Editorial interpretations; primary means emphasis, not measured strength.

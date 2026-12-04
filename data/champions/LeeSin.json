@@ -285,6 +285,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "peel",
+        "backline_access"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use mobility and displacement to catch an exposed priority target.",
+          "source_id": "mobalytics:combat:LeeSin",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/leesin/guide",
+          "source_locator": "Game plan > Mid game > paragraph 3",
+          "source_evidence_sha256": "d55a330de96cb4ef3c29562fc47f3e2dcfed67f4af3f1f95f4df9b87745362f8",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Save the ultimate displacement to remove a threat from allied carries.",
+          "source_id": "mobalytics:combat:LeeSin",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/leesin/guide",
+          "source_locator": "Game plan > Late game > paragraph 1",
+          "source_evidence_sha256": "c7457c82afa976c9677fc9fca58008c62475a065752209a5584542f89b7535bb",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "backline_access",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Reach an important enemy and displace them toward allied damage.",
+          "source_id": "mobalytics:combat:LeeSin",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/leesin/guide",
+          "source_locator": "Game plan > Mid game > paragraph 2",
+          "source_evidence_sha256": "cecf0835141ac5c38bb1b971f83b7cdb167cfbb6970a5bc6388f019be5857304",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

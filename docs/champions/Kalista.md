@@ -29,6 +29,20 @@ Kalista answers calls for vengeance from people betrayed by others. Her supernat
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep moving and attacking to run opponents down without being caught. | — |
+| Objective taking | secondary | Combine Rend with the jungler's finishing window to help secure a neutral objective. | — |
+| Initiation | secondary | Use the bonded ally ultimate to start a coordinated fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/kalista/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

@@ -29,6 +29,19 @@ Lulu travels with Pix and changes reality through imaginative magic. She treats 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Allied support | primary | Keep allies alive with shields and the ultimate so they can keep dealing damage. | — |
+| Peel and disengage | secondary | Prioritise protecting the carry when enemies try to commit onto them. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/lulu/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

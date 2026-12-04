@@ -29,6 +29,20 @@ Annie is a young fire mage whose emotional outbursts can become dangerous magic.
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: mid. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Burst damage | primary | Combine the passive stun and ultimate to concentrate damage on vulnerable enemies. | — |
+| Initiation | secondary | Stun several clustered opponents with an area ultimate for allied follow-up. | — |
+| Pick setup | secondary | Ambush a low-health target before a larger fight starts. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/annie/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: mid. Editorial interpretations; primary means emphasis, not measured strength.

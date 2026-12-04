@@ -356,6 +356,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch an exposed opponent with a hook before teammates follow.",
+          "source_id": "mobalytics:combat:Thresh",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/thresh/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "916cc6a3a2200590b6846bdf7e6332f292c8a7eaac5db0212382fd084e31d1a9",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Interrupt enemy threats and prioritise allied survival in late fights.",
+          "source_id": "mobalytics:combat:Thresh",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/thresh/guide",
+          "source_locator": "Game plan > Late game > paragraph 3",
+          "source_evidence_sha256": "b9372877ec811a4fd7805588ad998380d6128fc4dfb29c6d0b5d56aa33c3902e",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

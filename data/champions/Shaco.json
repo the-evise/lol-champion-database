@@ -286,6 +286,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "jungle",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "area_control"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Exploit vision gaps to catch an exposed opponent before an objective.",
+          "source_id": "mobalytics:combat:Shaco",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shaco/guide",
+          "source_locator": "Game plan > Late game > paragraph 2",
+          "source_evidence_sha256": "b7ccdf0f57a7052228ff425b6bcfa64f346e223f2ea332facf8e94b3432977aa",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "area_control",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": "More prominent with an AP-oriented trap setup.",
+          "mechanism": null,
+          "evidence": "Use boxes and the clone to punish enemy approaches and reckless pursuit.",
+          "source_id": "mobalytics:combat:Shaco",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/shaco/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "0e8465aae9f79197e80655c538ff1b194bc811e611c1f6e695518be7ea53288c",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

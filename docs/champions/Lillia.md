@@ -29,6 +29,20 @@ Lillia is fascinated by people but afraid to approach them. When mortal dreams s
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Damage-over-time effects continue contributing after each successful spell hit. | — |
+| Initiation | secondary | Apply sleep to several opponents and coordinate the follow-up with teammates. | — |
+| Pick setup | secondary | Use the ultimate to catch an exposed squishy target. | — |
+
+[Riot Games](https://www.leagueoflegends.com/en-us/champions/lillia/) · [Mobalytics](https://mobalytics.gg/lol/champions/lillia/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

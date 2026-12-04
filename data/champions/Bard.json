@@ -305,6 +305,83 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "peel",
+        "ally_enabling",
+        "initiation"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use crowd control from unexpected routes to catch an exposed opponent.",
+          "source_id": "mobalytics:combat:Bard",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/bard/guide",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "1c0bcffb2fe23215a71615115a3c56c382aff80a071f128d015e46315d1b46f6",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the ultimate to disengage when allies need time to escape or reset.",
+          "source_id": "mobalytics:combat:Bard",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/bard/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "b85975d604ac07ee596a4913c7eb00fd5056e3648aa891cab5c0fff31f197fc9",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Provide recovery to the allied carry with placed healing shrines.",
+          "source_id": "mobalytics:combat:Bard",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/bard/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "fe7a2c0209d4c39dcc6acbe067a2c75ce3e1582a3e2f135188f55d912cbe8820",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Set up an allied initiation by following an ultimate with crowd control.",
+          "source_id": "mobalytics:combat:Bard",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/bard/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "b85975d604ac07ee596a4913c7eb00fd5056e3648aa891cab5c0fff31f197fc9",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

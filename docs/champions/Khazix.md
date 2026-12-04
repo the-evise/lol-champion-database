@@ -29,6 +29,20 @@ Kha'Zix grows by hunting dangerous prey and changing in response to difficulty. 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Seek isolated targets rather than starting into a grouped enemy team. | — |
+| Burst damage | secondary | Use an assassination opening to remove a vulnerable enemy before help arrives. | — |
+| Objective taking | secondary | Use an evolved Q setup to help take a neutral objective quickly. | Especially with evolved Q. |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/khazix/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

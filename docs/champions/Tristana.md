@@ -29,6 +29,19 @@ Inspired by stories of warriors, Tristana left Bandle City to create a heroic st
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: bottom. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Sustained damage | primary | Keep kiting and attacking while continuously adjusting position. | — |
+| Siege pressure | secondary | Use Explosive Charge to turn a lane opening into fast structure damage. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/tristana/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: bottom. Editorial interpretations; primary means emphasis, not measured strength.

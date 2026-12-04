@@ -29,6 +29,21 @@ Bard moves through the world pursuing a cosmic balance that mortals do not alway
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Pick setup | primary | Use crowd control from unexpected routes to catch an exposed opponent. | — |
+| Peel and disengage | secondary | Use the ultimate to disengage when allies need time to escape or reset. | — |
+| Allied support | secondary | Provide recovery to the allied carry with placed healing shrines. | — |
+| Initiation | secondary | Set up an allied initiation by following an ultimate with crowd control. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/bard/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

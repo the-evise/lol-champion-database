@@ -29,6 +29,21 @@ Nunu set out to defeat a monster and instead befriended the magical yeti Willump
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: jungle. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Objective taking | primary | Combine Consume with the jungler's finishing tool to contest a neutral objective. | — |
+| Initiation | secondary | Create an allied opening with a snowball gank and chained crowd control. | — |
+| Frontline | secondary | Occupy the front of a late fight so teammates can operate behind him. | — |
+| Burst damage | secondary | Ambush enemies with a concealed ultimate around a contested objective. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/nunu/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: jungle. Editorial interpretations; primary means emphasis, not measured strength.

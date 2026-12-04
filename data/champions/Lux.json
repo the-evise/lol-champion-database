@@ -338,6 +338,83 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "pick_setup",
+      "tags": [
+        "pick_setup",
+        "burst_damage",
+        "ranged_pressure",
+        "ally_enabling"
+      ],
+      "contributions": [
+        {
+          "tag": "pick_setup",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Threaten a root from unwarded space to catch a priority enemy.",
+          "source_id": "mobalytics:combat:Lux",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lux/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "587344d8cdda0be8d4258459af7c04fbb5b59a541187b53d709f5a300c27d006",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "burst_damage",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Follow a successful root with concentrated spell damage.",
+          "source_id": "mobalytics:combat:Lux",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lux/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b7a0bf1c18c00e63d6ab23e9fefa1e31763fa22729843d2203aa82839f761605",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ranged_pressure",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Repeatedly harass opponents in lane before an allied all-in.",
+          "source_id": "mobalytics:combat:Lux",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lux/guide",
+          "source_locator": "Game plan > Early game > paragraph 1",
+          "source_evidence_sha256": "53a2fc160e698de7a476baa5e68b3c0e43cab50a1efcb0a7101956faf13c1fff",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "ally_enabling",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use the returning shield to reduce incoming damage across several teammates.",
+          "source_id": "mobalytics:combat:Lux",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/lux/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "cd525afeb1d6a14005d7eb8144aa4a6755602c017aeb43d1fb788e29ff8bc84e",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

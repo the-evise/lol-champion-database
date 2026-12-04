@@ -29,6 +29,19 @@ Soraka relinquished an immortal celestial form to help mortals. She heals and gu
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Allied support | primary | Repeated healing keeps allies active through a longer engagement. | — |
+| Area control | secondary | Use the silence area to disrupt grouped opponents and constrain their response. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/soraka/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.

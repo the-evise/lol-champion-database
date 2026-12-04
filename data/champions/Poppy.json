@@ -307,6 +307,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "top",
+      "primary": "peel",
+      "tags": [
+        "peel",
+        "pick_setup",
+        "frontline"
+      ],
+      "contributions": [
+        {
+          "tag": "peel",
+          "prominence": "primary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Stop dash-based approaches and disengage threats away from allied carries.",
+          "source_id": "mobalytics:combat:Poppy",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/poppy/guide/top",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "b73fc90c7722def025fbbfe11a4efad209bc362cea069d3101b864ca18484b75",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Catch an opponent at a useful terrain angle with E and Q crowd control.",
+          "source_id": "mobalytics:combat:Poppy",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/poppy/guide/top",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "7dbcd5c813f1949c1b27062e9bd806743fa10adbc04aef883fd2b8c55e883c5d",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "frontline",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Occupy space ahead of teammates while disrupting enemy approaches.",
+          "source_id": "mobalytics:combat:Poppy",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/poppy/guide/top",
+          "source_locator": "Weaknesses > paragraph 2",
+          "source_evidence_sha256": "c60c8910a5ec4316f810a874de0b0159f0e7123fe3f91d88c83d30bd85d3ff79",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "team_contribution_review"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

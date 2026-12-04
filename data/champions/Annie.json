@@ -303,6 +303,67 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "mid",
+      "primary": "burst_damage",
+      "tags": [
+        "burst_damage",
+        "initiation",
+        "pick_setup"
+      ],
+      "contributions": [
+        {
+          "tag": "burst_damage",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Combine the passive stun and ultimate to concentrate damage on vulnerable enemies.",
+          "source_id": "mobalytics:combat:Annie",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/annie/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7c45febc86b42a1e985d153a6d70e79c2d767127188d6794899abd9176a2ec0e",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "initiation",
+          "prominence": "secondary",
+          "confidence": "medium",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Stun several clustered opponents with an area ultimate for allied follow-up.",
+          "source_id": "mobalytics:combat:Annie",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/annie/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "b2f5fc4dc16009728e3acdb35d40a9fbb1f132c72ff82b40f6eab1da933a4fa6",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "pick_setup",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Ambush a low-health target before a larger fight starts.",
+          "source_id": "mobalytics:combat:Annie",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/annie/guide",
+          "source_locator": "Strengths > paragraph 3",
+          "source_evidence_sha256": "7c45febc86b42a1e985d153a6d70e79c2d767127188d6794899abd9176a2ec0e",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

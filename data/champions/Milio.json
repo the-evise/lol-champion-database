@@ -305,6 +305,51 @@
       "method": "editorial_interpretation_of_sourced_combat_descriptions",
       "source_quality_notes": [],
       "caveat": "Role-specific, non-exhaustive strategy snapshot. Conditional tags apply only to the stated form or build; tags are not strength rankings or validated quiz scores."
+    },
+    "team_contributions": {
+      "role": "support",
+      "primary": "ally_enabling",
+      "tags": [
+        "ally_enabling",
+        "peel"
+      ],
+      "contributions": [
+        {
+          "tag": "ally_enabling",
+          "prominence": "primary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Use healing, shielding and the ultimate to keep allies active in a fight.",
+          "source_id": "mobalytics:combat:Milio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/milio/guide",
+          "source_locator": "Strengths > paragraph 2",
+          "source_evidence_sha256": "7e555a98250ab0717bfa6cd6e470efecee2276a8890939209afe1bbd39aa65dc",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        },
+        {
+          "tag": "peel",
+          "prominence": "secondary",
+          "confidence": "high",
+          "condition": null,
+          "mechanism": null,
+          "evidence": "Stop enemy initiation and help teammates recover from crowd control.",
+          "source_id": "mobalytics:combat:Milio",
+          "source_name": "Mobalytics",
+          "source_url": "https://mobalytics.gg/lol/champions/milio/guide",
+          "source_locator": "Strengths > paragraph 1",
+          "source_evidence_sha256": "208ed93a9a9425abcf5fafea30094a479956c72bd70e88b465592ffaaf4d6132",
+          "source_reviewed_at": "2026-12-04",
+          "evidence_origin": "shared_combat_evidence_reviewed_for_team_use"
+        }
+      ],
+      "reviewed_at": "2026-12-04",
+      "verified_patch": null,
+      "method": "editorial_interpretation_of_sourced_team_jobs",
+      "source_quality_notes": [],
+      "caveat": "One guide role; non-exhaustive team jobs. Preserve form/build conditions and objective mechanisms. Primary means editorial emphasis, not measured strength or a validated quiz weight."
     }
   },
   "analysis": {

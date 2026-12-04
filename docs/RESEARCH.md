@@ -10,6 +10,8 @@ Themes and motivations are interpretations. They must never be shown as Riot-aut
 
 ## Next annotation passes
 
+Team contributions now have a first evidence-linked pass for all 173 champions, with 14 categories and one guide role each. [The team guide](TEAM_CONTRIBUTIONS.md) distinguishes objective damage from finishing tools, preserves conditional forms/builds and explains overlap with combat evidence. Player demands, teammate dependence, alternate roles and quiz calibration remain open.
+
 Combat patterns now have a first sourced annotation pass for all 173 champions, covering one guide role each. See [the pattern guide](COMBAT_PATTERNS.md) for definitions, conditional forms/builds and source limitations. This does not complete mechanics verification, playstyle-demand annotation, alternate-role coverage or quiz evaluation.
 
 | Pass | Proposed fields | Evidence requirement |

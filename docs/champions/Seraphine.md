@@ -29,6 +29,20 @@ Seraphine hears other people's souls as music. After learning to work with that 
 
 Difficulty uses 1–3; capability ratings use 0–3 (0 means absent); style uses 0–100. These are coarse source labels, not win-rate statistics.
 
+## Team contributions
+
+Guide role: support. Primary indicates editorial emphasis, not measured strength.
+
+| Contribution | Emphasis | Team benefit | Condition |
+|---|---|---|---|
+| Allied support | primary | Use healing and shielding to keep several teammates active in a fight. | — |
+| Initiation | secondary | Use an extending area ultimate to open a fight on a grouped enemy team. | — |
+| Ranged pressure | secondary | Use lane spell pressure to lower enemy health before a committed fight. | — |
+
+[Mobalytics](https://mobalytics.gg/lol/champions/seraphine/guide) · Annotation review: 2026-12-04.
+
+[Definitions, conditions and evidence](../TEAM_CONTRIBUTIONS.md).
+
 ## Combat patterns
 
 Guide role: support. Editorial interpretations; primary means emphasis, not measured strength.
